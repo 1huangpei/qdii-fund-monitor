@@ -34,10 +34,8 @@ jobs:
           with zipfile.ZipFile(archive, "r") as z:
               for member in z.infolist():
                   path = Path(member.filename)
-
                   if path.is_absolute() or ".." in path.parts:
                       raise SystemExit(f"Unsafe archive path: {member.filename}")
-
               z.extractall(root)
 
           print("Extraction completed.")
@@ -47,21 +45,20 @@ jobs:
         run: |
           test -f collector/poll.py
           test -f sources.json
-          test -f .github/workflows/qdii-monitor.yml
           test -f data/latest.json
           test -f data/events.json
-          echo "Project structure verified."
+          echo "Project files verified."
 
-      - name: Commit extracted files
+      - name: Commit extracted project files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md collector sources.json data .github/workflows/qdii-monitor.yml
+          git add README.md collector sources.json data .gitignore
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Install QDII V0.8 cloud monitor"
+            git commit -m "Install QDII V0.8 project files"
             git push
           fi
