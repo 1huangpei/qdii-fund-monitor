@@ -1,5 +1,5 @@
 
-name: Eastmoney API test
+name: Eastmoney Fund Export
 
 on:
   workflow_dispatch:
@@ -8,17 +8,24 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  export:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Test Eastmoney API
-        run: python -m collector.eastmoney
+      - name: Export fund candidates
+        run: python -m collector.export_candidates
+
+      - name: Upload fund database
+        uses: actions/upload-artifact@v4
+        with:
+          name: eastmoney-candidates
+          path: data/candidates.json
+          retention-days: 30
