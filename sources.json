@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "name": "Example disabled source",
+      "enabled": false,
+      "format": "json",
+      "url": "https://example.invalid/api/funds",
+      "records_path": "data.items",
+      "mapping": {
+        "fund_code": "code",
+        "fund_name": "name",
+        "index": "index",
+        "market": "market",
+        "share_class": "class",
+        "channel": "channel",
+        "quota_yuan": "quota",
+        "status": "status",
+        "premium_pct": "premium"
+      },
+      "note": "Placeholder only. Replace with a verified endpoint; not a live data source."
+    }
+  ]
+}
