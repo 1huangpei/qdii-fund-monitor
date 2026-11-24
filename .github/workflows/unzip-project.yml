@@ -1,0 +1,67 @@
+
+name: Unzip QDII project package
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip-project:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Find and extract project ZIP
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import zipfile
+          from pathlib import Path
+
+          root = Path.cwd()
+          zips = list(root.glob("qdii_v0_8_cloud_monitor*.zip"))
+
+          if not zips:
+              raise SystemExit("ERROR: QDII V0.8 ZIP package not found.")
+
+          archive = zips[0]
+          print(f"Found package: {archive.name}")
+
+          with zipfile.ZipFile(archive, "r") as z:
+              for member in z.infolist():
+                  path = Path(member.filename)
+
+                  if path.is_absolute() or ".." in path.parts:
+                      raise SystemExit(f"Unsafe archive path: {member.filename}")
+
+              z.extractall(root)
+
+          print("Extraction completed.")
+          PY
+
+      - name: Verify project files
+        run: |
+          test -f collector/poll.py
+          test -f sources.json
+          test -f .github/workflows/qdii-monitor.yml
+          test -f data/latest.json
+          test -f data/events.json
+          echo "Project structure verified."
+
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md collector sources.json data .github/workflows/qdii-monitor.yml
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Install QDII V0.8 cloud monitor"
+            git push
+          fi
