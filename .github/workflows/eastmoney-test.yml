@@ -1,5 +1,5 @@
 
-name: Eastmoney Fund Export
+name: Eastmoney Fund Database
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 jobs:
-  export:
+  build:
     runs-on: ubuntu-latest
 
     steps:
@@ -20,12 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Export fund candidates
+      - name: Export candidate funds
         run: python -m collector.export_candidates
+
+      - name: Clean and classify funds
+        run: python -m collector.clean_funds
 
       - name: Upload fund database
         uses: actions/upload-artifact@v4
         with:
-          name: eastmoney-candidates
-          path: data/candidates.json
+          name: qdii-fund-database
+          path: |
+            data/candidates.json
+            data/funds_master.json
+            data/funds_shares.json
+            data/funds_review.json
           retention-days: 30
