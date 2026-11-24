@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-11-24T06:05:07Z",
+  "updated_at": "2026-11-24T06:35:41Z",
   "records": [],
   "collector_errors": [],
-  "source_count": 0
+  "enabled_source_count": 0,
+  "successful_source_count": 0,
+  "duplicates_removed": 0
 }
