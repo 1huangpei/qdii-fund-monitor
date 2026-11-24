@@ -1,7 +1,6 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-11-24T06:05:07Z",
   "records": [],
   "collector_errors": [],
-  "source_count": 0,
-  "note": "No live endpoints configured yet. Placeholder only."
+  "source_count": 0
 }
