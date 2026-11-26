@@ -4,7 +4,6 @@ import re
 from pathlib import Path
 from datetime import datetime, timezone
 
-
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 
@@ -25,64 +24,79 @@ def save_json(path, data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+# 兼容 candidates、records 和直接列表三种结构
 def get_records(data):
-    if isinstance(data, dict):
-        return data.get("records", [])
     if isinstance(data, list):
         return data
+
+    if isinstance(data, dict):
+        for key in ("records", "candidates"):
+            value = data.get(key)
+            if isinstance(value, list):
+                return value
+
     return []
 
 
-# -------------------------
 # 1. 指数分类
-# -------------------------
-
-def detect_index(name, fund_type=""):
-    text = f"{name} {fund_type}".upper()
+def detect_index(name, fund_type="", provided=""):
+    text = f"{name} {fund_type} {provided}".upper()
 
     if "NASDAQ" in text or "纳斯达克" in text:
         return "NASDAQ100"
 
-    if "S&P500" in text or "标普500" in text or "标准普尔500" in text:
+    if (
+        "S&P500" in text
+        or "标普500" in text
+        or "标准普尔500" in text
+    ):
         return "SP500"
 
     return "UNKNOWN"
 
 
-# -------------------------
 # 2. 份额类别识别
-# -------------------------
-
 def detect_share_class(name):
     text = str(name).strip().upper()
 
-    # 先移除币种后缀，避免人民币/美元被当成份额
+    # 去除币种后缀
     text = re.sub(
-        r"(人民币|美元现汇|美元现钞|美元|USD|CNY)\s*$",
+        r"[（(]\s*(人民币|美元现汇|美元现钞|美元汇|美元|USD|CNY)\s*[）)]$",
         "",
         text
     ).strip()
 
-    # 常见份额类型
+    text = re.sub(
+        r"(人民币|美元现汇|美元现钞|美元汇|美元|USD|CNY)$",
+        "",
+        text
+    ).strip()
+
+    # 独立括号份额，如 (A)、(C)
     match = re.search(
-        r"([ACIDEH])\s*[）)]?\s*$",
+        r"[（(]\s*([ACIDEH])\s*[）)]$",
         text
     )
+    if match:
+        return match.group(1)
 
+    # 份额字母位于中文或括号之后
+    # 避免误把 QDII 最后的 I 当成份额
+    match = re.search(
+        r"(?:[）)]|[\u4e00-\u9fff])\s*([ACIDEH])$",
+        text
+    )
     if match:
         return match.group(1)
 
     return "UNKNOWN"
 
 
-# -------------------------
 # 3. 币种识别
-# -------------------------
-
 def detect_currency(name):
     text = str(name).upper()
 
-    if "美元现汇" in text:
+    if "美元现汇" in text or "美元汇" in text:
         return "USD_SPOT"
 
     if "美元现钞" in text:
@@ -94,36 +108,45 @@ def detect_currency(name):
     if "人民币" in text or "CNY" in text:
         return "CNY"
 
-    # 不猜币种
     return "UNKNOWN"
 
 
-# -------------------------
 # 4. 产品名称标准化
-# -------------------------
-
 def normalize_product_name(name):
     text = str(name).strip()
 
-    # 移除币种后缀
+    # 移除名称中的币种文字
     text = re.sub(
-        r"(人民币|美元现汇|美元现钞|美元|USD|CNY)\s*$",
+        r"人民币|美元现汇|美元现钞|美元汇|美元",
         "",
         text,
         flags=re.IGNORECASE
     ).strip()
 
-    # 移除末尾份额字母，但保留产品名称中的其他字母
+    # 清理币种删除后留下的空括号
     text = re.sub(
-        r"(?<=[）)])\s*[ACIDEH]\s*$",
+        r"[（(]\s*[）)]",
+        "",
+        text
+    ).strip()
+
+    # 移除末尾份额类别
+    text = re.sub(
+        r"(?<=[）)])\s*[ACIDEH]$",
         "",
         text,
         flags=re.IGNORECASE
     ).strip()
 
-    # 处理独立括号中的份额类别
     text = re.sub(
-        r"[（(]\s*[ACIDEH]\s*[）)]\s*$",
+        r"[（(]\s*[ACIDEH]\s*[）)]$",
+        "",
+        text,
+        flags=re.IGNORECASE
+    ).strip()
+
+    text = re.sub(
+        r"(?<=[\u4e00-\u9fff])\s*[ACIDEH]$",
         "",
         text,
         flags=re.IGNORECASE
@@ -132,130 +155,119 @@ def normalize_product_name(name):
     return text
 
 
-# -------------------------
 # 5. 市场类型识别
-# -------------------------
-
 def detect_market(name, fund_type=""):
     text = f"{name} {fund_type}".upper()
 
-    # ETF联接基金属于场外基金
+    # ETF联接是场外基金
     if "ETF联接" in text or "ETF LINK" in text:
         return "OTC"
 
-    # 明确的交易所ETF
+    # 非联接ETF暂归场内
     if "ETF" in text:
         return "EXCHANGE"
 
-    # 明确的场外基金特征
-    if any(word in text for word in [
+    # 常见场外基金特征
+    if any(word in text for word in (
         "指数",
         "联接",
         "发起式",
         "QDII"
-    ]):
+    )):
         return "OTC"
 
     return "UNKNOWN"
 
 
-# -------------------------
-# 6. 投资策略识别
-# -------------------------
-
+# 6. 策略识别
 def detect_strategy(name, fund_type=""):
     text = f"{name} {fund_type}".upper()
 
     if "等权" in text:
         return "EQUAL_WEIGHT"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "精选",
         "优选",
         "主动"
-    ]):
+    )):
         return "SELECTION_OR_ACTIVE"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "指数",
         "ETF",
         "联接"
-    ]):
+    )):
         return "INDEX"
 
     return "UNKNOWN"
 
 
-# -------------------------
 # 7. 申购状态识别
-# -------------------------
-
 def normalize_status(status):
     text = str(status or "").strip()
 
     if not text:
         return "UNKNOWN"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "暂停申购",
         "暂停定投",
         "暂停购买",
         "暂停大额申购"
-    ]):
+    )):
         return "SUSPENDED"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "封闭期",
         "尚未开放",
         "未开放",
         "封闭运作"
-    ]):
+    )):
         return "CLOSED_PERIOD"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "限额",
         "限制申购",
         "大额限购"
-    ]):
+    )):
         return "LIMITED"
 
-    if any(word in text for word in [
+    if any(word in text for word in (
         "开放申购",
         "开放购买",
         "正常申购"
-    ]):
+    )):
         return "OPEN"
 
     return "UNKNOWN"
 
 
-# -------------------------
-# 8. 提取原始字段
-# -------------------------
-
-def get_field(row, *keys, default=""):
+# 8. 获取字段
+def get_field(row, *keys, default=None):
     for key in keys:
         if key in row and row[key] is not None:
             return row[key]
     return default
 
 
-# -------------------------
 # 9. 单条基金清洗
-# -------------------------
-
 def make_record(row):
     name = str(get_field(
         row, "fund_name", "name", "基金名称", default=""
-    )).strip()
+    ) or "").strip()
 
     code = str(get_field(
         row, "fund_code", "code", "基金代码", default=""
-    )).strip()
+    ) or "").strip()
 
     fund_type = str(get_field(
         row, "fund_type", "type", "基金类型", default=""
-    )).strip()
+    ) or "").strip()
+
+    provided_index = str(get_field(
+        row, "index_type", default=""
+    ) or "").strip()
 
     raw_status = str(get_field(
         row,
@@ -264,9 +276,12 @@ def make_record(row):
         "status",
         "申购状态",
         default=""
-    )).strip()
+    ) or "").strip()
 
-    index_type = detect_index(name, fund_type)
+    index_type = detect_index(
+        name, fund_type, provided_index
+    )
+
     share_class = detect_share_class(name)
     currency = detect_currency(name)
     product_name = normalize_product_name(name)
@@ -303,10 +318,10 @@ def make_record(row):
     if subscription_status == "UNKNOWN":
         review_reasons.append("申购状态无法确认")
 
-    if subscription_status in ["LIMITED", "SUSPENDED"]:
+    if subscription_status in ("LIMITED", "SUSPENDED"):
         review_reasons.append("当前申购受限或暂停，需核验")
 
-    record = {
+    return {
         "fund_code": code,
         "fund_name": name,
         "product_name": product_name,
@@ -322,42 +337,56 @@ def make_record(row):
         "subscription_status": subscription_status,
         "raw_subscription_status": raw_status,
 
-        "nav": get_field(row, "nav", "净值", default=None),
-        "nav_date": get_field(row, "nav_date", "净值日期", default=None),
+        "redemption_status": get_field(
+            row, "redemption_status", "赎回状态", default=None
+        ),
+
+        "nav": get_field(
+            row, "nav", "净值", default=None
+        ),
+
+        "nav_date": get_field(
+            row, "nav_date", "净值日期", default=None
+        ),
 
         "raw_limit_field": get_field(
             row, "raw_limit_field", "limit", "限额", default=None
         ),
 
         "raw_purchase_fee": get_field(
-            row, "raw_purchase_fee", "purchase_fee", "申购费", default=None
+            row,
+            "purchase_fee_raw",
+            "raw_purchase_fee",
+            "purchase_fee",
+            "申购费",
+            default=None
         ),
 
         "review_reasons": review_reasons,
         "needs_review": bool(review_reasons),
 
-        # 保留东方财富原始行，后续可重新解析
+        # 保留完整原始数据，方便以后重新解析
         "raw_row": row
     }
 
-    return record
 
-
-# -------------------------
-# 10. 主产品归组
-# -------------------------
-
+# 10. 产品归组
 def make_product_key(record):
-    # 无法可靠识别时，不合并，使用基金代码作为独立键
+    # 任何重要字段不确定时，不自动合并
     if (
         record["index_type"] == "UNKNOWN"
         or record["share_class"] == "UNKNOWN"
         or record["currency"] == "UNKNOWN"
         or record["market_type"] == "UNKNOWN"
-        or record["strategy"] in ["UNKNOWN", "SELECTION_OR_ACTIVE"]
+        or record["strategy"] in (
+            "UNKNOWN",
+            "SELECTION_OR_ACTIVE"
+        )
         or not record["product_name"]
     ):
-        return "UNMERGED_" + record["fund_code"]
+        return "UNMERGED_" + (
+            record["fund_code"] or "NO_CODE"
+        )
 
     return "|".join([
         record["index_type"],
@@ -412,10 +441,7 @@ def build_master(shares):
     return list(groups.values())
 
 
-# -------------------------
-# 11. 数据处理主程序
-# -------------------------
-
+# 11. 主程序
 def clean_funds():
     if not INPUT_FILE.exists():
         raise FileNotFoundError(
@@ -425,13 +451,18 @@ def clean_funds():
     source_data = load_json(INPUT_FILE)
     raw_records = get_records(source_data)
 
+    # 防止数据入口错误导致生成空数据库
+    if not raw_records:
+        raise ValueError(
+            "候选数据读取结果为0条，请检查 candidates.json "
+            "是否含 candidates 或 records 数组。"
+        )
+
     shares = []
     seen_codes = set()
 
     for row in raw_records:
         record = make_record(row)
-
-        # 检查重复基金代码
         code = record["fund_code"]
 
         if code and code in seen_codes:
@@ -482,48 +513,60 @@ def clean_funds():
     print("=" * 50)
     print("基金数据清洗 V1.1 完成")
     print("=" * 50)
-    print(f"原始候选记录: {len(raw_records)}")
-    print(f"份额级记录: {len(shares)}")
-    print(f"主产品数量: {len(master)}")
-    print(f"待复核记录: {len(review)}")
 
-    print("\n指数分类:")
+    print("原始候选记录:", len(raw_records))
+    print("份额级记录:", len(shares))
+    print("主产品数量:", len(master))
+    print("待复核记录:", len(review))
+
+    print()
+    print("指数分类:")
     print("NASDAQ100:", sum(
-        1 for r in shares if r["index_type"] == "NASDAQ100"
+        1 for r in shares
+        if r["index_type"] == "NASDAQ100"
     ))
     print("SP500:", sum(
-        1 for r in shares if r["index_type"] == "SP500"
+        1 for r in shares
+        if r["index_type"] == "SP500"
     ))
     print("UNKNOWN:", sum(
-        1 for r in shares if r["index_type"] == "UNKNOWN"
+        1 for r in shares
+        if r["index_type"] == "UNKNOWN"
     ))
 
-    print("\n市场分类:")
+    print()
+    print("市场分类:")
     print("场外 OTC:", sum(
-        1 for r in shares if r["market_type"] == "OTC"
+        1 for r in shares
+        if r["market_type"] == "OTC"
     ))
     print("场内 ETF:", sum(
-        1 for r in shares if r["market_type"] == "EXCHANGE"
+        1 for r in shares
+        if r["market_type"] == "EXCHANGE"
     ))
     print("未知:", sum(
-        1 for r in shares if r["market_type"] == "UNKNOWN"
+        1 for r in shares
+        if r["market_type"] == "UNKNOWN"
     ))
 
-    print("\n申购状态:")
-    for status in [
+    print()
+    print("申购状态:")
+
+    for status in (
         "OPEN",
         "LIMITED",
         "SUSPENDED",
         "CLOSED_PERIOD",
         "UNKNOWN"
-    ]:
+    ):
         count = sum(
             1 for r in shares
             if r["subscription_status"] == status
         )
-        print(f"{status}: {count}")
+        print(status, ":", count)
 
-    print("\n输出文件:")
+    print()
+    print("输出文件:")
     print(MASTER_FILE)
     print(SHARES_FILE)
     print(REVIEW_FILE)
