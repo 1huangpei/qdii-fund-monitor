@@ -1,3 +1,4 @@
+
 import json
 import re
 from pathlib import Path
@@ -454,4 +455,79 @@ def clean_funds():
     metadata = {
         "generated_at": generated_at,
         "source": "Eastmoney",
-        "
+        "version": "1.1"
+    }
+
+    save_json(SHARES_FILE, {
+        **metadata,
+        "description": "基金份额级清洗数据",
+        "count": len(shares),
+        "records": shares
+    })
+
+    save_json(MASTER_FILE, {
+        **metadata,
+        "description": "基金主产品归组数据",
+        "count": len(master),
+        "records": master
+    })
+
+    save_json(REVIEW_FILE, {
+        **metadata,
+        "description": "需要人工复核的基金记录",
+        "count": len(review),
+        "records": review
+    })
+
+    print("=" * 50)
+    print("基金数据清洗 V1.1 完成")
+    print("=" * 50)
+    print(f"原始候选记录: {len(raw_records)}")
+    print(f"份额级记录: {len(shares)}")
+    print(f"主产品数量: {len(master)}")
+    print(f"待复核记录: {len(review)}")
+
+    print("\n指数分类:")
+    print("NASDAQ100:", sum(
+        1 for r in shares if r["index_type"] == "NASDAQ100"
+    ))
+    print("SP500:", sum(
+        1 for r in shares if r["index_type"] == "SP500"
+    ))
+    print("UNKNOWN:", sum(
+        1 for r in shares if r["index_type"] == "UNKNOWN"
+    ))
+
+    print("\n市场分类:")
+    print("场外 OTC:", sum(
+        1 for r in shares if r["market_type"] == "OTC"
+    ))
+    print("场内 ETF:", sum(
+        1 for r in shares if r["market_type"] == "EXCHANGE"
+    ))
+    print("未知:", sum(
+        1 for r in shares if r["market_type"] == "UNKNOWN"
+    ))
+
+    print("\n申购状态:")
+    for status in [
+        "OPEN",
+        "LIMITED",
+        "SUSPENDED",
+        "CLOSED_PERIOD",
+        "UNKNOWN"
+    ]:
+        count = sum(
+            1 for r in shares
+            if r["subscription_status"] == status
+        )
+        print(f"{status}: {count}")
+
+    print("\n输出文件:")
+    print(MASTER_FILE)
+    print(SHARES_FILE)
+    print(REVIEW_FILE)
+
+
+if __name__ == "__main__":
+    clean_funds()
