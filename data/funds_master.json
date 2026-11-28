@@ -1,0 +1,867 @@
+{
+  "generated_at": "2026-11-28T17:43:10.171672+00:00",
+  "source": "Eastmoney",
+  "version": "1.4",
+  "description": "V1.4产品归组表",
+  "count": 31,
+  "records": [
+    {
+      "product_key": "NASDAQ100|广发纳斯达克100ETF联接(QDII)|OTC|INDEX",
+      "product_name": "广发纳斯达克100ETF联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "000055",
+        "006479",
+        "006480",
+        "270042"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "USD",
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|大成纳斯达克100ETF联接(QDII)|OTC|INDEX",
+      "product_name": "大成纳斯达克100ETF联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "000834",
+        "008971"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "SP500|易方达标普500指数|OTC_CANDIDATE|INDEX",
+      "product_name": "易方达标普500指数",
+      "index_type": "SP500",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "003718",
+        "012860",
+        "012861"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "USD_SPOT",
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|易方达纳斯达克100ETF联接(QDII-LOF)|OTC|INDEX",
+      "product_name": "易方达纳斯达克100ETF联接(QDII-LOF)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "003722",
+        "012870",
+        "012871",
+        "161130"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "USD_SPOT",
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|博时标普500ETF联接|OTC|INDEX",
+      "product_name": "博时标普500ETF联接",
+      "index_type": "SP500",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "006075",
+        "018738",
+        "050025"
+      ],
+      "share_classes": [
+        "C",
+        "E",
+        "A"
+      ],
+      "currencies": [
+        "UNKNOWN",
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|天弘标普500发起(QDII-FOF)|OTC_CANDIDATE|INDEX",
+      "product_name": "天弘标普500发起(QDII-FOF)",
+      "index_type": "SP500",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "007721",
+        "007722",
+        "022523"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "D"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED",
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|建信纳斯达克100指数(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "建信纳斯达克100指数(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "012751",
+        "012752",
+        "012753",
+        "023422",
+        "539001"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "D"
+      ],
+      "currencies": [
+        "USD_SPOT",
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+      ]
+    },
+    {
+      "product_key": "SP500|博时标普500ETF联接(QDII)|OTC|INDEX",
+      "product_name": "博时标普500ETF联接(QDII)",
+      "index_type": "SP500",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "013425",
+        "013499"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|华安纳斯达克100ETF联接(QDII)|OTC|INDEX",
+      "product_name": "华安纳斯达克100ETF联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "014978",
+        "040046",
+        "040047",
+        "040048"
+      ],
+      "share_classes": [
+        "C",
+        "A"
+      ],
+      "currencies": [
+        "UNKNOWN",
+        "USD_CASH",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|华夏纳斯达克100ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "华夏纳斯达克100ETF发起式联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "015299",
+        "015300",
+        "015518"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "UNKNOWN",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|博时纳斯达克100ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "博时纳斯达克100ETF发起式联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "016055",
+        "016056",
+        "016057",
+        "016058",
+        "024237"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "I"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|南方纳斯达克100指数发起(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "南方纳斯达克100指数发起(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "016452",
+        "016453",
+        "021000"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "I"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|嘉实纳斯达克100ETF发起联接(QDII)|OTC|INDEX",
+      "product_name": "嘉实纳斯达克100ETF发起联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "016532",
+        "016533",
+        "016534",
+        "016535",
+        "021838"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "I"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|国泰标普500ETF发起联接(QDII)|OTC|INDEX",
+      "product_name": "国泰标普500ETF发起联接(QDII)",
+      "index_type": "SP500",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "017028",
+        "017030"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|摩根标普500指数(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "摩根标普500指数(QDII)",
+      "index_type": "SP500",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "017641",
+        "017642",
+        "017643",
+        "019305"
+      ],
+      "share_classes": [
+        "A",
+        "UNKNOWN",
+        "C"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_CASH",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "份额类别未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|天弘纳斯达克100指数发起(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "天弘纳斯达克100指数发起(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "018043",
+        "018044",
+        "022525"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "D"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED",
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|华夏标普500ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "华夏标普500ETF发起式联接(QDII)",
+      "index_type": "SP500",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "018064",
+        "018065",
+        "018066"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "CNY",
+        "UNKNOWN",
+        "USD"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验",
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|汇添富纳斯达克100ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "汇添富纳斯达克100ETF发起式联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "018966",
+        "018967",
+        "018968",
+        "018969",
+        "021773"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "UNKNOWN",
+        "E"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_SPOT",
+        "USD_CASH"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "暂停或封闭，购买前核验",
+        "份额类别未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|摩根纳斯达克100指数(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "摩根纳斯达克100指数(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "019172",
+        "019173",
+        "019174",
+        "019175"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|万家纳斯达克100指数发起式(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "万家纳斯达克100指数发起式(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "019441",
+        "019442"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "LIMITED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|华泰柏瑞纳斯达克100ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "019524",
+        "019525",
+        "022664",
+        "032048"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "I",
+        "T"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "LIMITED",
+        "UNKNOWN"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "申购状态未知"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|招商纳斯达克100ETF发起式联接(QDII)|OTC|INDEX",
+      "product_name": "招商纳斯达克100ETF发起式联接(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC",
+      "strategy": "INDEX",
+      "share_codes": [
+        "019547",
+        "019548",
+        "031611"
+      ],
+      "share_classes": [
+        "A",
+        "C",
+        "T"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED",
+        "UNKNOWN"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "币种未明确识别",
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|宝盈纳斯达克100指数发起(QDII)|OTC_CANDIDATE|INDEX",
+      "product_name": "宝盈纳斯达克100指数发起(QDII)",
+      "index_type": "NASDAQ100",
+      "market_type": "OTC_CANDIDATE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "019736",
+        "019737",
+        "019738",
+        "019739"
+      ],
+      "share_classes": [
+        "A",
+        "C"
+      ],
+      "currencies": [
+        "CNY",
+        "USD_SPOT"
+      ],
+      "subscription_statuses": [
+        "LIMITED",
+        "CLOSED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|纳斯达克100ETF大成|EXCHANGE|INDEX",
+      "product_name": "纳斯达克100ETF大成",
+      "index_type": "NASDAQ100",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159513"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF国泰|EXCHANGE|INDEX",
+      "product_name": "标普500ETF国泰",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159612"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF华夏|EXCHANGE|INDEX",
+      "product_name": "标普500ETF华夏",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159655"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|纳斯达克100ETF招商|EXCHANGE|INDEX",
+      "product_name": "纳斯达克100ETF招商",
+      "index_type": "NASDAQ100",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159659"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|国泰纳斯达克100指数|DUAL|INDEX",
+      "product_name": "国泰纳斯达克100指数",
+      "index_type": "NASDAQ100",
+      "market_type": "DUAL",
+      "strategy": "INDEX",
+      "share_codes": [
+        "160213"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别",
+        "LOF可能同时具有场外申购与场内交易，需核验渠道",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|易方达标普500指数|DUAL|INDEX",
+      "product_name": "易方达标普500指数",
+      "index_type": "SP500",
+      "market_type": "DUAL",
+      "strategy": "INDEX",
+      "share_codes": [
+        "161125"
+      ],
+      "share_classes": [
+        "A"
+      ],
+      "currencies": [
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "LOF可能同时具有场外申购与场内交易，需核验渠道",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF博时|EXCHANGE|INDEX",
+      "product_name": "标普500ETF博时",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "513500"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF南方|EXCHANGE|INDEX",
+      "product_name": "标普500ETF南方",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "513650"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    }
+  ]
+}
