@@ -3,7 +3,7 @@ name: QDII V1.5.1 Quality Audit
 on:
   workflow_dispatch:
   schedule:
-    # Daily at 12:17 Beijing time (04:17 UTC), after the main data refresh.
+    # 12:17 Beijing time = 04:17 UTC
     - cron: "17 4 * * *"
 
 permissions:
@@ -21,26 +21,45 @@ jobs:
         with:
           python-version: "3.11"
 
+      # IMPORTANT: Generate the database files in this same workflow run.
+      # Artifacts produced by a separate workflow are not automatically available here.
+      - name: Generate candidate database
+        run: python -m collector.export_candidates
+
+      - name: Clean and classify fund data
+        run: python -m collector.clean_funds
+
+      - name: Verify required input files
+        run: |
+          test -f data/candidates.json
+          test -f data/funds_shares.json
+          test -f data/funds_master.json
+          echo "Required database files are present."
+
       - name: Run V1.5 audit
         run: python audit_funds_v1_5.py --input data --output data
 
-      - name: Upload audit outputs
+      - name: Upload audit outputs and database
         uses: actions/upload-artifact@v4
         with:
           name: qdii-v1.5.1-audit
           path: |
+            data/candidates.json
+            data/funds_shares.json
+            data/funds_master.json
+            data/funds_review.json
             data/funds_quality_audit_v1_5.json
             data/review_queue_v1_5.csv
           retention-days: 30
 
-      - name: Commit updated audit reports
+      - name: Commit generated database and audit reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/funds_quality_audit_v1_5.json data/review_queue_v1_5.csv
+          git add data/candidates.json data/funds_shares.json data/funds_master.json data/funds_review.json data/funds_quality_audit_v1_5.json data/review_queue_v1_5.csv
           if git diff --cached --quiet; then
-            echo "No audit report changes to commit."
+            echo "No database or audit report changes to commit."
           else
-            git commit -m "Update QDII V1.5 audit reports"
+            git commit -m "Refresh QDII database and V1.5 audit"
             git push
           fi
