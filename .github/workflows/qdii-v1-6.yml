@@ -1,0 +1,71 @@
+name: QDII V1.6 Purchase Screening
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: python -m pip install requests
+
+      - name: Collect latest QDII candidates
+        run: python -m collector.export_candidates
+
+      - name: Clean and normalize fund records
+        run: python -m collector.clean_funds
+
+      - name: Verify required data files
+        run: |
+          test -s data/candidates.json
+          test -s data/funds_shares.json
+          test -s data/funds_master.json
+          test -s data/funds_review.json
+          echo "Required database files exist."
+
+      - name: Run V1.5 audit
+        run: python audit_funds_v1_5.py --input data --output data
+
+      - name: Verify audit outputs
+        run: |
+          test -s data/funds_quality_audit_v1_5.json
+          test -s data/review_queue_v1_5.csv
+          echo "V1.5 audit outputs exist."
+
+      - name: Run V1.6 purchase screening
+        run: python screen_funds_v1_6.py --input data --output data
+
+      - name: Verify V1.6 outputs
+        run: |
+          test -s data/fund_purchase_screen_v1_6.json
+          test -s data/fund_purchase_screen_v1_6.csv
+          echo "V1.6 screening outputs exist."
+
+      - name: Upload screening and audit results
+        uses: actions/upload-artifact@v4
+        with:
+          name: qdii-v1.6-screening-results
+          path: |
+            data/fund_purchase_screen_v1_6.json
+            data/fund_purchase_screen_v1_6.csv
+            data/funds_quality_audit_v1_5.json
+            data/review_queue_v1_5.csv
+            data/candidates.json
+            data/funds_master.json
+            data/funds_shares.json
+            data/funds_review.json
+          if-no-files-found: error
+          retention-days: 30
