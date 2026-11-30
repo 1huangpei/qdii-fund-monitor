@@ -1,0 +1,34 @@
+
+name: QDII V1.7.1 Eastmoney Data Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-purchase-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run V1.7.1 data test
+        run: |
+          python test_eastmoney_purchase_data_v1_7_1.py --input data --output test-results
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qdii-v1-7-1-data-test-results
+          path: test-results/
+          if-no-files-found: warn
+          retention-days: 14
