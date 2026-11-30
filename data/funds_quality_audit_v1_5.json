@@ -1,49 +1,47 @@
 {
   "version": "1.5",
   "source": "V1.4 JSON outputs",
-  "generated_from": "2026-11-29T13:26:29.087597+00:00",
+  "generated_from": "2026-11-30T15:30:42.091349+00:00",
   "audit_note": "质量审查报告，不构成购买资格判断。指数、渠道、申购额度须通过基金官方资料/平台实时核实。",
   "summary": {
-    "candidate_rows": 104,
-    "share_rows": 104,
-    "product_groups": 31,
+    "candidate_rows": 107,
+    "share_rows": 107,
+    "product_groups": 24,
     "duplicate_fund_codes": 0,
-    "share_codes_missing_from_master": 16,
+    "share_codes_missing_from_master": 17,
     "master_codes_not_in_share_rows": 0,
-    "risk_flagged_rows": 104,
+    "risk_flagged_rows": 107,
     "counts_by_index_type": {
-      "NASDAQ100": 63,
-      "SP500": 25,
+      "NASDAQ100": 68,
+      "SP500": 22,
       "SP500_VARIANT": 4,
-      "OTHER_NASDAQ": 12
+      "OTHER_NASDAQ": 13
     },
     "counts_by_market_type": {
-      "OTC": 57,
-      "OTC_CANDIDATE": 37,
-      "EXCHANGE": 8,
-      "DUAL": 2
+      "OTC": 63,
+      "OTC_CANDIDATE": 43,
+      "DUAL": 1
     },
     "counts_by_subscription_status": {
-      "SUSPENDED": 59,
+      "SUSPENDED": 55,
       "LIMITED": 35,
       "CLOSED": 2,
-      "UNKNOWN": 2,
-      "EXCHANGE_TRADING": 6
+      "UNKNOWN": 15
     },
     "counts_by_share_class": {
-      "A": 41,
+      "A": 39,
       "C": 36,
-      "UNKNOWN": 15,
+      "UNKNOWN": 7,
       "E": 3,
       "I": 4,
       "D": 3,
-      "T": 2
+      "T": 15
     },
     "counts_by_currency": {
       "USD": 5,
-      "UNKNOWN": 38,
+      "UNKNOWN": 37,
       "USD_SPOT": 22,
-      "CNY": 35,
+      "CNY": 39,
       "USD_CASH": 4
     }
   },
@@ -131,22 +129,28 @@
         "market_type": "OTC"
       },
       {
+        "fund_code": "030547",
+        "fund_name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币T",
+        "index_type": "OTHER_NASDAQ",
+        "market_type": "OTC"
+      },
+      {
+        "fund_code": "030815",
+        "fund_name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
+        "index_type": "OTHER_NASDAQ",
+        "market_type": "OTC"
+      },
+      {
+        "fund_code": "032204",
+        "fund_name": "华宝纳斯达克精选股票发起式(QDII)T",
+        "index_type": "OTHER_NASDAQ",
+        "market_type": "OTC_CANDIDATE"
+      },
+      {
         "fund_code": "096001",
         "fund_name": "大成标普500等权重指数(QDII)A人民币",
         "index_type": "SP500_VARIANT",
         "market_type": "OTC_CANDIDATE"
-      },
-      {
-        "fund_code": "159632",
-        "fund_name": "纳斯达克ETF华安",
-        "index_type": "OTHER_NASDAQ",
-        "market_type": "EXCHANGE"
-      },
-      {
-        "fund_code": "513300",
-        "fund_name": "纳斯达克ETF华夏",
-        "index_type": "OTHER_NASDAQ",
-        "market_type": "EXCHANGE"
       }
     ],
     "master_codes_not_in_share_file": [],
@@ -1256,6 +1260,147 @@
       ]
     },
     {
+      "fund_code": "030171",
+      "fund_name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "030178",
+      "fund_name": "天弘纳斯达克100指数发起(QDII)T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "渠道待官方确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "030547",
+      "fund_name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币T",
+      "index_type": "OTHER_NASDAQ",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "非目标指数/指数变体，勿混入核心指数",
+        "当前申购不可直接确认",
+        "净值或日期缺失",
+        "未归入主产品组"
+      ]
+    },
+    {
+      "fund_code": "030574",
+      "fund_name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "030815",
+      "fund_name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
+      "index_type": "OTHER_NASDAQ",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "非目标指数/指数变体，勿混入核心指数",
+        "当前申购不可直接确认",
+        "净值或日期缺失",
+        "未归入主产品组"
+      ]
+    },
+    {
+      "fund_code": "030911",
+      "fund_name": "华安纳斯达克100ETF联接(QDII)T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "030959",
+      "fund_name": "广发纳斯达克100ETF联接人民币(QDII)T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "031065",
+      "fund_name": "建信纳斯达克100指数(QDII)T人民币",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "CNY",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "渠道待官方确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "031256",
+      "fund_name": "万家纳斯达克100指数发起式(QDII)T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "渠道待官方确认",
+        "当前申购不可直接确认"
+      ]
+    },
+    {
+      "fund_code": "031530",
+      "fund_name": "天弘标普500发起(QDII-FOF)T",
+      "index_type": "SP500",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "渠道待官方确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
       "fund_code": "031611",
       "fund_name": "招商纳斯达克100ETF发起式联接(QDII)T",
       "index_type": "NASDAQ100",
@@ -1265,6 +1410,35 @@
       "subscription_status": "UNKNOWN",
       "risk_flags": [
         "币种待确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "031837",
+      "fund_name": "博时标普500ETF联接T",
+      "index_type": "SP500",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "032025",
+      "fund_name": "南方纳斯达克100指数发起(QDII)T",
+      "index_type": "NASDAQ100",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "币种待确认",
+        "渠道待官方确认",
         "当前申购不可直接确认",
         "净值或日期缺失"
       ]
@@ -1281,6 +1455,23 @@
         "币种待确认",
         "当前申购不可直接确认",
         "净值或日期缺失"
+      ]
+    },
+    {
+      "fund_code": "032204",
+      "fund_name": "华宝纳斯达克精选股票发起式(QDII)T",
+      "index_type": "OTHER_NASDAQ",
+      "share_class": "T",
+      "currency": "UNKNOWN",
+      "market_type": "OTC_CANDIDATE",
+      "subscription_status": "UNKNOWN",
+      "risk_flags": [
+        "非目标指数/指数变体，勿混入核心指数",
+        "币种待确认",
+        "渠道待官方确认",
+        "当前申购不可直接确认",
+        "净值或日期缺失",
+        "未归入主产品组"
       ]
     },
     {
@@ -1349,74 +1540,6 @@
       ]
     },
     {
-      "fund_code": "159513",
-      "fund_name": "纳斯达克100ETF大成",
-      "index_type": "NASDAQ100",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认"
-      ]
-    },
-    {
-      "fund_code": "159612",
-      "fund_name": "标普500ETF国泰",
-      "index_type": "SP500",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "SUSPENDED",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认",
-        "当前申购不可直接确认"
-      ]
-    },
-    {
-      "fund_code": "159632",
-      "fund_name": "纳斯达克ETF华安",
-      "index_type": "OTHER_NASDAQ",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "非目标指数/指数变体，勿混入核心指数",
-        "份额类别待确认",
-        "币种待确认",
-        "未归入主产品组"
-      ]
-    },
-    {
-      "fund_code": "159655",
-      "fund_name": "标普500ETF华夏",
-      "index_type": "SP500",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认"
-      ]
-    },
-    {
-      "fund_code": "159659",
-      "fund_name": "纳斯达克100ETF招商",
-      "index_type": "NASDAQ100",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认"
-      ]
-    },
-    {
       "fund_code": "160213",
       "fund_name": "国泰纳斯达克100指数",
       "index_type": "NASDAQ100",
@@ -1432,31 +1555,6 @@
       ]
     },
     {
-      "fund_code": "161125",
-      "fund_name": "易方达标普500指数人民币A",
-      "index_type": "SP500",
-      "share_class": "A",
-      "currency": "CNY",
-      "market_type": "DUAL",
-      "subscription_status": "SUSPENDED",
-      "risk_flags": [
-        "渠道待官方确认",
-        "当前申购不可直接确认"
-      ]
-    },
-    {
-      "fund_code": "161130",
-      "fund_name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "index_type": "NASDAQ100",
-      "share_class": "A",
-      "currency": "CNY",
-      "market_type": "OTC",
-      "subscription_status": "SUSPENDED",
-      "risk_flags": [
-        "当前申购不可直接确认"
-      ]
-    },
-    {
       "fund_code": "270042",
       "fund_name": "广发纳斯达克100ETF联接人民币(QDII)A",
       "index_type": "NASDAQ100",
@@ -1466,48 +1564,6 @@
       "subscription_status": "SUSPENDED",
       "risk_flags": [
         "当前申购不可直接确认"
-      ]
-    },
-    {
-      "fund_code": "513300",
-      "fund_name": "纳斯达克ETF华夏",
-      "index_type": "OTHER_NASDAQ",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "非目标指数/指数变体，勿混入核心指数",
-        "份额类别待确认",
-        "币种待确认",
-        "未归入主产品组"
-      ]
-    },
-    {
-      "fund_code": "513500",
-      "fund_name": "标普500ETF博时",
-      "index_type": "SP500",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "SUSPENDED",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认",
-        "当前申购不可直接确认"
-      ]
-    },
-    {
-      "fund_code": "513650",
-      "fund_name": "标普500ETF南方",
-      "index_type": "SP500",
-      "share_class": "UNKNOWN",
-      "currency": "UNKNOWN",
-      "market_type": "EXCHANGE",
-      "subscription_status": "EXCHANGE_TRADING",
-      "risk_flags": [
-        "份额类别待确认",
-        "币种待确认"
       ]
     },
     {

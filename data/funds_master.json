@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T13:26:29.087597+00:00",
+  "generated_at": "2026-11-30T15:30:42.091349+00:00",
   "source": "Eastmoney",
   "version": "1.4",
   "description": "V1.4产品归组表",
-  "count": 31,
+  "count": 24,
   "records": [
     {
       "product_key": "NASDAQ100|广发纳斯达克100ETF联接(QDII)|OTC|INDEX",
@@ -15,22 +15,26 @@
         "000055",
         "006479",
         "006480",
+        "030959",
         "270042"
       ],
       "share_classes": [
         "A",
-        "C"
+        "C",
+        "T"
       ],
       "currencies": [
         "USD",
         "CNY"
       ],
       "subscription_statuses": [
-        "SUSPENDED"
+        "SUSPENDED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -95,8 +99,7 @@
       "share_codes": [
         "003722",
         "012870",
-        "012871",
-        "161130"
+        "012871"
       ],
       "share_classes": [
         "A",
@@ -123,11 +126,13 @@
       "share_codes": [
         "006075",
         "018738",
+        "031837",
         "050025"
       ],
       "share_classes": [
         "C",
         "E",
+        "T",
         "A"
       ],
       "currencies": [
@@ -135,12 +140,14 @@
         "CNY"
       ],
       "subscription_statuses": [
-        "SUSPENDED"
+        "SUSPENDED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -152,25 +159,29 @@
       "share_codes": [
         "007721",
         "007722",
-        "022523"
+        "022523",
+        "031530"
       ],
       "share_classes": [
         "A",
         "C",
-        "D"
+        "D",
+        "T"
       ],
       "currencies": [
         "UNKNOWN"
       ],
       "subscription_statuses": [
         "SUSPENDED",
-        "LIMITED"
+        "LIMITED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
         "名称呈现基金申购产品特征，但渠道仍需官方核验",
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -184,23 +195,27 @@
         "012752",
         "012753",
         "023422",
+        "031065",
         "539001"
       ],
       "share_classes": [
         "A",
         "C",
-        "D"
+        "D",
+        "T"
       ],
       "currencies": [
         "USD_SPOT",
         "CNY"
       ],
       "subscription_statuses": [
-        "LIMITED"
+        "LIMITED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
-        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "申购状态未知"
       ]
     },
     {
@@ -236,12 +251,14 @@
       "strategy": "INDEX",
       "share_codes": [
         "014978",
+        "030911",
         "040046",
         "040047",
         "040048"
       ],
       "share_classes": [
         "C",
+        "T",
         "A"
       ],
       "currencies": [
@@ -250,12 +267,14 @@
         "USD_SPOT"
       ],
       "subscription_statuses": [
-        "SUSPENDED"
+        "SUSPENDED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -297,23 +316,27 @@
         "016056",
         "016057",
         "016058",
-        "024237"
+        "024237",
+        "030171"
       ],
       "share_classes": [
         "A",
         "C",
-        "I"
+        "I",
+        "T"
       ],
       "currencies": [
         "CNY",
         "USD_SPOT"
       ],
       "subscription_statuses": [
-        "SUSPENDED"
+        "SUSPENDED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -325,23 +348,27 @@
       "share_codes": [
         "016452",
         "016453",
-        "021000"
+        "021000",
+        "032025"
       ],
       "share_classes": [
         "A",
         "C",
-        "I"
+        "I",
+        "T"
       ],
       "currencies": [
         "UNKNOWN"
       ],
       "subscription_statuses": [
-        "LIMITED"
+        "LIMITED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
-        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "申购状态未知"
       ]
     },
     {
@@ -439,25 +466,29 @@
       "share_codes": [
         "018043",
         "018044",
-        "022525"
+        "022525",
+        "030178"
       ],
       "share_classes": [
         "A",
         "C",
-        "D"
+        "D",
+        "T"
       ],
       "currencies": [
         "UNKNOWN"
       ],
       "subscription_statuses": [
         "SUSPENDED",
-        "LIMITED"
+        "LIMITED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
         "名称呈现基金申购产品特征，但渠道仍需官方核验",
-        "暂停或封闭，购买前核验"
+        "暂停或封闭，购买前核验",
+        "申购状态未知"
       ]
     },
     {
@@ -500,13 +531,15 @@
         "018967",
         "018968",
         "018969",
-        "021773"
+        "021773",
+        "030574"
       ],
       "share_classes": [
         "A",
         "C",
         "UNKNOWN",
-        "E"
+        "E",
+        "T"
       ],
       "currencies": [
         "CNY",
@@ -514,12 +547,14 @@
         "USD_CASH"
       ],
       "subscription_statuses": [
-        "SUSPENDED"
+        "SUSPENDED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "暂停或封闭，购买前核验",
-        "份额类别未明确识别"
+        "份额类别未明确识别",
+        "申购状态未知"
       ]
     },
     {
@@ -558,22 +593,26 @@
       "strategy": "INDEX",
       "share_codes": [
         "019441",
-        "019442"
+        "019442",
+        "031256"
       ],
       "share_classes": [
         "A",
-        "C"
+        "C",
+        "T"
       ],
       "currencies": [
         "UNKNOWN"
       ],
       "subscription_statuses": [
-        "LIMITED"
+        "LIMITED",
+        "UNKNOWN"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
-        "名称呈现基金申购产品特征，但渠道仍需官方核验"
+        "名称呈现基金申购产品特征，但渠道仍需官方核验",
+        "申购状态未知"
       ]
     },
     {
@@ -668,103 +707,6 @@
       ]
     },
     {
-      "product_key": "NASDAQ100|纳斯达克100ETF大成|EXCHANGE|INDEX",
-      "product_name": "纳斯达克100ETF大成",
-      "index_type": "NASDAQ100",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "159513"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "EXCHANGE_TRADING"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别"
-      ]
-    },
-    {
-      "product_key": "SP500|标普500ETF国泰|EXCHANGE|INDEX",
-      "product_name": "标普500ETF国泰",
-      "index_type": "SP500",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "159612"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "SUSPENDED"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别",
-        "暂停或封闭，购买前核验"
-      ]
-    },
-    {
-      "product_key": "SP500|标普500ETF华夏|EXCHANGE|INDEX",
-      "product_name": "标普500ETF华夏",
-      "index_type": "SP500",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "159655"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "EXCHANGE_TRADING"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别"
-      ]
-    },
-    {
-      "product_key": "NASDAQ100|纳斯达克100ETF招商|EXCHANGE|INDEX",
-      "product_name": "纳斯达克100ETF招商",
-      "index_type": "NASDAQ100",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "159659"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "EXCHANGE_TRADING"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别"
-      ]
-    },
-    {
       "product_key": "NASDAQ100|国泰纳斯达克100指数|DUAL|INDEX",
       "product_name": "国泰纳斯达克100指数",
       "index_type": "NASDAQ100",
@@ -788,79 +730,6 @@
         "币种未明确识别",
         "LOF可能同时具有场外申购与场内交易，需核验渠道",
         "暂停或封闭，购买前核验"
-      ]
-    },
-    {
-      "product_key": "SP500|易方达标普500指数|DUAL|INDEX",
-      "product_name": "易方达标普500指数",
-      "index_type": "SP500",
-      "market_type": "DUAL",
-      "strategy": "INDEX",
-      "share_codes": [
-        "161125"
-      ],
-      "share_classes": [
-        "A"
-      ],
-      "currencies": [
-        "CNY"
-      ],
-      "subscription_statuses": [
-        "SUSPENDED"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "LOF可能同时具有场外申购与场内交易，需核验渠道",
-        "暂停或封闭，购买前核验"
-      ]
-    },
-    {
-      "product_key": "SP500|标普500ETF博时|EXCHANGE|INDEX",
-      "product_name": "标普500ETF博时",
-      "index_type": "SP500",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "513500"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "SUSPENDED"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别",
-        "暂停或封闭，购买前核验"
-      ]
-    },
-    {
-      "product_key": "SP500|标普500ETF南方|EXCHANGE|INDEX",
-      "product_name": "标普500ETF南方",
-      "index_type": "SP500",
-      "market_type": "EXCHANGE",
-      "strategy": "INDEX",
-      "share_codes": [
-        "513650"
-      ],
-      "share_classes": [
-        "UNKNOWN"
-      ],
-      "currencies": [
-        "UNKNOWN"
-      ],
-      "subscription_statuses": [
-        "EXCHANGE_TRADING"
-      ],
-      "needs_review": true,
-      "review_reasons": [
-        "份额类别未明确识别",
-        "币种未明确识别"
       ]
     }
   ]
