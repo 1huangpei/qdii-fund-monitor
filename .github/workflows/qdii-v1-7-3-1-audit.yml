@@ -1,0 +1,50 @@
+
+name: QDII V1.7.3.1 Purchase Safety Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate fund candidates
+        run: python -m collector.export_candidates
+
+      - name: Clean fund database
+        run: python -m collector.clean_funds
+
+      - name: Verify required files
+        run: |
+          python -c "from pathlib import Path; files=['data/candidates.json','data/funds_master.json','data/funds_shares.json','qdii_eastmoney_channel_v1_7_3.py','audit_eastmoney_channel_v1_7_3_1.py']; missing=[f for f in files if not Path(f).exists()]; print('Missing files:', missing); raise SystemExit(1 if missing else 0)"
+
+      - name: Collect Eastmoney channel data
+        run: python qdii_eastmoney_channel_v1_7_3.py
+
+      - name: Verify Eastmoney data
+        run: |
+          python -c "from pathlib import Path; p=Path('v1_7_3_results/eastmoney_channel_v1_7_3.json'); print('Data file exists:',p.exists()); raise SystemExit(0 if p.exists() else 1)"
+
+      - name: Run V1.7.3.1 safety audit
+        run: |
+          python audit_eastmoney_channel_v1_7_3_1.py --input v1_7_3_results/eastmoney_channel_v1_7_3.json --output v1_7_3_1_results
+
+      - name: Upload audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: qdii-v1-7-3-1-safety-audit
+          path: v1_7_3_1_results/
+          if-no-files-found: error
+          retention-days: 30
