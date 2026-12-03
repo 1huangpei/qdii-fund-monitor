@@ -1,37 +1,39 @@
 {
   "version": "1.5",
   "source": "V1.4 JSON outputs",
-  "generated_from": "2026-12-01T22:41:59.920008+00:00",
+  "generated_from": "2026-12-03T03:53:21.978265+00:00",
   "audit_note": "质量审查报告，不构成购买资格判断。指数、渠道、申购额度须通过基金官方资料/平台实时核实。",
   "summary": {
-    "candidate_rows": 107,
-    "share_rows": 107,
-    "product_groups": 24,
+    "candidate_rows": 113,
+    "share_rows": 113,
+    "product_groups": 29,
     "duplicate_fund_codes": 0,
     "share_codes_missing_from_master": 17,
     "master_codes_not_in_share_rows": 0,
-    "risk_flagged_rows": 107,
+    "risk_flagged_rows": 113,
     "counts_by_index_type": {
-      "NASDAQ100": 68,
-      "SP500": 22,
+      "NASDAQ100": 69,
+      "SP500": 27,
       "SP500_VARIANT": 4,
       "OTHER_NASDAQ": 13
     },
     "counts_by_market_type": {
-      "OTC": 63,
+      "OTC": 64,
       "OTC_CANDIDATE": 43,
-      "DUAL": 1
+      "EXCHANGE": 4,
+      "DUAL": 2
     },
     "counts_by_subscription_status": {
-      "SUSPENDED": 55,
+      "SUSPENDED": 60,
       "LIMITED": 35,
-      "CLOSED": 2,
-      "UNKNOWN": 15
+      "CLOSED": 8,
+      "UNKNOWN": 8,
+      "EXCHANGE_TRADING": 2
     },
     "counts_by_share_class": {
-      "A": 39,
+      "A": 41,
       "C": 36,
-      "UNKNOWN": 7,
+      "UNKNOWN": 11,
       "E": 3,
       "I": 4,
       "D": 3,
@@ -39,9 +41,9 @@
     },
     "counts_by_currency": {
       "USD": 5,
-      "UNKNOWN": 37,
+      "UNKNOWN": 41,
       "USD_SPOT": 22,
-      "CNY": 39,
+      "CNY": 41,
       "USD_CASH": 4
     }
   },
@@ -1279,7 +1281,7 @@
       "share_class": "T",
       "currency": "UNKNOWN",
       "market_type": "OTC_CANDIDATE",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
         "币种待确认",
         "渠道待官方确认",
@@ -1293,11 +1295,10 @@
       "share_class": "T",
       "currency": "CNY",
       "market_type": "OTC",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
         "非目标指数/指数变体，勿混入核心指数",
         "当前申购不可直接确认",
-        "净值或日期缺失",
         "未归入主产品组"
       ]
     },
@@ -1308,10 +1309,9 @@
       "share_class": "T",
       "currency": "CNY",
       "market_type": "OTC",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
-        "当前申购不可直接确认",
-        "净值或日期缺失"
+        "当前申购不可直接确认"
       ]
     },
     {
@@ -1350,10 +1350,9 @@
       "share_class": "T",
       "currency": "CNY",
       "market_type": "OTC",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
-        "当前申购不可直接确认",
-        "净值或日期缺失"
+        "当前申购不可直接确认"
       ]
     },
     {
@@ -1377,7 +1376,7 @@
       "share_class": "T",
       "currency": "UNKNOWN",
       "market_type": "OTC_CANDIDATE",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
         "币种待确认",
         "渠道待官方确认",
@@ -1391,7 +1390,7 @@
       "share_class": "T",
       "currency": "UNKNOWN",
       "market_type": "OTC_CANDIDATE",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "CLOSED",
       "risk_flags": [
         "币种待确认",
         "渠道待官方确认",
@@ -1405,7 +1404,7 @@
       "share_class": "T",
       "currency": "UNKNOWN",
       "market_type": "OTC",
-      "subscription_status": "UNKNOWN",
+      "subscription_status": "SUSPENDED",
       "risk_flags": [
         "币种待确认",
         "当前申购不可直接确认",
@@ -1538,6 +1537,33 @@
       ]
     },
     {
+      "fund_code": "159612",
+      "fund_name": "标普500ETF国泰",
+      "index_type": "SP500",
+      "share_class": "UNKNOWN",
+      "currency": "UNKNOWN",
+      "market_type": "EXCHANGE",
+      "subscription_status": "SUSPENDED",
+      "risk_flags": [
+        "份额类别待确认",
+        "币种待确认",
+        "当前申购不可直接确认"
+      ]
+    },
+    {
+      "fund_code": "159655",
+      "fund_name": "标普500ETF华夏",
+      "index_type": "SP500",
+      "share_class": "UNKNOWN",
+      "currency": "UNKNOWN",
+      "market_type": "EXCHANGE",
+      "subscription_status": "EXCHANGE_TRADING",
+      "risk_flags": [
+        "份额类别待确认",
+        "币种待确认"
+      ]
+    },
+    {
       "fund_code": "160213",
       "fund_name": "国泰纳斯达克100指数",
       "index_type": "NASDAQ100",
@@ -1553,6 +1579,31 @@
       ]
     },
     {
+      "fund_code": "161125",
+      "fund_name": "易方达标普500指数人民币A",
+      "index_type": "SP500",
+      "share_class": "A",
+      "currency": "CNY",
+      "market_type": "DUAL",
+      "subscription_status": "SUSPENDED",
+      "risk_flags": [
+        "渠道待官方确认",
+        "当前申购不可直接确认"
+      ]
+    },
+    {
+      "fund_code": "161130",
+      "fund_name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
+      "index_type": "NASDAQ100",
+      "share_class": "A",
+      "currency": "CNY",
+      "market_type": "OTC",
+      "subscription_status": "SUSPENDED",
+      "risk_flags": [
+        "当前申购不可直接确认"
+      ]
+    },
+    {
       "fund_code": "270042",
       "fund_name": "广发纳斯达克100ETF联接人民币(QDII)A",
       "index_type": "NASDAQ100",
@@ -1562,6 +1613,33 @@
       "subscription_status": "SUSPENDED",
       "risk_flags": [
         "当前申购不可直接确认"
+      ]
+    },
+    {
+      "fund_code": "513500",
+      "fund_name": "标普500ETF博时",
+      "index_type": "SP500",
+      "share_class": "UNKNOWN",
+      "currency": "UNKNOWN",
+      "market_type": "EXCHANGE",
+      "subscription_status": "SUSPENDED",
+      "risk_flags": [
+        "份额类别待确认",
+        "币种待确认",
+        "当前申购不可直接确认"
+      ]
+    },
+    {
+      "fund_code": "513650",
+      "fund_name": "标普500ETF南方",
+      "index_type": "SP500",
+      "share_class": "UNKNOWN",
+      "currency": "UNKNOWN",
+      "market_type": "EXCHANGE",
+      "subscription_status": "EXCHANGE_TRADING",
+      "risk_flags": [
+        "份额类别待确认",
+        "币种待确认"
       ]
     },
     {

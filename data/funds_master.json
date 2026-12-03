@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T22:41:59.920008+00:00",
+  "generated_at": "2026-12-03T03:53:21.978265+00:00",
   "source": "Eastmoney",
   "version": "1.4",
   "description": "V1.4产品归组表",
-  "count": 24,
+  "count": 29,
   "records": [
     {
       "product_key": "NASDAQ100|广发纳斯达克100ETF联接(QDII)|OTC|INDEX",
@@ -29,12 +29,11 @@
       ],
       "subscription_statuses": [
         "SUSPENDED",
-        "UNKNOWN"
+        "CLOSED"
       ],
       "needs_review": true,
       "review_reasons": [
-        "暂停或封闭，购买前核验",
-        "申购状态未知"
+        "暂停或封闭，购买前核验"
       ]
     },
     {
@@ -99,7 +98,8 @@
       "share_codes": [
         "003722",
         "012870",
-        "012871"
+        "012871",
+        "161130"
       ],
       "share_classes": [
         "A",
@@ -174,14 +174,13 @@
       "subscription_statuses": [
         "SUSPENDED",
         "LIMITED",
-        "UNKNOWN"
+        "CLOSED"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
         "名称呈现基金申购产品特征，但渠道仍需官方核验",
-        "暂停或封闭，购买前核验",
-        "申购状态未知"
+        "暂停或封闭，购买前核验"
       ]
     },
     {
@@ -481,14 +480,13 @@
       "subscription_statuses": [
         "SUSPENDED",
         "LIMITED",
-        "UNKNOWN"
+        "CLOSED"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
         "名称呈现基金申购产品特征，但渠道仍需官方核验",
-        "暂停或封闭，购买前核验",
-        "申购状态未知"
+        "暂停或封闭，购买前核验"
       ]
     },
     {
@@ -548,13 +546,12 @@
       ],
       "subscription_statuses": [
         "SUSPENDED",
-        "UNKNOWN"
+        "CLOSED"
       ],
       "needs_review": true,
       "review_reasons": [
         "暂停或封闭，购买前核验",
-        "份额类别未明确识别",
-        "申购状态未知"
+        "份额类别未明确识别"
       ]
     },
     {
@@ -606,13 +603,13 @@
       ],
       "subscription_statuses": [
         "LIMITED",
-        "UNKNOWN"
+        "CLOSED"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
         "名称呈现基金申购产品特征，但渠道仍需官方核验",
-        "申购状态未知"
+        "暂停或封闭，购买前核验"
       ]
     },
     {
@@ -666,14 +663,12 @@
         "UNKNOWN"
       ],
       "subscription_statuses": [
-        "SUSPENDED",
-        "UNKNOWN"
+        "SUSPENDED"
       ],
       "needs_review": true,
       "review_reasons": [
         "币种未明确识别",
-        "暂停或封闭，购买前核验",
-        "申购状态未知"
+        "暂停或封闭，购买前核验"
       ]
     },
     {
@@ -707,6 +702,55 @@
       ]
     },
     {
+      "product_key": "SP500|标普500ETF国泰|EXCHANGE|INDEX",
+      "product_name": "标普500ETF国泰",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159612"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF华夏|EXCHANGE|INDEX",
+      "product_name": "标普500ETF华夏",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159655"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
       "product_key": "NASDAQ100|国泰纳斯达克100指数|DUAL|INDEX",
       "product_name": "国泰纳斯达克100指数",
       "index_type": "NASDAQ100",
@@ -730,6 +774,79 @@
         "币种未明确识别",
         "LOF可能同时具有场外申购与场内交易，需核验渠道",
         "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|易方达标普500指数|DUAL|INDEX",
+      "product_name": "易方达标普500指数",
+      "index_type": "SP500",
+      "market_type": "DUAL",
+      "strategy": "INDEX",
+      "share_codes": [
+        "161125"
+      ],
+      "share_classes": [
+        "A"
+      ],
+      "currencies": [
+        "CNY"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "LOF可能同时具有场外申购与场内交易，需核验渠道",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF博时|EXCHANGE|INDEX",
+      "product_name": "标普500ETF博时",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "513500"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "SUSPENDED"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别",
+        "暂停或封闭，购买前核验"
+      ]
+    },
+    {
+      "product_key": "SP500|标普500ETF南方|EXCHANGE|INDEX",
+      "product_name": "标普500ETF南方",
+      "index_type": "SP500",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "513650"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
       ]
     }
   ]
