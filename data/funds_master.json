@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T03:53:21.978265+00:00",
+  "generated_at": "2026-12-04T05:15:57.332858+00:00",
   "source": "Eastmoney",
   "version": "1.4",
   "description": "V1.4产品归组表",
-  "count": 29,
+  "count": 31,
   "records": [
     {
       "product_key": "NASDAQ100|广发纳斯达克100ETF联接(QDII)|OTC|INDEX",
@@ -29,6 +29,7 @@
       ],
       "subscription_statuses": [
         "SUSPENDED",
+        "LIMITED",
         "CLOSED"
       ],
       "needs_review": true,
@@ -702,6 +703,30 @@
       ]
     },
     {
+      "product_key": "NASDAQ100|纳斯达克100ETF大成|EXCHANGE|INDEX",
+      "product_name": "纳斯达克100ETF大成",
+      "index_type": "NASDAQ100",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159513"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
       "product_key": "SP500|标普500ETF国泰|EXCHANGE|INDEX",
       "product_name": "标普500ETF国泰",
       "index_type": "SP500",
@@ -734,6 +759,30 @@
       "strategy": "INDEX",
       "share_codes": [
         "159655"
+      ],
+      "share_classes": [
+        "UNKNOWN"
+      ],
+      "currencies": [
+        "UNKNOWN"
+      ],
+      "subscription_statuses": [
+        "EXCHANGE_TRADING"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "份额类别未明确识别",
+        "币种未明确识别"
+      ]
+    },
+    {
+      "product_key": "NASDAQ100|纳斯达克100ETF招商|EXCHANGE|INDEX",
+      "product_name": "纳斯达克100ETF招商",
+      "index_type": "NASDAQ100",
+      "market_type": "EXCHANGE",
+      "strategy": "INDEX",
+      "share_codes": [
+        "159659"
       ],
       "share_classes": [
         "UNKNOWN"
