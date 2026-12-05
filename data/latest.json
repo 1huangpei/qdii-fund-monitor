@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:07:28+00:00",
+  "generated_at": "2026-12-05T05:14:28+00:00",
   "trade_date": "2026-12-05",
   "summary": {
-    "total": 117,
-    "buyable": 41,
-    "suspended": 60,
-    "unknown": 7,
-    "thirdparty_covered": 117,
+    "total": 98,
+    "buyable": 32,
+    "suspended": 54,
+    "unknown": 5,
+    "thirdparty_covered": 98,
     "official_covered": 5,
     "official_companies": [
       "南方基金"
@@ -37,6 +37,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.1134",
       "nav_date": "12-02"
@@ -60,6 +71,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "5.7280",
       "nav_date": "12-02"
@@ -83,6 +105,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.6131",
       "nav_date": "12-02"
@@ -106,6 +139,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "7.3344",
       "nav_date": "12-02"
@@ -129,6 +173,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.0934",
       "nav_date": "12-02"
@@ -152,6 +207,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "5.6703",
       "nav_date": "12-02"
@@ -175,6 +241,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.4756",
       "nav_date": "12-02"
@@ -198,6 +275,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "3.0850",
       "nav_date": "12-02"
@@ -221,6 +309,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.4599",
       "nav_date": "12-02"
@@ -244,6 +343,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "4.0371",
       "nav_date": "12-02"
@@ -267,6 +377,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.6018",
       "nav_date": "12-02"
@@ -290,6 +411,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "7.3503",
       "nav_date": "12-02"
@@ -313,6 +445,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8766",
       "nav_date": "12-02"
@@ -336,6 +479,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8507",
       "nav_date": "12-02"
@@ -359,6 +513,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2819",
       "nav_date": "12-02"
@@ -382,6 +547,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9591",
       "nav_date": "12-02"
@@ -405,6 +581,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2921",
       "nav_date": "12-02"
@@ -428,6 +615,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9321",
       "nav_date": "12-02"
@@ -451,6 +649,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2880",
       "nav_date": "12-02"
@@ -474,6 +683,26 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "official",
+          "name": "南方基金",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "官方直销"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -503,6 +732,26 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "official",
+          "name": "南方基金",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "官方直销"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -532,6 +781,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.0121",
       "nav_date": "12-02"
@@ -555,6 +815,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9881",
       "nav_date": "12-02"
@@ -578,6 +849,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.3000",
       "nav_date": "12-02"
@@ -601,215 +883,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2964",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017091",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)A人民币",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "景顺长城",
-      "share": "A",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "2.4811",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017092",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)A美元现汇",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "景顺长城",
-      "share": "美元",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "0.3698",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017093",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)C人民币",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "景顺长城",
-      "share": "C",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "2.4395",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017436",
-      "name": "华宝纳斯达克精选股票发起式(QDII)A",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "华宝",
-      "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 200,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 200
-      },
-      "official": null,
-      "nav": "2.0032",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017437",
-      "name": "华宝纳斯达克精选股票发起式(QDII)C",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "华宝",
-      "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 200,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 200
-      },
-      "official": null,
-      "nav": "1.9750",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017894",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币A",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "汇添富",
-      "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
-      },
-      "official": null,
-      "nav": "1.7305",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017895",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币C",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "汇添富",
-      "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
-      },
-      "official": null,
-      "nav": "1.7155",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017951",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现汇",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "汇添富",
-      "share": "美元",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "1.7812",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "017952",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现钞",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "汇添富",
-      "share": "美元",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "1.7814",
       "nav_date": "12-02"
     },
     {
@@ -831,6 +917,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8760",
       "nav_date": "12-02"
@@ -854,6 +951,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8593",
       "nav_date": "12-02"
@@ -877,6 +985,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4984",
       "nav_date": "12-02"
@@ -900,6 +1019,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4788",
       "nav_date": "12-02"
@@ -923,6 +1053,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6042",
       "nav_date": "12-02"
@@ -946,31 +1087,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6141",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "019118",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)E人民币",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "景顺长城",
-      "share": "E",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "official": null,
-      "nav": "2.4626",
       "nav_date": "12-02"
     },
     {
@@ -992,6 +1121,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6176",
       "nav_date": "12-02"
@@ -1015,6 +1155,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6015",
       "nav_date": "12-02"
@@ -1038,6 +1189,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.7232",
       "nav_date": "12-02"
@@ -1061,6 +1223,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.7144",
       "nav_date": "12-02"
@@ -1084,6 +1257,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5580",
       "nav_date": "12-02"
@@ -1107,6 +1291,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5471",
       "nav_date": "12-02"
@@ -1130,6 +1325,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5240",
       "nav_date": "12-02"
@@ -1153,6 +1359,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5102",
       "nav_date": "12-02"
@@ -1176,6 +1393,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4578",
       "nav_date": "12-02"
@@ -1199,6 +1427,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4405",
       "nav_date": "12-02"
@@ -1222,6 +1461,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.3747",
       "nav_date": "12-02"
@@ -1245,6 +1495,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.3643",
       "nav_date": "12-02"
@@ -1268,6 +1529,17 @@
         "status_label": "封闭期",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1291,6 +1563,17 @@
         "status_label": "封闭期",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1314,6 +1597,26 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "official",
+          "name": "南方基金",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 200,
+          "note": "官方直销"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1343,6 +1646,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4949",
       "nav_date": "12-02"
@@ -1366,6 +1680,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9937",
       "nav_date": "12-02"
@@ -1389,6 +1714,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8553",
       "nav_date": "12-02"
@@ -1412,6 +1748,17 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5216",
       "nav_date": "12-02"
@@ -1435,6 +1782,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "3.0997",
       "nav_date": "12-02"
@@ -1458,6 +1816,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9541",
       "nav_date": "12-02"
@@ -1481,6 +1850,17 @@
         "status_label": "未知",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1504,31 +1884,19 @@
         "status_label": "开放申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "OPEN",
+          "status_label": "开放申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8760",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "030547",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币T",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "汇添富",
-      "share": "T",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "第三方显示限大额，但没公布额度；以官方 App 为准",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": null
-      },
-      "official": null,
-      "nav": "1.7305",
       "nav_date": "12-02"
     },
     {
@@ -1550,32 +1918,20 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.4984",
       "nav_date": "12-02"
-    },
-    {
-      "code": "030815",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "景顺长城",
-      "share": "T",
-      "status": "UNKNOWN",
-      "status_label": "未知",
-      "buyable": null,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "UNKNOWN",
-        "status_label": "未知",
-        "limit": null
-      },
-      "official": null,
-      "nav": "",
-      "nav_date": ""
     },
     {
       "code": "030911",
@@ -1596,6 +1952,17 @@
         "status_label": "未知",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1619,6 +1986,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "7.4686",
       "nav_date": "12-02"
@@ -1642,6 +2020,17 @@
         "status_label": "未知",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1665,6 +2054,17 @@
         "status_label": "封闭期",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5580",
       "nav_date": "12-02"
@@ -1688,6 +2088,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1711,6 +2122,26 @@
         "status_label": "未知",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "official",
+          "name": "南方基金",
+          "kind": "official",
+          "status": "SUBSCRIPTION",
+          "status_label": "认购期",
+          "limit": null,
+          "note": "官方直销"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": {
         "status": "SUBSCRIPTION",
         "status_label": "认购期",
@@ -1740,29 +2171,17 @@
         "status_label": "未知",
         "limit": null
       },
-      "official": null,
-      "nav": "",
-      "nav_date": ""
-    },
-    {
-      "code": "032204",
-      "name": "华宝纳斯达克精选股票发起式(QDII)T",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "华宝",
-      "share": "T",
-      "status": "UNKNOWN",
-      "status_label": "未知",
-      "buyable": null,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "UNKNOWN",
-        "status_label": "未知",
-        "limit": null
-      },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -1786,6 +2205,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "7.5087",
       "nav_date": "12-02"
@@ -1809,6 +2239,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.1194",
       "nav_date": "12-02"
@@ -1832,6 +2273,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.1194",
       "nav_date": "12-02"
@@ -1855,31 +2307,19 @@
         "status_label": "场内交易",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "EXCHANGE",
+          "status_label": "场内交易",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.5210",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "159632",
-      "name": "纳斯达克ETF华安",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "official": null,
-      "nav": "2.0768",
       "nav_date": "12-02"
     },
     {
@@ -1901,6 +2341,17 @@
         "status_label": "场内交易",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "EXCHANGE",
+          "status_label": "场内交易",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.9769",
       "nav_date": "12-02"
@@ -1924,6 +2375,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "4.0950",
       "nav_date": "12-02"
@@ -1947,6 +2409,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "4.1126",
       "nav_date": "12-02"
@@ -1970,31 +2443,19 @@
         "status_label": "限大额",
         "limit": 5
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "7.4686",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "513300",
-      "name": "纳斯达克ETF华夏",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "official": null,
-      "nav": "2.2664",
       "nav_date": "12-02"
     },
     {
@@ -2016,6 +2477,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "3.1906",
       "nav_date": "12-02"
@@ -2039,6 +2511,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.4495",
       "nav_date": "12-02"
@@ -2062,6 +2545,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "5.1824",
       "nav_date": "12-02"
@@ -2085,6 +2579,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.1624",
       "nav_date": "12-02"
@@ -2108,31 +2613,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.1210",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "008401",
-      "name": "大成标普500等权重指数(QDII)C人民币",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "大成",
-      "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 50,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 50
-      },
-      "official": null,
-      "nav": "2.8149",
       "nav_date": "12-02"
     },
     {
@@ -2154,6 +2647,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.9598",
       "nav_date": "12-02"
@@ -2177,31 +2681,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.4412",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "013404",
-      "name": "大成标普500等权重指数(QDII)A美元",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "大成",
-      "share": "A·美元",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "第三方显示限大额，但没公布额度；以官方 App 为准",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": null
-      },
-      "official": null,
-      "nav": "0.4224",
       "nav_date": "12-02"
     },
     {
@@ -2223,6 +2715,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.7986",
       "nav_date": "12-02"
@@ -2246,31 +2749,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.7726",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "015545",
-      "name": "大成标普500等权重指数(QDII)C美元",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "大成",
-      "share": "C·美元",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "第三方显示限大额，但没公布额度；以官方 App 为准",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": null
-      },
-      "official": null,
-      "nav": "0.4196",
       "nav_date": "12-02"
     },
     {
@@ -2292,6 +2783,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6537",
       "nav_date": "12-02"
@@ -2315,6 +2817,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6338",
       "nav_date": "12-02"
@@ -2338,6 +2851,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6333",
       "nav_date": "12-02"
@@ -2361,6 +2885,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2435",
       "nav_date": "12-02"
@@ -2384,6 +2919,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2435",
       "nav_date": "12-02"
@@ -2407,6 +2953,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6356",
       "nav_date": "12-02"
@@ -2430,6 +2987,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6182",
       "nav_date": "12-02"
@@ -2453,6 +3021,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "0.2457",
       "nav_date": "12-02"
@@ -2476,6 +3055,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "5.3553",
       "nav_date": "12-02"
@@ -2499,6 +3089,17 @@
         "status_label": "限大额",
         "limit": 10
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.6166",
       "nav_date": "12-02"
@@ -2522,6 +3123,17 @@
         "status_label": "限大额",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.1203",
       "nav_date": "12-02"
@@ -2545,6 +3157,17 @@
         "status_label": "开放申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "OPEN",
+          "status_label": "开放申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.1624",
       "nav_date": "12-02"
@@ -2568,6 +3191,17 @@
         "status_label": "未知",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "",
       "nav_date": ""
@@ -2591,31 +3225,19 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "5.3571",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "096001",
-      "name": "大成标普500等权重指数(QDII)A人民币",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "大成",
-      "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 50,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 50
-      },
-      "official": null,
-      "nav": "2.8331",
       "nav_date": "12-02"
     },
     {
@@ -2637,6 +3259,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.8415",
       "nav_date": "12-02"
@@ -2660,6 +3293,17 @@
         "status_label": "场内交易",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "EXCHANGE",
+          "status_label": "场内交易",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "1.7951",
       "nav_date": "12-02"
@@ -2683,6 +3327,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "3.0149",
       "nav_date": "12-02"
@@ -2706,6 +3361,17 @@
         "status_label": "暂停申购",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": null,
       "nav": "2.3477",
       "nav_date": "12-02"
@@ -2729,6 +3395,26 @@
         "status_label": "场内交易",
         "limit": null
       },
+      "channels": [
+        {
+          "id": "official",
+          "name": "南方基金",
+          "kind": "official",
+          "status": "OPEN",
+          "status_label": "开放申购",
+          "limit": null,
+          "note": "官方直销"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "EXCHANGE",
+          "status_label": "场内交易",
+          "limit": null,
+          "note": ""
+        }
+      ],
       "official": {
         "status": "OPEN",
         "status_label": "开放申购",

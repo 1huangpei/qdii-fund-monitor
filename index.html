@@ -61,6 +61,7 @@
   .delta{display:inline-block;font-size:11px;padding:1px 7px;border-radius:6px;background:#173226;
     color:var(--green);margin-left:6px}
   .delta.dn{background:#33191a;color:#ff8a8a}
+  .chlink{margin-top:8px;font-size:11.5px;color:#5f7fa6;cursor:pointer}
   .empty{color:var(--muted);font-size:13px;padding:22px 4px;text-align:center}
   footer{margin-top:20px;color:#5b6778;font-size:11px;line-height:1.7}
   .hidden{display:none}
@@ -106,6 +107,7 @@
 
 <footer>
   <div id="note"></div>
+  <div class="chlink" onclick="exportChannels()" style="margin-top:10px">导出我录入的渠道额度（channels_manual.json）</div>
 </footer>
 
 <script src="data/latest.js"></script>
@@ -134,6 +136,36 @@ function toggleStar(code, ev){
   setWatch(w); render();
 }
 
+const CHKEY="qdii_channels_v1";
+function getManualChannels(){ try{return JSON.parse(localStorage.getItem(CHKEY))||{};}catch(e){return {};} }
+function allChannels(f){
+  const out=(f.channels||[]).slice();
+  const m=getManualChannels()[f.code]||{};
+  Object.keys(m).forEach(name=>{
+    out.push({id:"manual:"+name,name:name,kind:"manual",status:m[name].status||"LIMITED",
+      status_label:"手动",limit:m[name].limit,note:m[name].updated_at||""});
+  });
+  return out;
+}
+function addChannel(code, ev){
+  if(ev) ev.stopPropagation();
+  const name=(prompt("渠道名称，比如 同花顺 / 支付宝 / 微信")||"").trim();
+  if(!name) return;
+  const raw=(prompt(name+" 的今日额度（元），暂停申购就填 0")||"").trim();
+  if(raw==="") return;
+  const amount=Number(raw.replace(/[^0-9.]/g,""));
+  const store=getManualChannels();
+  store[code]=store[code]||{};
+  store[code][name]={limit:isFinite(amount)?amount:null,status:"LIMITED",updated_at:new Date().toISOString()};
+  localStorage.setItem(CHKEY,JSON.stringify(store));
+  render();
+}
+function exportChannels(){
+  const blob=new Blob([JSON.stringify({funds:getManualChannels()},null,2)],{type:"application/json"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download="channels_manual.json"; a.click();
+}
+
 function otcBig(f){
   if(f.status==="LIMITED" && f.limit!=null) return {text:"限购 ¥"+money(f.limit),cls:"mid"};
   if(f.status==="LIMITED") return {text:"限大额（未公布）",cls:"mid"};
@@ -146,12 +178,13 @@ function otcCard(f,isWatch){
   const idx = f.index==="NASDAQ100" ? '<span class="tag nq">纳指100</span>' :
               f.index==="SP500" ? '<span class="tag sp">标普500</span>' : "";
   const share = f.share ? `<span class="tag">${esc(f.share)}</span>` : "";
-  let src=[];
-  if(f.official) src.push(`<b style="color:#7fb9f0">官方</b> ${f.official.limit!=null?"¥"+money(f.official.limit):f.official.status_label}`);
-  if(f.thirdparty){ const t=f.thirdparty;
-    const v = t.limit!=null ? "¥"+money(t.limit) : (t.status==="LIMITED"?"未公布":t.status_label);
-    src.push(`第三方 ${v}`); }
-  if(!src.length) src.push("暂无数据");
+  const chans=allChannels(f);
+  const src = chans.length ? chans.map(ch=>{
+    const v = ch.limit!=null ? "¥"+money(ch.limit) : (ch.status==="LIMITED"?"未公布":(ch.status_label||""));
+    const nm = ch.kind==="manual" ? '<span style="color:#7f8b9c">手动·</span>'+esc(ch.name) : esc(ch.name);
+    const col = ch.kind==="official" ? ' style="color:#7fb9f0"' : '';
+    return `<b${col}>${nm}</b> ${v}`;
+  }).join("<br>") : "暂无数据";
   const delta=(DATA.changes||[]).find(c=>c.code===f.code);
   const dHtml=delta?`<span class="delta ${String(delta.kind).includes("下调")||String(delta.kind).includes("暂停")?"dn":""}">${esc(delta.kind)}</span>`:"";
   const note=f.note&&f.note.length>4?`<div class="note">${esc(f.note)}</div>`:"";
@@ -160,7 +193,8 @@ function otcCard(f,isWatch){
       <div class="t">${esc(f.name)}${dHtml}</div>
       <div class="m"><span>${f.code}</span>${idx}${share}</div>
     </div><button class="star ${isWatch?"on":""}" onclick="toggleStar('${f.code}',event)">★</button></div>
-    <div class="row2"><div class="big ${big.cls}">${big.text}</div><div class="src">${src.join("<br>")}</div></div>
+    <div class="row2"><div class="big ${big.cls}">${big.text}</div><div class="src">${src}</div></div>
+    <div class="chlink" onclick="addChannel('${f.code}',event)">＋ 录入渠道额度</div>
     ${note}</div>`;
 }
 

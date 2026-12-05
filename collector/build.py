@@ -31,6 +31,16 @@ COMPANIES = [
 
 INDEX_LABEL = {"NASDAQ100": "纳斯达克100", "SP500": "标普500"}
 
+# 名字里带这些的不是「纯」纳指100/标普500
+NON_PURE = ("等权", "精选", "生物", "科技", "医药", "消费", "信息", "半导体",
+            "红利", "增强", "价值", "成长", "低波", "金矿", "油气")
+
+
+def is_pure_index(name):
+    if not ("纳斯达克100" in name or "纳指100" in name or "标普500" in name):
+        return False
+    return not any(w in name for w in NON_PURE)
+
 STATUS_LABEL = {
     "OPEN": "开放申购",
     "LIMITED": "限大额",
@@ -146,6 +156,55 @@ def decide(em, official, manual):
     return "UNKNOWN", None, "none", "没有数据", False
 
 
+MANUAL_CHANNELS = {}
+
+
+def build_channels(em, official, manual, code):
+    """每个渠道一条：官方（自动）+ 东财（自动）+ 手动录入的渠道。"""
+    rows = []
+    if official:
+        rows.append({
+            "id": "official",
+            "name": official.get("source", "基金公司官方"),
+            "kind": "official",
+            "status": official["status"],
+            "status_label": STATUS_LABEL.get(official["status"], official["status"]),
+            "limit": official.get("limit"),
+            "note": "官方直销",
+        })
+    elif manual:
+        rows.append({
+            "id": "official",
+            "name": "官方（手动）",
+            "kind": "manual",
+            "status": manual.get("status", "UNKNOWN"),
+            "status_label": STATUS_LABEL.get(manual.get("status", "UNKNOWN"), ""),
+            "limit": manual.get("limit"),
+            "note": manual.get("updated_at", "")[:16],
+        })
+    if em:
+        rows.append({
+            "id": "eastmoney",
+            "name": "东方财富",
+            "kind": "thirdparty",
+            "status": em["status"],
+            "status_label": STATUS_LABEL.get(em["status"], em["status"]),
+            "limit": em["limit"],
+            "note": "",
+        })
+    for name, info in (MANUAL_CHANNELS.get(code) or {}).items():
+        rows.append({
+            "id": "manual:" + name,
+            "name": name,
+            "kind": "manual",
+            "status": info.get("status", "LIMITED"),
+            "status_label": info.get("status_label", "手动"),
+            "limit": info.get("limit"),
+            "note": str(info.get("updated_at", ""))[:16],
+        })
+    return rows
+
+
 def main():
     candidates = load_json(DATA / "candidates.json", {}).get("candidates", [])
     if not candidates:
@@ -155,6 +214,8 @@ def main():
     codes = {c["fund_code"] for c in candidates}
     official_map, official_errors = get_official(codes)
     manual_map = load_json(DATA / "official_manual.json", {}).get("funds", {})
+    global MANUAL_CHANNELS
+    MANUAL_CHANNELS = load_json(DATA / "channels_manual.json", {}).get("funds", {})
 
     prev = load_json(DATA / "latest.json", {})
     prev_by_code = {f["code"]: f for f in prev.get("funds", [])}
@@ -164,6 +225,8 @@ def main():
     for c in candidates:
         code = c["fund_code"]
         name = c["fund_name"]
+        if not is_pure_index(name):
+            continue
         em = em_map.get(code)
         official = official_map.get(code)
         manual = manual_map.get(code)
@@ -195,6 +258,7 @@ def main():
                 "status_label": STATUS_LABEL.get(em["status"], em["status"]),
                 "limit": em["limit"],
             },
+            "channels": build_channels(em, official, manual, code),
             "official": None if not official else {
                 "status": official["status"],
                 "status_label": STATUS_LABEL.get(official["status"], official["status"]),
