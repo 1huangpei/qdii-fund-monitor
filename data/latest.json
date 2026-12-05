@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:27:28+00:00",
+  "generated_at": "2026-12-05T17:35:31+00:00",
   "trade_date": "2026-12-06",
   "summary": {
     "total": 98,
@@ -16,15 +16,7 @@
     "etf_with_premium": 16,
     "etf_min_premium": 7.01
   },
-  "changes": [
-    {
-      "code": "513650",
-      "name": "标普500ETF南方",
-      "kind": "状态变为场内交易",
-      "from": "开放申购",
-      "to": "场内交易"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "funds": [
     {
