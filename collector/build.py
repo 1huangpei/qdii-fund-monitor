@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .fetch_eastmoney import fetch as fetch_eastmoney_source, extract_datas, normalize, URL as EM_URL
 from .official import all_adapters
+from .fetch_etf import collect as collect_etf
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -239,6 +240,18 @@ def main():
         "official_companies": official_companies,
     }
 
+    try:
+        etf_payload = collect_etf()
+    except Exception as exc:
+        etf_payload = {"etfs": [], "error": str(exc)}
+
+    etfs = etf_payload.get("etfs") or []
+    summary["etf_total"] = len(etfs)
+    summary["etf_with_premium"] = sum(1 for e in etfs if e.get("premium_pct") is not None)
+    summary["etf_min_premium"] = min(
+        (e["premium_pct"] for e in etfs if e.get("premium_pct") is not None), default=None
+    )
+
     payload = {
         "generated_at": now_utc(),
         "trade_date": trade_date(),
@@ -246,6 +259,8 @@ def main():
         "changes": changes,
         "errors": official_errors,
         "funds": funds,
+        "etfs": etfs,
+        "etf_note": etf_payload.get("note", ""),
     }
     (DATA / "latest.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n", "utf-8"
@@ -265,8 +280,12 @@ def main():
         json.dumps(history, ensure_ascii=False, indent=2) + "\n", "utf-8"
     )
 
+    (DATA / "quota_etf.json").write_text(
+        json.dumps(etf_payload, ensure_ascii=False, indent=2) + "\n", "utf-8"
+    )
     print(
         f"可买 {summary['buyable']} / 暂停 {summary['suspended']} / 未知 {summary['unknown']}，"
+        f"场内 {summary['etf_total']} 只，"
         f"官方覆盖 {summary['official_covered']} 只（{', '.join(official_companies) or '无'}），"
         f"本次变化 {len(changes)} 条"
     )
