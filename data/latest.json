@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:11:49+00:00",
+  "generated_at": "2026-12-05T21:13:08+00:00",
   "trade_date": "2026-12-06",
   "summary": {
     "total": 96,
@@ -16,29 +16,7 @@
     "etf_with_premium": 16,
     "etf_min_premium": 7.01
   },
-  "changes": [
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "kind": "额度上调",
-      "from": 5,
-      "to": 50
-    },
-    {
-      "code": "008971",
-      "name": "大成纳斯达克100ETF联接(QDII)C",
-      "kind": "额度上调",
-      "from": 5,
-      "to": 50
-    },
-    {
-      "code": "021778",
-      "name": "广发纳指100ETF联接(QDII)人民币F",
-      "kind": "额度上调",
-      "from": null,
-      "to": 200
-    }
-  ],
+  "changes": [],
   "errors": [],
   "funds": [
     {
