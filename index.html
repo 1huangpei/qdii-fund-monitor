@@ -62,6 +62,19 @@
     color:var(--green);margin-left:6px}
   .delta.dn{background:#33191a;color:#ff8a8a}
   .chlink{margin-top:8px;font-size:11.5px;color:#5f7fa6;cursor:pointer}
+  .mini{background:var(--card);border:1px solid var(--line);color:#9fc3eb;border-radius:9px;
+    padding:6px 11px;font-size:12.5px;cursor:pointer}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;display:flex;align-items:flex-end}
+  .sheet{background:var(--card2);width:100%;border-radius:16px 16px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));max-height:88vh;overflow:auto}
+  .sheet-h{display:flex;justify-content:space-between;align-items:center;font-weight:650;margin-bottom:10px}
+  .sheet label{display:block;font-size:12px;color:var(--muted);margin:10px 0 5px}
+  .sheet input,.sheet select,.sheet textarea{width:100%;background:var(--bg);border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;color:var(--text);font-size:15px;outline:none}
+  .btn{width:100%;margin-top:14px;padding:12px;border-radius:11px;border:none;background:var(--blue);
+    color:#06121f;font-size:15px;font-weight:650;cursor:pointer}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:#9fc3eb;font-weight:500}
+  .sep{font-size:11.5px;color:#7a879a;margin:16px 0 6px;line-height:1.6}
+  .x{color:var(--muted);font-size:18px;cursor:pointer;padding:0 4px}
   .empty{color:var(--muted);font-size:13px;padding:22px 4px;text-align:center}
   footer{margin-top:20px;color:#5b6778;font-size:11px;line-height:1.7}
   .hidden{display:none}
@@ -71,6 +84,7 @@
 <header>
   <h1>今天能买吗 · QDII 额度</h1>
   <div class="sub" id="meta">加载中…</div>
+  <div style="margin-top:8px"><button class="mini" onclick="openManual()">✎ 手动录入额度</button></div>
   <div class="market" id="market">
     <button data-m="otc" class="on">场外申购</button>
     <button data-m="etf">场内 ETF</button>
@@ -104,6 +118,26 @@
 
 <h2 id="allTitle">全部 <span id="count" style="color:#5c6879"></span></h2>
 <div id="allList"></div>
+
+<div id="modal" class="modal hidden">
+  <div class="sheet">
+    <div class="sheet-h"><span>手动录入官方额度</span><span class="x" onclick="closeManual()">✕</span></div>
+    <label>基金代码</label>
+    <input id="mCode" inputmode="numeric" maxlength="6" placeholder="例如 021778">
+    <label>单日额度（元）</label>
+    <input id="mLimit" inputmode="decimal" placeholder="例如 200，留空表示未知">
+    <label>申购状态</label>
+    <select id="mStatus">
+      <option value="LIMITED">限大额</option>
+      <option value="SUSPENDED">暂停申购</option>
+      <option value="OPEN">无限制</option>
+    </select>
+    <button class="btn" onclick="saveManual()">保存这一只</button>
+    <div class="sep">或者批量粘贴，每行「代码 额度」：额度写 0 表示暂停，-1 表示无限制</div>
+    <textarea id="mBatch" rows="4" placeholder="021778 200&#10;000834 50&#10;008971 50"></textarea>
+    <button class="btn ghost" onclick="saveBatch()">批量保存</button>
+  </div>
+</div>
 
 <footer>
   <div id="note"></div>
@@ -147,18 +181,51 @@ function allChannels(f){
   });
   return out;
 }
-function addOfficial(code, ev){
+function openManual(code, ev){
   if(ev) ev.stopPropagation();
-  const raw=(prompt("官方 App 里显示的今日额度（元）。暂停申购填 0，没限额填 -1")||"").trim();
-  if(raw==="") return;
-  const n=Number(raw.replace(/[^0-9.\-]/g,""));
-  const limit = n<0 ? null : n;
-  const status = n===0 ? "SUSPENDED" : (n<0 ? "OPEN" : "LIMITED");
+  document.getElementById("modal").classList.remove("hidden");
+  document.getElementById("mCode").value = code || "";
+  document.getElementById("mLimit").value = "";
+  document.getElementById("mStatus").value = "LIMITED";
+  const m = code ? localOfficial(code) : null;
+  if(m){
+    document.getElementById("mLimit").value = m.limit==null ? "" : String(m.limit);
+    document.getElementById("mStatus").value = m.status || "LIMITED";
+  }
+}
+function closeManual(){ document.getElementById("modal").classList.add("hidden"); }
+function putManual(code, limit, status){
   const store=getManualChannels();
   store[code]=store[code]||{};
   store[code]["官方（手动）"]={limit:limit,status:status,updated_at:new Date().toISOString()};
   localStorage.setItem(CHKEY,JSON.stringify(store));
-  render();
+}
+function saveManual(){
+  const code=(document.getElementById("mCode").value||"").trim();
+  if(!/^\d{6}$/.test(code)){ alert("请输入 6 位基金代码"); return; }
+  const raw=(document.getElementById("mLimit").value||"").trim();
+  const status=document.getElementById("mStatus").value;
+  let limit=null;
+  if(raw!==""){ const n=Number(raw.replace(/[^0-9.]/g,"")); limit=isFinite(n)?n:null; }
+  putManual(code, limit, status);
+  closeManual(); render();
+}
+function saveBatch(){
+  const text=(document.getElementById("mBatch").value||"").trim();
+  if(!text) return;
+  let n=0;
+  text.split(/\n+/).forEach(line=>{
+    const m=line.trim().match(/^(\d{6})\s+(.+)$/);
+    if(!m) return;
+    const code=m[1]; const raw=m[2].trim();
+    if(/暂停/.test(raw)){ putManual(code,null,"SUSPENDED"); n++; return; }
+    if(/无限|不限|-1/.test(raw)){ putManual(code,null,"OPEN"); n++; return; }
+    const num=Number(raw.replace(/[^0-9.]/g,""));
+    if(isFinite(num) && raw.replace(/[^0-9.]/g,"")!==""){ putManual(code,num,num===0?"SUSPENDED":"LIMITED"); n++; }
+  });
+  document.getElementById("mBatch").value="";
+  closeManual(); render();
+  if(n) alert("已保存 "+n+" 条");
 }
 function localOfficial(code){
   const m=(getManualChannels()[code]||{})["官方（手动）"];
@@ -204,7 +271,7 @@ function otcCard(f,isWatch){
       <div class="m"><span>${f.code}</span>${idx}${share}${(f.limit_source==="manual"||localOfficial(f.code))?'<span class="tag">手动额度</span>':""}</div>
     </div><button class="star ${isWatch?"on":""}" onclick="toggleStar('${f.code}',event)">★</button></div>
     <div class="row2"><div class="big ${big.cls}">${big.text}</div><div class="src">${src}</div></div>
-    <div class="chlink" onclick="addOfficial('${f.code}',event)">✎ 填写官方额度</div>
+    <div class="chlink" onclick="openManual('${f.code}',event)">✎ 填写官方额度</div>
     ${note}</div>`;
 }
 
