@@ -220,7 +220,8 @@ function etfCard(e,isWatch){
   return `<div class="card ${isWatch?"watch":""}">
     <div class="row1"><div class="nm">
       <div class="t">${esc(e.name)}</div>
-      <div class="m"><span>${e.code}</span><span class="tag etf">场内</span>${idx}<span>成交 ${(e.turnover/1e8).toFixed(2)}亿</span></div>
+      <div class="m"><span>${e.code}</span><span class="tag etf">场内</span>${idx}</div>
+      <div class="m">${e.scale_yi?("<span>规模 "+e.scale_yi+"亿</span>"):""}<span>成交 ${(e.turnover/1e8).toFixed(2)}亿</span></div>
     </div><button class="star ${isWatch?"on":""}" onclick="toggleStar('${e.code}',event)">★</button></div>
     <div class="row2"><div class="big ${big.cls}">${big.text}</div>
       <div class="src">现价 ${e.price}<br>净值 ${e.nav==null?"—":e.nav}${e.nav_date?" ("+e.nav_date.slice(5)+")":""}<br>${verdict}</div></div>
@@ -273,7 +274,7 @@ function render(){
     `${DATA.trade_date} · 每天 10:00 更新 · 场外 ${funds.length} 只 · 场内 ${etfs.length} 只`;
   document.getElementById("cap").classList.toggle("hidden", market!=="etf");
   document.getElementById("hint").textContent = market==="etf"
-    ? "场内溢价 = 现价 ÷ 最新净值 − 1，净值通常滞后一个交易日。超过上限就不要买，回去看场外。"
+    ? "场内溢价 = 现价 ÷ 最新净值 − 1，净值通常滞后一个交易日。场内没有单日限购额度，规模小、成交额低的别碰；溢价超上限就不要买。"
     : "场外是主渠道：官方额度优先，没有官方数据的显示第三方额度。";
   document.getElementById("metrics").innerHTML = market==="otc"
     ? metricsOtc(DATA.summary||{}) : metricsEtf(etfs);

@@ -23,9 +23,12 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 SINA = "https://hq.sinajs.cn/list={}"
+ULIST = ("https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&invt=2"
+         "&fields=f12,f13,f14,f2,f3,f116,f168,f48&secids={}")
 NAV_API = "https://api.fund.eastmoney.com/f10/lsjz?fundCode={}&pageIndex=1&pageSize=1"
 
 UA = "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+DESKTOP_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
 # 已知的场内纳指 100 / 标普 500 ETF。新发产品在这里补一行即可。
 SEED = [
@@ -84,6 +87,60 @@ def fetch_prices(codes):
                 continue
             out[code] = {"price": price, "prev_close": prev, "amount": amount, "name": parts[0]}
     return out
+
+
+def fetch_scale(codes):
+    """规模（总市值）、换手率、成交额，一次批量拿。"""
+    out = {}
+    secids = ",".join(("1." if c.startswith("5") else "0.") + c for c in codes)
+    for i in range(2):
+        try:
+            req = urllib.request.Request(
+                ULIST.format(secids),
+                headers={"User-Agent": UA, "Referer": "https://quote.eastmoney.com/"},
+            )
+            obj = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace"))
+            for row in (obj.get("data") or {}).get("diff") or []:
+                code = str(row.get("f12") or "")
+                if code:
+                    def num(v):
+                        try:
+                            f = float(v)
+                            return f if f > 0 else None
+                        except (TypeError, ValueError):
+                            return None
+                    out[code] = {
+                        "scale": num(row.get("f116")),
+                        "turnover_rate": num(row.get("f168")),
+                    }
+            return out
+        except Exception:
+            time.sleep(2)
+    return out
+
+
+def fetch_scale_yi(code, retries=2):
+    """从天天基金详情页解析「规模：197.66亿元」。"""
+    for i in range(retries + 1):
+        try:
+            req = urllib.request.Request(
+                f"https://fund.eastmoney.com/{code}.html",
+                headers={"User-Agent": DESKTOP_UA, "Referer": "https://fund.eastmoney.com/", "Accept-Encoding": "gzip"},
+            )
+            raw = urllib.request.urlopen(req, timeout=20).read()
+            if raw[:2] == b"\x1f\x8b":
+                import gzip
+                raw = gzip.decompress(raw)
+            text = raw.decode("utf-8", "replace")
+            m = re.search(r"规模[^0-9]{0,60}([\d.]+)\s*亿元", text)
+            if m:
+                return float(m.group(1))
+            return None
+        except Exception:
+            if i == retries:
+                return None
+            time.sleep(1.5)
+    return None
 
 
 def fetch_nav(code, retries=2):
@@ -164,6 +221,7 @@ def collect():
             index = live_index
             name = seed_names.get(code) or live_name
         nav = fetch_nav(code)
+        rec_scale = fetch_scale_yi(code)
         rec = {
             "code": code,
             "name": name,
@@ -173,10 +231,12 @@ def collect():
             "prev_close": p["prev_close"],
             "change_pct": round((p["price"] / p["prev_close"] - 1) * 100, 2) if p["prev_close"] else None,
             "turnover": p["amount"],
+            "scale_yi": None,
             "nav": None,
             "nav_date": None,
             "premium_pct": None,
         }
+        rec["scale_yi"] = rec_scale
         if nav and nav["nav"] > 0:
             rec["nav"] = nav["nav"]
             rec["nav_date"] = nav["nav_date"]
