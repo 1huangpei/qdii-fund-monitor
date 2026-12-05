@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: qdii-daily
@@ -29,6 +30,40 @@ jobs:
 
       - name: 抓取并合并额度
         run: python -m collector.build
+
+      - name: 额度有变化时开一条 issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const d = JSON.parse(fs.readFileSync('data/latest.json', 'utf8'));
+            const changes = d.changes || [];
+            if (changes.length === 0) {
+              core.info('今天没有变化，不建 issue');
+              return;
+            }
+            const title = `额度变化 ${d.trade_date}`;
+            const body = [
+              `共 ${changes.length} 条变化：`,
+              '',
+              ...changes.map(c => `- ${c.name}（${c.code}）：${c.kind}（${c.from ?? '—'} → ${c.to ?? '—'}）`),
+              '',
+              `页面：https://1huangpei.github.io/qdii-fund-monitor/`,
+            ].join('\n');
+            const existing = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: 'open', labels: 'quota-change', per_page: 5,
+            });
+            const same = existing.data.find(i => i.title === title);
+            if (same) {
+              core.info('今天的 issue 已存在：' + same.html_url);
+              return;
+            }
+            const created = await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title, body, labels: ['quota-change'],
+            });
+            core.info('已创建：' + created.data.html_url);
 
       - name: 提交数据
         run: |
