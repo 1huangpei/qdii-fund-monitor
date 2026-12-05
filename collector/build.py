@@ -11,7 +11,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .fetch_eastmoney import fetch as fetch_eastmoney_source, extract_datas, normalize, URL as EM_URL
+from .fetch_eastmoney import fetch as fetch_eastmoney_source, extract_datas, normalize, is_pure_index, URL as EM_URL
 from .official import all_adapters
 from .fetch_etf import collect as collect_etf
 
@@ -94,16 +94,17 @@ def load_json(path, default):
 
 
 def get_eastmoney():
-    candidates = load_json(DATA / "candidates.json", {}).get("candidates", [])
-    wanted = {c["fund_code"]: c for c in candidates}
     raw = fetch_eastmoney_source(EM_URL)
     rows = extract_datas(raw)
     found = {}
     for item in rows:
         if not isinstance(item, list) or len(item) < 13:
             continue
-        rec = normalize(item, wanted)
-        if rec:
+        name = str(item[1] or "").strip()
+        if not is_pure_index(name):
+            continue
+        rec = normalize(item, {str(item[0]).strip(): {"fund_name": name}})
+        if rec and rec["status"] != "EXCHANGE":   # 场内 ETF 单独在场内页
             found[rec["code"]] = rec
     (DATA / "quota_eastmoney.json").write_text(
         json.dumps(
@@ -215,11 +216,16 @@ def build_channels(em, official, manual, code):
 
 
 def main():
-    candidates = load_json(DATA / "candidates.json", {}).get("candidates", [])
-    if not candidates:
-        raise SystemExit("data/candidates.json 缺失或为空")
-
     em_map = get_eastmoney()
+    if not em_map:
+        raise SystemExit("东方财富没有返回任何基金")
+
+    # 基金清单直接来自全市场结果；名字、指数分类都以行情源为准
+    candidates = []
+    for code, rec in em_map.items():
+        name = rec["name"]
+        idx = "SP500" if "标普500" in name else "NASDAQ100"
+        candidates.append({"fund_code": code, "fund_name": name, "index_type": idx})
     codes = {c["fund_code"] for c in candidates}
     company_map = {c["fund_code"]: company_of(c["fund_name"]) for c in candidates}
     official_map, official_errors = get_official(codes, company_map)

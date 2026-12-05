@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T21:08:27+00:00",
+  "generated_at": "2026-12-05T21:11:49+00:00",
   "trade_date": "2026-12-06",
   "summary": {
-    "total": 98,
-    "buyable": 31,
-    "suspended": 54,
+    "total": 96,
+    "buyable": 32,
+    "suspended": 55,
     "unknown": 5,
-    "thirdparty_covered": 98,
-    "official_covered": 14,
+    "thirdparty_covered": 96,
+    "official_covered": 17,
     "official_companies": [
       "南方基金",
       "博时"
@@ -16,7 +16,29 @@
     "etf_with_premium": 16,
     "etf_min_premium": 7.01
   },
-  "changes": [],
+  "changes": [
+    {
+      "code": "000834",
+      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "kind": "额度上调",
+      "from": 5,
+      "to": 50
+    },
+    {
+      "code": "008971",
+      "name": "大成纳斯达克100ETF联接(QDII)C",
+      "kind": "额度上调",
+      "from": 5,
+      "to": 50
+    },
+    {
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "kind": "额度上调",
+      "from": null,
+      "to": 200
+    }
+  ],
   "errors": [],
   "funds": [
     {
@@ -50,8 +72,8 @@
         }
       ],
       "official": null,
-      "nav": "1.1134",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "000834",
@@ -63,16 +85,25 @@
       "status": "LIMITED",
       "status_label": "限大额",
       "buyable": true,
-      "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 50,
+      "limit_source": "manual",
+      "verified": true,
+      "note": "手动录入 2026-12-06T05:30",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
         "limit": 5
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "官方（手动）",
+          "kind": "manual",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-12-06T05:30"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -84,8 +115,8 @@
         }
       ],
       "official": null,
-      "nav": "5.7280",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "003722",
@@ -118,8 +149,8 @@
         }
       ],
       "official": null,
-      "nav": "0.6131",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "006479",
@@ -152,8 +183,8 @@
         }
       ],
       "official": null,
-      "nav": "7.3344",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "006480",
@@ -186,8 +217,8 @@
         }
       ],
       "official": null,
-      "nav": "1.0934",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "008971",
@@ -199,16 +230,25 @@
       "status": "LIMITED",
       "status_label": "限大额",
       "buyable": true,
-      "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 50,
+      "limit_source": "manual",
+      "verified": true,
+      "note": "手动录入 2026-12-06T05:30",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
         "limit": 5
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "官方（手动）",
+          "kind": "manual",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-12-06T05:30"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -220,8 +260,8 @@
         }
       ],
       "official": null,
-      "nav": "5.6703",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012751",
@@ -254,8 +294,8 @@
         }
       ],
       "official": null,
-      "nav": "0.4756",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012752",
@@ -288,8 +328,8 @@
         }
       ],
       "official": null,
-      "nav": "3.0850",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012753",
@@ -322,8 +362,8 @@
         }
       ],
       "official": null,
-      "nav": "0.4599",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012870",
@@ -356,8 +396,8 @@
         }
       ],
       "official": null,
-      "nav": "4.0371",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012871",
@@ -390,8 +430,8 @@
         }
       ],
       "official": null,
-      "nav": "0.6018",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "014978",
@@ -424,8 +464,8 @@
         }
       ],
       "official": null,
-      "nav": "7.3503",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "015299",
@@ -458,8 +498,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8766",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "015300",
@@ -492,8 +532,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8507",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "015518",
@@ -526,8 +566,8 @@
         }
       ],
       "official": null,
-      "nav": "0.2819",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016055",
@@ -575,8 +615,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/016055.html"
       },
-      "nav": "1.9591",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016056",
@@ -624,8 +664,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/016056.html"
       },
-      "nav": "0.2921",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016057",
@@ -673,8 +713,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/016057.html"
       },
-      "nav": "1.9321",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016058",
@@ -722,8 +762,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/016058.html"
       },
-      "nav": "0.2880",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016452",
@@ -771,8 +811,8 @@
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
-      "nav": "2.1100",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016453",
@@ -820,8 +860,8 @@
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
-      "nav": "2.1001",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016532",
@@ -854,8 +894,8 @@
         }
       ],
       "official": null,
-      "nav": "2.0121",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016533",
@@ -888,8 +928,8 @@
         }
       ],
       "official": null,
-      "nav": "1.9881",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016534",
@@ -922,8 +962,8 @@
         }
       ],
       "official": null,
-      "nav": "0.3000",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "016535",
@@ -956,8 +996,8 @@
         }
       ],
       "official": null,
-      "nav": "0.2964",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018043",
@@ -990,8 +1030,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8760",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018044",
@@ -1024,8 +1064,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8593",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018966",
@@ -1058,8 +1098,8 @@
         }
       ],
       "official": null,
-      "nav": "1.4984",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018967",
@@ -1092,8 +1132,8 @@
         }
       ],
       "official": null,
-      "nav": "1.4788",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018968",
@@ -1126,8 +1166,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6042",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018969",
@@ -1160,8 +1200,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6141",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019172",
@@ -1194,8 +1234,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6176",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019173",
@@ -1228,8 +1268,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6015",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019174",
@@ -1262,8 +1302,8 @@
         }
       ],
       "official": null,
-      "nav": "1.7232",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019175",
@@ -1296,8 +1336,8 @@
         }
       ],
       "official": null,
-      "nav": "1.7144",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019441",
@@ -1330,8 +1370,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5580",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019442",
@@ -1364,8 +1404,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5471",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019524",
@@ -1398,8 +1438,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5240",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019525",
@@ -1432,8 +1472,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5102",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019547",
@@ -1466,8 +1506,8 @@
         }
       ],
       "official": null,
-      "nav": "1.4578",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019548",
@@ -1500,8 +1540,8 @@
         }
       ],
       "official": null,
-      "nav": "1.4405",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019736",
@@ -1534,8 +1574,8 @@
         }
       ],
       "official": null,
-      "nav": "1.3747",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019737",
@@ -1568,8 +1608,8 @@
         }
       ],
       "official": null,
-      "nav": "1.3643",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019738",
@@ -1602,8 +1642,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019739",
@@ -1636,8 +1676,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "021000",
@@ -1685,8 +1725,8 @@
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
-      "nav": "2.1099",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "021773",
@@ -1719,8 +1759,51 @@
         }
       ],
       "official": null,
-      "nav": "1.4949",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
+    },
+    {
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "company": "广发",
+      "share": "F",
+      "status": "LIMITED",
+      "status_label": "限大额",
+      "buyable": true,
+      "limit": 200,
+      "limit_source": "manual",
+      "verified": true,
+      "note": "手动录入 2026-12-06T05:30",
+      "thirdparty": {
+        "status": "LIMITED",
+        "status_label": "限大额",
+        "limit": null
+      },
+      "channels": [
+        {
+          "id": "official",
+          "name": "官方（手动）",
+          "kind": "manual",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 200,
+          "note": "2026-12-06T05:30"
+        },
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": null,
+          "note": ""
+        }
+      ],
+      "official": null,
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "021838",
@@ -1753,8 +1836,8 @@
         }
       ],
       "official": null,
-      "nav": "1.9937",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "022525",
@@ -1787,8 +1870,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8553",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "022664",
@@ -1821,8 +1904,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5216",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "023422",
@@ -1855,8 +1938,8 @@
         }
       ],
       "official": null,
-      "nav": "3.0997",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "024237",
@@ -1904,8 +1987,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/024237.html"
       },
-      "nav": "1.9541",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "030171",
@@ -1938,8 +2021,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "030178",
@@ -1972,8 +2055,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8760",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "030574",
@@ -2006,8 +2089,8 @@
         }
       ],
       "official": null,
-      "nav": "1.4984",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "030911",
@@ -2040,8 +2123,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "030959",
@@ -2074,8 +2157,8 @@
         }
       ],
       "official": null,
-      "nav": "7.4686",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "031065",
@@ -2108,8 +2191,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "031256",
@@ -2142,8 +2225,8 @@
         }
       ],
       "official": null,
-      "nav": "1.5580",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "031611",
@@ -2176,8 +2259,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "032025",
@@ -2225,8 +2308,8 @@
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "032048",
@@ -2259,8 +2342,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "040046",
@@ -2293,8 +2376,8 @@
         }
       ],
       "official": null,
-      "nav": "7.5087",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "040047",
@@ -2327,8 +2410,8 @@
         }
       ],
       "official": null,
-      "nav": "1.1194",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "040048",
@@ -2361,76 +2444,8 @@
         }
       ],
       "official": null,
-      "nav": "1.1194",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "159513",
-      "name": "纳斯达克100ETF大成",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "channels": [
-        {
-          "id": "eastmoney",
-          "name": "东方财富",
-          "kind": "thirdparty",
-          "status": "EXCHANGE",
-          "status_label": "场内交易",
-          "limit": null,
-          "note": ""
-        }
-      ],
-      "official": null,
-      "nav": "1.5210",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "159659",
-      "name": "纳斯达克100ETF招商",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "channels": [
-        {
-          "id": "eastmoney",
-          "name": "东方财富",
-          "kind": "thirdparty",
-          "status": "EXCHANGE",
-          "status_label": "场内交易",
-          "limit": null,
-          "note": ""
-        }
-      ],
-      "official": null,
-      "nav": "1.9769",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "160213",
@@ -2463,8 +2478,8 @@
         }
       ],
       "official": null,
-      "nav": "4.0950",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "161130",
@@ -2497,8 +2512,8 @@
         }
       ],
       "official": null,
-      "nav": "4.1126",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "270042",
@@ -2531,8 +2546,42 @@
         }
       ],
       "official": null,
-      "nav": "7.4686",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
+    },
+    {
+      "code": "513390",
+      "name": "纳指100ETF博时",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "company": "",
+      "share": "",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
+      "thirdparty": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
+      },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
+      "official": null,
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "539001",
@@ -2565,8 +2614,8 @@
         }
       ],
       "official": null,
-      "nav": "3.1906",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "003718",
@@ -2599,8 +2648,8 @@
         }
       ],
       "official": null,
-      "nav": "0.4495",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "006075",
@@ -2648,8 +2697,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/006075.html"
       },
-      "nav": "5.1824",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "007721",
@@ -2682,8 +2731,8 @@
         }
       ],
       "official": null,
-      "nav": "2.1624",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "007722",
@@ -2716,8 +2765,8 @@
         }
       ],
       "official": null,
-      "nav": "2.1210",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012860",
@@ -2750,8 +2799,8 @@
         }
       ],
       "official": null,
-      "nav": "2.9598",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "012861",
@@ -2784,8 +2833,8 @@
         }
       ],
       "official": null,
-      "nav": "0.4412",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "013425",
@@ -2833,8 +2882,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/013425.html"
       },
-      "nav": "0.7986",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "013499",
@@ -2882,8 +2931,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/013499.html"
       },
-      "nav": "0.7726",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "017028",
@@ -2916,8 +2965,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6537",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "017030",
@@ -2950,8 +2999,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6338",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "017641",
@@ -2984,8 +3033,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6333",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "017642",
@@ -3018,8 +3067,8 @@
         }
       ],
       "official": null,
-      "nav": "0.2435",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "017643",
@@ -3052,8 +3101,8 @@
         }
       ],
       "official": null,
-      "nav": "0.2435",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018064",
@@ -3086,8 +3135,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6356",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018065",
@@ -3120,8 +3169,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6182",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018066",
@@ -3154,8 +3203,8 @@
         }
       ],
       "official": null,
-      "nav": "0.2457",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "018738",
@@ -3203,8 +3252,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/018738.html"
       },
-      "nav": "5.3553",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "019305",
@@ -3237,8 +3286,8 @@
         }
       ],
       "official": null,
-      "nav": "1.6166",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "022523",
@@ -3271,8 +3320,8 @@
         }
       ],
       "official": null,
-      "nav": "2.1203",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "031530",
@@ -3305,8 +3354,8 @@
         }
       ],
       "official": null,
-      "nav": "2.1624",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "031837",
@@ -3339,8 +3388,8 @@
         }
       ],
       "official": null,
-      "nav": "",
-      "nav_date": ""
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "050025",
@@ -3388,8 +3437,8 @@
         "source": "博时",
         "url": "https://www.bosera.com/fund/050025.html"
       },
-      "nav": "5.3571",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "159612",
@@ -3422,42 +3471,8 @@
         }
       ],
       "official": null,
-      "nav": "1.8415",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "channels": [
-        {
-          "id": "eastmoney",
-          "name": "东方财富",
-          "kind": "thirdparty",
-          "status": "EXCHANGE",
-          "status_label": "场内交易",
-          "limit": null,
-          "note": ""
-        }
-      ],
-      "official": null,
-      "nav": "1.7951",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "161125",
@@ -3490,8 +3505,8 @@
         }
       ],
       "official": null,
-      "nav": "3.0149",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     },
     {
       "code": "513500",
@@ -3524,42 +3539,8 @@
         }
       ],
       "official": null,
-      "nav": "2.3477",
-      "nav_date": "12-02"
-    },
-    {
-      "code": "513650",
-      "name": "标普500ETF南方",
-      "index": "SP500",
-      "index_label": "标普500",
-      "company": "",
-      "share": "",
-      "status": "EXCHANGE",
-      "status_label": "场内交易",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "EXCHANGE",
-        "status_label": "场内交易",
-        "limit": null
-      },
-      "channels": [
-        {
-          "id": "eastmoney",
-          "name": "东方财富",
-          "kind": "thirdparty",
-          "status": "EXCHANGE",
-          "status_label": "场内交易",
-          "limit": null,
-          "note": ""
-        }
-      ],
-      "official": null,
-      "nav": "1.7891",
-      "nav_date": "12-02"
+      "nav": null,
+      "nav_date": null
     }
   ],
   "etfs": [

@@ -201,10 +201,10 @@ function otcCard(f,isWatch){
   return `<div class="card ${isWatch?"watch":""}">
     <div class="row1"><div class="nm">
       <div class="t">${esc(f.name)}${dHtml}</div>
-      <div class="m"><span>${f.code}</span>${idx}${share}</div>
+      <div class="m"><span>${f.code}</span>${idx}${share}${(f.limit_source==="manual"||localOfficial(f.code))?'<span class="tag">手动额度</span>':""}</div>
     </div><button class="star ${isWatch?"on":""}" onclick="toggleStar('${f.code}',event)">★</button></div>
     <div class="row2"><div class="big ${big.cls}">${big.text}</div><div class="src">${src}</div></div>
-    <div class="chlink" onclick="addOfficial('${f.code}',event)">＋ 录入官方额度</div>
+    <div class="chlink" onclick="addOfficial('${f.code}',event)">✎ 填写官方额度</div>
     ${note}</div>`;
 }
 

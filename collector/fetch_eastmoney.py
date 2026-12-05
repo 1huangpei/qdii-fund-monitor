@@ -115,6 +115,16 @@ def parse_limit(raw_limit):
     return (int(amount) if amount.is_integer() else amount), "LIMITED"
 
 
+NON_PURE = ("等权", "精选", "生物", "科技", "医药", "消费", "信息", "半导体",
+            "红利", "增强", "价值", "成长", "低波", "金矿", "油气")
+
+
+def is_pure_index(name):
+    if not ("纳斯达克100" in name or "纳指100" in name or "标普500" in name):
+        return False
+    return not any(w in name for w in NON_PURE)
+
+
 def normalize(item, wanted):
     code = str(item[0]).strip()
     if code not in wanted:
@@ -142,9 +152,6 @@ def normalize(item, wanted):
 
 
 def main():
-    candidates = json.loads((DATA / "candidates.json").read_text("utf-8"))
-    wanted = {c["fund_code"]: c for c in candidates["candidates"]}
-
     raw = fetch(URL)
     rows = extract_datas(raw)
 
@@ -152,7 +159,10 @@ def main():
     for item in rows:
         if not isinstance(item, list) or len(item) < 13:
             continue
-        rec = normalize(item, wanted)
+        name = str(item[1] or "").strip()
+        if not is_pure_index(name):
+            continue
+        rec = normalize(item, {str(item[0]).strip(): {"fund_name": name}})
         if rec:
             funds[rec["code"]] = rec
 

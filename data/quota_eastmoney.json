@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:08:12+00:00",
+  "generated_at": "2026-12-05T21:11:36+00:00",
   "source": "eastmoney",
   "funds": {
     "000055": {
@@ -92,16 +92,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "008401": {
-      "code": "008401",
-      "name": "大成标普500等权重指数(QDII)C人民币",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 50,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
     "008971": {
       "code": "008971",
       "name": "大成纳斯达克100ETF联接(QDII)C",
@@ -182,16 +172,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "013404": {
-      "code": "013404",
-      "name": "大成标普500等权重指数(QDII)A美元",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
     "013425": {
       "code": "013425",
       "name": "博时标普500ETF联接美元汇(QDII)A",
@@ -249,16 +229,6 @@
       "raw_status": "暂停申购",
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "015545": {
-      "code": "015545",
-      "name": "大成标普500等权重指数(QDII)C美元",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
       "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
@@ -382,56 +352,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "017091": {
-      "code": "017091",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)A人民币",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017092": {
-      "code": "017092",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)A美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017093": {
-      "code": "017093",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)C人民币",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017436": {
-      "code": "017436",
-      "name": "华宝纳斯达克精选股票发起式(QDII)A",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 200,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017437": {
-      "code": "017437",
-      "name": "华宝纳斯达克精选股票发起式(QDII)C",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 200,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
     "017641": {
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
@@ -459,46 +379,6 @@
       "raw_status": "限大额",
       "limit": null,
       "quota_type": "ZERO",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017894": {
-      "code": "017894",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币A",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017895": {
-      "code": "017895",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币C",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017951": {
-      "code": "017951",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017952": {
-      "code": "017952",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现钞",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
@@ -600,16 +480,6 @@
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "019118": {
-      "code": "019118",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)E人民币",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
     "019172": {
@@ -782,6 +652,16 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
+    "021778": {
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "status": "LIMITED",
+      "raw_status": "限大额",
+      "limit": null,
+      "quota_type": "ZERO",
+      "min_purchase": "500.0",
+      "channel": "东方财富（第三方）"
+    },
     "021838": {
       "code": "021838",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
@@ -862,16 +742,6 @@
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
-    "030547": {
-      "code": "030547",
-      "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币T",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
     "030574": {
       "code": "030574",
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
@@ -879,16 +749,6 @@
       "raw_status": "暂停申购",
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "030815": {
-      "code": "030815",
-      "name": "景顺长城纳斯达克科技ETF联接(QDII)T人民币",
-      "status": "UNKNOWN",
-      "raw_status": "",
-      "limit": null,
-      "quota_type": "ZERO",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
@@ -982,16 +842,6 @@
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
-    "032204": {
-      "code": "032204",
-      "name": "华宝纳斯达克精选股票发起式(QDII)T",
-      "status": "UNKNOWN",
-      "raw_status": "",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
     "040046": {
       "code": "040046",
       "name": "华安纳斯达克100ETF联接(QDII)A",
@@ -1032,61 +882,11 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "096001": {
-      "code": "096001",
-      "name": "大成标普500等权重指数(QDII)A人民币",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 50,
-      "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "159513": {
-      "code": "159513",
-      "name": "纳斯达克100ETF大成",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
     "159612": {
       "code": "159612",
       "name": "标普500ETF国泰",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "159632": {
-      "code": "159632",
-      "name": "纳斯达克ETF华安",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "159655": {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "159659": {
-      "code": "159659",
-      "name": "纳斯达克100ETF招商",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
@@ -1132,11 +932,11 @@
       "min_purchase": "2.0",
       "channel": "东方财富（第三方）"
     },
-    "513300": {
-      "code": "513300",
-      "name": "纳斯达克ETF华夏",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
+    "513390": {
+      "code": "513390",
+      "name": "纳指100ETF博时",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
@@ -1147,16 +947,6 @@
       "name": "标普500ETF博时",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "513650": {
-      "code": "513650",
-      "name": "标普500ETF南方",
-      "status": "EXCHANGE",
-      "raw_status": "场内交易",
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
