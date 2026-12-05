@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-05T05:02:27+00:00",
+  "generated_at": "2026-12-05T05:07:28+00:00",
   "trade_date": "2026-12-05",
   "note": "溢价率 = 场内价格 / 最新公布净值 - 1，净值通常滞后一个交易日",
   "etfs": [
-    {
-      "code": "513660",
-      "name": "标普500ETF",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 1.311,
-      "prev_close": 1.328,
-      "change_pct": -1.28,
-      "turnover": 55094155.0,
-      "nav": 1.3234,
-      "nav_date": "2026-12-04",
-      "premium_pct": -0.94
-    },
     {
       "code": "159655",
       "name": "标普500ETF华夏",
@@ -70,7 +57,7 @@
     },
     {
       "code": "159513",
-      "name": "纳斯达克100ETF大成",
+      "name": "纳指大成",
       "index": "NASDAQ100",
       "index_label": "纳斯达克100",
       "price": 1.723,
@@ -200,7 +187,7 @@
     },
     {
       "code": "159501",
-      "name": "纳指ETF嘉实",
+      "name": "纳指基金",
       "index": "NASDAQ100",
       "index_label": "纳斯达克100",
       "price": 2.019,

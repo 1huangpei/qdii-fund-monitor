@@ -43,7 +43,6 @@ SEED = [
     ("513650", "标普500ETF南方", "SP500"),
     ("159612", "标普500ETF国泰", "SP500"),
     ("159655", "标普500ETF华夏", "SP500"),
-    ("513660", "标普500ETF", "SP500"),
 ]
 
 # 名字里带这些的不属于纯纳指100/标普500
@@ -127,17 +126,19 @@ def discover():
 
 
 def classify(name):
+    """按行情里的真实名称判断，名称对不上的直接丢弃，避免标错指数。"""
     if any(w in name for w in EXCLUDE):
         return None
-    if "标普500" in name:
+    if "标普" in name:
         return "SP500"
-    if "纳指" in name or "纳斯达克" in name:
+    if "纳斯达克" in name or "纳指" in name or "纳100" in name:
         return "NASDAQ100"
     return None
 
 
 def collect():
     """返回场内 ETF 快照（不写文件），供 build.py 合并。"""
+    seed_names = {c: n for c, n, _ in SEED}
     seeds = {c: (n, i) for c, n, i in SEED}
     for code, name, index in discover():
         if code in seeds:
@@ -155,6 +156,13 @@ def collect():
         p = prices.get(code)
         if not p or p["price"] <= 0:
             continue
+        live_name = (p.get("name") or "").strip()
+        if live_name:
+            live_index = classify(live_name)
+            if live_index is None:
+                continue          # 行情名称不是纳指/标普500，丢弃
+            index = live_index
+            name = seed_names.get(code) or live_name
         nav = fetch_nav(code)
         rec = {
             "code": code,
