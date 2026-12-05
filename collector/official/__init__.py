@@ -12,6 +12,6 @@ def register(adapter_cls):
 
 def all_adapters():
     # 导入即注册；新增公司时在这里加一行 import
-    from . import nanfang  # noqa: F401
+    from . import nanfang, bosera  # noqa: F401
 
     return [cls() for cls in ADAPTERS]

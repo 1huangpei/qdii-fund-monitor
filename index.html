@@ -147,18 +147,22 @@ function allChannels(f){
   });
   return out;
 }
-function addChannel(code, ev){
+function addOfficial(code, ev){
   if(ev) ev.stopPropagation();
-  const name=(prompt("渠道名称，比如 同花顺 / 支付宝 / 微信")||"").trim();
-  if(!name) return;
-  const raw=(prompt(name+" 的今日额度（元），暂停申购就填 0")||"").trim();
+  const raw=(prompt("官方 App 里显示的今日额度（元）。暂停申购填 0，没限额填 -1")||"").trim();
   if(raw==="") return;
-  const amount=Number(raw.replace(/[^0-9.]/g,""));
+  const n=Number(raw.replace(/[^0-9.\-]/g,""));
+  const limit = n<0 ? null : n;
+  const status = n===0 ? "SUSPENDED" : (n<0 ? "OPEN" : "LIMITED");
   const store=getManualChannels();
   store[code]=store[code]||{};
-  store[code][name]={limit:isFinite(amount)?amount:null,status:"LIMITED",updated_at:new Date().toISOString()};
+  store[code]["官方（手动）"]={limit:limit,status:status,updated_at:new Date().toISOString()};
   localStorage.setItem(CHKEY,JSON.stringify(store));
   render();
+}
+function localOfficial(code){
+  const m=(getManualChannels()[code]||{})["官方（手动）"];
+  return m||null;
 }
 function exportChannels(){
   const blob=new Blob([JSON.stringify({funds:getManualChannels()},null,2)],{type:"application/json"});
@@ -167,6 +171,12 @@ function exportChannels(){
 }
 
 function otcBig(f){
+  const lo=localOfficial(f.code);
+  if(f.limit_source!=="official" && lo){
+    if(lo.status==="SUSPENDED") return {text:"官方暂停",cls:"no"};
+    if(lo.status==="OPEN") return {text:"官方无限制",cls:"ok"};
+    if(lo.limit!=null) return {text:"限购 ¥"+money(lo.limit),cls:"mid"};
+  }
   if(f.status==="LIMITED" && f.limit!=null) return {text:"限购 ¥"+money(f.limit),cls:"mid"};
   if(f.status==="LIMITED") return {text:"限大额（未公布）",cls:"mid"};
   if(f.status==="OPEN") return {text:"开放申购",cls:"ok"};
@@ -194,7 +204,7 @@ function otcCard(f,isWatch){
       <div class="m"><span>${f.code}</span>${idx}${share}</div>
     </div><button class="star ${isWatch?"on":""}" onclick="toggleStar('${f.code}',event)">★</button></div>
     <div class="row2"><div class="big ${big.cls}">${big.text}</div><div class="src">${src}</div></div>
-    <div class="chlink" onclick="addChannel('${f.code}',event)">＋ 录入渠道额度</div>
+    <div class="chlink" onclick="addOfficial('${f.code}',event)">＋ 录入官方额度</div>
     ${note}</div>`;
 }
 

@@ -1,21 +1,30 @@
 {
-  "generated_at": "2026-12-05T05:14:28+00:00",
-  "trade_date": "2026-12-05",
+  "generated_at": "2026-12-05T17:27:28+00:00",
+  "trade_date": "2026-12-06",
   "summary": {
     "total": 98,
-    "buyable": 32,
+    "buyable": 31,
     "suspended": 54,
     "unknown": 5,
     "thirdparty_covered": 98,
-    "official_covered": 5,
+    "official_covered": 14,
     "official_companies": [
-      "南方基金"
+      "南方基金",
+      "博时"
     ],
     "etf_total": 16,
     "etf_with_premium": 16,
     "etf_min_premium": 7.01
   },
-  "changes": [],
+  "changes": [
+    {
+      "code": "513650",
+      "name": "标普500ETF南方",
+      "kind": "状态变为场内交易",
+      "from": "开放申购",
+      "to": "场内交易"
+    }
+  ],
   "errors": [],
   "funds": [
     {
@@ -539,15 +548,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -558,7 +576,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/016055.html"
+      },
       "nav": "1.9591",
       "nav_date": "12-02"
     },
@@ -573,15 +597,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -592,7 +625,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/016056.html"
+      },
       "nav": "0.2921",
       "nav_date": "12-02"
     },
@@ -607,15 +646,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -626,7 +674,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/016057.html"
+      },
       "nav": "1.9321",
       "nav_date": "12-02"
     },
@@ -641,15 +695,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -660,7 +723,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/016058.html"
+      },
       "nav": "0.2880",
       "nav_date": "12-02"
     },
@@ -1808,15 +1877,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -1827,7 +1905,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/024237.html"
+      },
       "nav": "1.9541",
       "nav_date": "12-02"
     },
@@ -2537,15 +2621,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -2556,7 +2649,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/006075.html"
+      },
       "nav": "5.1824",
       "nav_date": "12-02"
     },
@@ -2707,15 +2806,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -2726,7 +2834,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/013425.html"
+      },
       "nav": "0.7986",
       "nav_date": "12-02"
     },
@@ -2741,15 +2855,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -2760,7 +2883,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/013499.html"
+      },
       "nav": "0.7726",
       "nav_date": "12-02"
     },
@@ -3047,15 +3176,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -3066,7 +3204,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/018738.html"
+      },
       "nav": "5.3553",
       "nav_date": "12-02"
     },
@@ -3217,15 +3361,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -3236,7 +3389,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/050025.html"
+      },
       "nav": "5.3571",
       "nav_date": "12-02"
     },
@@ -3383,28 +3542,19 @@
       "index_label": "标普500",
       "company": "",
       "share": "",
-      "status": "OPEN",
-      "status_label": "开放申购",
-      "buyable": true,
+      "status": "EXCHANGE",
+      "status_label": "场内交易",
+      "buyable": false,
       "limit": null,
-      "limit_source": "official",
-      "verified": true,
-      "note": "本基金的申赎数量限制请以申购赎回清单为准。",
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
       "thirdparty": {
         "status": "EXCHANGE",
         "status_label": "场内交易",
         "limit": null
       },
       "channels": [
-        {
-          "id": "official",
-          "name": "南方基金",
-          "kind": "official",
-          "status": "OPEN",
-          "status_label": "开放申购",
-          "limit": null,
-          "note": "官方直销"
-        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -3415,13 +3565,7 @@
           "note": ""
         }
       ],
-      "official": {
-        "status": "OPEN",
-        "status_label": "开放申购",
-        "limit": null,
-        "source": "南方基金",
-        "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
-      },
+      "official": null,
       "nav": "1.7891",
       "nav_date": "12-02"
     }

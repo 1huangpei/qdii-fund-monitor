@@ -115,13 +115,22 @@ def get_eastmoney():
     return found
 
 
-def get_official(codes):
-    """跑所有已接入的基金公司适配器，返回 code -> 官方记录。"""
+def company_matches(fund_company, adapter_company):
+    a = adapter_company.replace("基金", "")
+    return fund_company in (a, a + "基金")
+
+
+def get_official(codes, company_map=None):
+    """跑所有已接入的基金公司适配器，只请求属于该公司的基金。"""
     rows = {}
     errors = []
+    company_map = company_map or {}
     for adapter in all_adapters():
+        subset = {c for c in codes if company_matches(company_map.get(c, ""), adapter.company)}
+        if not subset:
+            continue
         try:
-            rows.update(adapter.fetch(codes))
+            rows.update(adapter.fetch(subset))
         except Exception as exc:  # 一家挂了不影响其他家
             errors.append(f"{adapter.company}: {exc}")
     return rows, errors
@@ -212,7 +221,8 @@ def main():
 
     em_map = get_eastmoney()
     codes = {c["fund_code"] for c in candidates}
-    official_map, official_errors = get_official(codes)
+    company_map = {c["fund_code"]: company_of(c["fund_name"]) for c in candidates}
+    official_map, official_errors = get_official(codes, company_map)
     manual_map = load_json(DATA / "official_manual.json", {}).get("funds", {})
     global MANUAL_CHANNELS
     MANUAL_CHANNELS = load_json(DATA / "channels_manual.json", {}).get("funds", {})
