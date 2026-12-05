@@ -1,0 +1,43 @@
+name: QDII 每日额度
+
+on:
+  schedule:
+    # 北京时间 10:00（UTC 02:00）；GitHub 定时任务可能延迟几分钟
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qdii-daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取并合并额度
+        run: python -m collector.build
+
+      - name: 提交数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/latest.js data/history.json data/quota_eastmoney.json
+          if git diff --cached --quiet; then
+            echo "数据没有变化"
+          else
+            git commit -m "chore: 更新 QDII 额度 $(date -u +%Y-%m-%d)"
+            git push
+          fi

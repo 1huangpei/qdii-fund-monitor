@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QDII 额度 · 今天能买吗</title>
+<style>
+  :root{
+    --bg:#0b0e14; --card:#151b26; --card2:#1b2331; --line:#242e3d;
+    --text:#e8edf5; --muted:#8b98ab; --blue:#4da3ff; --green:#35d07f;
+    --amber:#ffb020; --red:#ff5d5d; --radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+    padding:0 14px calc(24px + env(safe-area-inset-bottom))}
+  header{padding:18px 0 10px}
+  h1{font-size:19px;margin:0 0 4px;font-weight:650;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:12.5px}
+  .metrics{display:flex;gap:8px;margin:14px 0}
+  .metric{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+  .metric b{display:block;font-size:19px;font-weight:650;margin-bottom:1px}
+  .metric span{font-size:11.5px;color:var(--muted)}
+  .banner{background:#2a2110;border:1px solid #4a3a17;color:#ffd88a;
+    border-radius:12px;padding:10px 12px;font-size:13px;margin-bottom:12px}
+  .tabs{display:flex;gap:6px;overflow-x:auto;margin:6px 0 14px;padding-bottom:2px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{padding:7px 13px;border-radius:20px;background:var(--card);border:1px solid var(--line);
+    color:var(--muted);font-size:13px;white-space:nowrap;cursor:pointer}
+  .tab.on{background:var(--blue);border-color:var(--blue);color:#06121f;font-weight:600}
+  .search{display:flex;gap:8px;margin-bottom:14px}
+  .search input{flex:1;background:var(--card);border:1px solid var(--line);border-radius:11px;
+    padding:10px 12px;color:var(--text);font-size:14px;outline:none}
+  .search input::placeholder{color:#5c6879}
+  .search input:focus{border-color:var(--blue)}
+  h2{font-size:13px;color:var(--muted);font-weight:600;margin:18px 0 9px;letter-spacing:.5px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:12px 13px;margin-bottom:9px;position:relative}
+  .card.watch{border-color:#2f4a6b;background:linear-gradient(180deg,#182234,#151b26)}
+  .row1{display:flex;align-items:flex-start;gap:9px}
+  .nm{flex:1;min-width:0}
+  .nm .t{font-size:14.5px;font-weight:600;line-height:1.35;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .nm .m{font-size:11.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap}
+  .tag{border:1px solid var(--line);border-radius:5px;padding:0 5px;line-height:16px;font-size:10.5px}
+  .tag.nq{border-color:#2b4a6e;color:#7fb9f0}
+  .tag.sp{border-color:#4a3f22;color:#e3c27c}
+  .star{background:none;border:none;color:#4a5666;font-size:19px;line-height:1;padding:0 2px;cursor:pointer}
+  .star.on{color:var(--amber)}
+  .row2{display:flex;align-items:baseline;justify-content:space-between;margin-top:10px;gap:8px}
+  .big{font-size:21px;font-weight:680;letter-spacing:-.3px}
+  .big.ok{color:var(--green)} .big.no{color:var(--red)} .big.mid{color:var(--amber)}
+  .big small{font-size:13px;font-weight:500;margin-left:2px}
+  .src{font-size:11px;color:var(--muted);text-align:right;line-height:1.45;max-width:52%}
+  .src i{font-style:normal;color:#7fb9f0}
+  .note{font-size:11.5px;color:#93a1b5;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .delta{display:inline-block;font-size:11px;padding:1px 7px;border-radius:6px;
+    background:#173226;color:var(--green);margin-left:6px}
+  .delta.dn{background:#33191a;color:#ff8a8a}
+  .empty{color:var(--muted);font-size:13px;padding:22px 4px;text-align:center}
+  footer{margin-top:22px;color:#5b6778;font-size:11px;line-height:1.7}
+  footer a{color:#7fb9f0;text-decoration:none}
+  .hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>今天能买吗 · QDII 额度</h1>
+  <div class="sub" id="meta">加载中…</div>
+</header>
+
+<div class="metrics" id="metrics"></div>
+<div class="banner hidden" id="banner"></div>
+
+<div class="tabs" id="tabs">
+  <div class="tab on" data-tab="watch">自选</div>
+  <div class="tab" data-tab="all">全部</div>
+  <div class="tab" data-tab="NASDAQ100">纳斯达克100</div>
+  <div class="tab" data-tab="SP500">标普500</div>
+</div>
+
+<div class="search">
+  <input id="q" type="search" placeholder="搜索代码或名称，比如 016452、南方">
+</div>
+
+<h2 id="watchTitle" class="hidden">⭐ 我的自选</h2>
+<div id="watchList"></div>
+
+<h2 id="allTitle">全部基金 <span id="count" style="color:#5c6879"></span></h2>
+<div id="allList"></div>
+
+<footer>
+  <div id="note">数据每天更新一次。官方额度优先，没有官方数据的显示第三方（东财）额度，仅供参考。</div>
+  <div id="srcs"></div>
+</footer>
+
+<script src="data/latest.js"></script>
+<script>
+const STATUS = {
+  OPEN:      {label:"开放申购", cls:"ok",  buy:true},
+  LIMITED:   {label:"限大额",   cls:"mid", buy:true},
+  SUSPENDED: {label:"暂停申购", cls:"no",  buy:false},
+  CLOSED:    {label:"封闭期",   cls:"no",  buy:false},
+  SUBSCRIPTION:{label:"认购期", cls:"no",  buy:false},
+  EXCHANGE:  {label:"场内交易", cls:"no",  buy:false},
+  UNKNOWN:   {label:"数据缺失", cls:"no",  buy:null}
+};
+const DEFAULT_WATCH = ["016452","016453","021000"];
+const WKEY = "qdii_watchlist_v1";
+
+let DATA = null, tab = "watch", query = "";
+
+function getWatch(){
+  try{
+    const v = JSON.parse(localStorage.getItem(WKEY));
+    return Array.isArray(v) ? v : DEFAULT_WATCH.slice();
+  }catch(e){ return DEFAULT_WATCH.slice(); }
+}
+function setWatch(v){ localStorage.setItem(WKEY, JSON.stringify(v)); }
+
+function money(v){
+  if(v === null || v === undefined) return "";
+  const n = Number(v);
+  if(!isFinite(n)) return "";
+  if(n >= 10000) return (n/10000).toFixed(n % 10000 ? 1 : 0) + "万";
+  return String(n);
+}
+
+function bigText(f){
+  const s = STATUS[f.status] || STATUS.UNKNOWN;
+  if(f.status === "LIMITED" && f.limit != null) return {text:"限购 ¥"+money(f.limit), cls:"mid"};
+  if(f.status === "LIMITED") return {text:"限大额（额度未公布）", cls:"mid"};
+  if(f.status === "OPEN") return {text:"开放申购", cls:"ok"};
+  return {text:s.label, cls:s.cls};
+}
+
+function card(f, isWatch){
+  const s = STATUS[f.status] || STATUS.UNKNOWN;
+  const big = bigText(f);
+  const idxTag = f.index === "NASDAQ100" ? '<span class="tag nq">纳指100</span>'
+              : f.index === "SP500" ? '<span class="tag sp">标普500</span>' : '';
+  const shareTag = f.share ? `<span class="tag">${f.share}</span>` : "";
+
+  let srcLines = [];
+  if(f.official){
+    srcLines.push(`<b style="color:#7fb9f0">官方</b> ${f.official.limit != null ? "¥"+money(f.official.limit) : f.official.status_label}`);
+  }
+  if(f.thirdparty){
+    const t = f.thirdparty;
+    const v = t.limit != null ? "¥"+money(t.limit) : (t.status === "LIMITED" ? "未公布" : t.status_label);
+    srcLines.push(`第三方 ${v}`);
+  }
+  if(!srcLines.length) srcLines.push("暂无数据");
+
+  const delta = (DATA.changes || []).find(c => c.code === f.code);
+  const deltaHtml = delta
+    ? `<span class="delta ${String(delta.kind).includes("下调")||String(delta.kind).includes("暂停")?"dn":""}">${delta.kind}</span>`
+    : "";
+  const noteHtml = f.note && f.note.length > 4 ? `<div class="note">${esc(f.note)}</div>` : "";
+
+  return `<div class="card ${isWatch?"watch":""}" data-code="${f.code}">
+    <div class="row1">
+      <div class="nm">
+        <div class="t">${esc(f.name)}${deltaHtml}</div>
+        <div class="m"><span>${f.code}</span>${idxTag}${shareTag}${f.nav?"<span>净值 "+f.nav+"</span>":""}</div>
+      </div>
+      <button class="star ${isWatch?"on":""}" onclick="toggleStar('${f.code}')" aria-label="自选">★</button>
+    </div>
+    <div class="row2">
+      <div class="big ${big.cls}">${big.text}</div>
+      <div class="src">${srcLines.join("<br>")}</div>
+    </div>
+    ${noteHtml}
+  </div>`;
+}
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])); }
+
+function toggleStar(code){
+  const w = getWatch();
+  const i = w.indexOf(code);
+  if(i >= 0) w.splice(i,1); else w.push(code);
+  setWatch(w);
+  render();
+}
+
+function matches(f){
+  if(query){
+    const q = query.toLowerCase();
+    if(!(f.code.includes(q) || f.name.toLowerCase().includes(q))) return false;
+  }
+  return true;
+}
+
+function sortFunds(a,b){
+  const pa = a.buyable === true ? 0 : a.buyable === false ? 2 : 1;
+  const pb = b.buyable === true ? 0 : b.buyable === false ? 2 : 1;
+  if(pa !== pb) return pa - pb;
+  const la = a.limit == null ? -1 : Number(a.limit);
+  const lb = b.limit == null ? -1 : Number(b.limit);
+  if(la !== lb) return lb - la;
+  return a.name.localeCompare(b.name,"zh");
+}
+
+function render(){
+  if(!DATA) return;
+  const funds = DATA.funds || [];
+  const watch = getWatch();
+  const byCode = {};
+  funds.forEach(f => byCode[f.code] = f);
+
+  // 顶栏统计
+  const s = DATA.summary || {};
+  document.getElementById("meta").textContent =
+    `${DATA.trade_date} · 每天 10:00 更新 · 共 ${s.total||funds.length} 只`;
+  document.getElementById("metrics").innerHTML = `
+    <div class="metric"><b style="color:var(--green)">${s.buyable||0}</b><span>今天可买</span></div>
+    <div class="metric"><b style="color:var(--red)">${s.suspended||0}</b><span>暂停申购</span></div>
+    <div class="metric"><b style="color:#7fb9f0">${s.official_covered||0}</b><span>官方额度已接入</span></div>`;
+
+  // 变化提示
+  const ch = (DATA.changes||[]).slice(0,3);
+  const banner = document.getElementById("banner");
+  if(ch.length){
+    banner.classList.remove("hidden");
+    banner.innerHTML = "变化：" + ch.map(c=>`${c.name.slice(0,12)}… ${c.kind}`).join("；");
+  } else banner.classList.add("hidden");
+
+  // 自选
+  document.getElementById("watchTitle").classList.toggle("hidden", tab !== "watch");
+  const watchFunds = watch.map(c=>byCode[c]).filter(Boolean).filter(matches).sort(sortFunds);
+  const wl = document.getElementById("watchList");
+  wl.innerHTML = tab !== "watch" ? "" :
+    (watchFunds.length ? watchFunds.map(f=>card(f,true)).join("")
+      : `<div class="empty">还没有自选。在下面点 ★ 添加，或点卡片上的星号。</div>`);
+
+  // 全部
+  const showAll = tab !== "watch";
+  document.getElementById("allTitle").classList.toggle("hidden", !showAll);
+  const all = funds.filter(matches)
+    .filter(f => tab === "watch" || tab === "all" || f.index === tab)
+    .sort(sortFunds);
+  document.getElementById("count").textContent = showAll ? `(${all.length})` : "";
+  document.getElementById("allList").innerHTML = showAll
+    ? (all.length ? all.map(f=>card(f, watch.includes(f.code))).join("")
+       : `<div class="empty">没有匹配的基金</div>`)
+    : "";
+
+  // 来源说明
+  const comps = (s.official_companies||[]);
+  document.getElementById("srcs").innerHTML = comps.length
+    ? `官方额度来源：${comps.join("、")}；其余为东方财富第三方额度。`
+    : "官方额度还没接入，当前全部为东方财富第三方额度。";
+}
+
+document.getElementById("tabs").addEventListener("click", e=>{
+  const t = e.target.closest(".tab");
+  if(!t) return;
+  tab = t.dataset.tab;
+  [...document.querySelectorAll(".tab")].forEach(x=>x.classList.toggle("on", x===t));
+  render();
+});
+document.getElementById("q").addEventListener("input", e=>{
+  query = e.target.value.trim();
+  render();
+});
+
+(async function init(){
+  try{
+    const r = await fetch("data/latest.json?t="+Date.now());
+    if(r.ok) DATA = await r.json();
+  }catch(e){ /* file:// 或离线时用 latest.js */ }
+  if(!DATA && window.QDII_DATA) DATA = window.QDII_DATA;
+  if(!DATA){
+    document.getElementById("meta").textContent = "数据加载失败";
+    document.getElementById("watchList").innerHTML =
+      '<div class="empty">拿不到数据。请确认 data/latest.json 存在，或用 GitHub Pages 打开这个页面。</div>';
+    return;
+  }
+  render();
+})();
+</script>
+</body>
+</html>
