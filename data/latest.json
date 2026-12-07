@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:47:00+00:00",
+  "generated_at": "2026-12-07T10:49:44+00:00",
   "trade_date": "2026-12-07",
   "summary": {
     "total": 70,
@@ -2700,20 +2700,6 @@
       "premium_pct": 13.17
     },
     {
-      "code": "159659",
-      "name": "纳斯达克100ETF招商",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.26,
-      "prev_close": 2.286,
-      "change_pct": -1.14,
-      "turnover": 88230154.782,
-      "scale_yi": 102.74,
-      "nav": 1.9937,
-      "nav_date": "2026-12-03",
-      "premium_pct": 13.36
-    },
-    {
       "code": "159632",
       "name": "纳斯达克ETF华安",
       "index": "NASDAQ100",
@@ -2796,6 +2782,20 @@
       "nav": 1.7109,
       "nav_date": "2026-12-04",
       "premium_pct": 15.67
+    },
+    {
+      "code": "159659",
+      "name": "纳斯达克100ETF招商",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.26,
+      "prev_close": 2.286,
+      "change_pct": -1.14,
+      "turnover": 88230154.782,
+      "scale_yi": 102.74,
+      "nav": 1.9424,
+      "nav_date": "2026-12-04",
+      "premium_pct": 16.35
     },
     {
       "code": "159501",
