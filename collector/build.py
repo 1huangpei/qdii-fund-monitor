@@ -14,6 +14,7 @@ from pathlib import Path
 from .fetch_eastmoney import fetch as fetch_eastmoney_source, extract_datas, normalize, is_pure_index, URL as EM_URL
 from .official import all_adapters
 from .fetch_etf import collect as collect_etf
+from .official import announcements as ann_mod
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -153,8 +154,12 @@ def get_official(codes, company_map=None):
     return rows, errors, sources
 
 
-def decide(em, official, manual):
-    """返回 (status, limit, source, note, verified)。"""
+def decide(em, official, manual, ann=None):
+    """返回 (status, limit, source, note, verified)。
+
+    status：手动 > 基金公司接口 > 东财 > 公告（公告有渠道/份额范围，容易误判）
+    limit ：手动 > 官方接口 > 公告 > 东财
+    """
     if manual:
         return (
             manual.get("status", "UNKNOWN"),
@@ -164,14 +169,22 @@ def decide(em, official, manual):
             True,
         )
     if official:
-        return (
-            official["status"],
-            official.get("limit"),
-            "official",
-            official.get("note", ""),
-            True,
-        )
+        limit = official.get("limit")
+        note = official.get("note", "")
+        if limit is None and ann and ann.get("resolved") is not None:
+            limit = ann["resolved"]
+            note = (note + f"；额度取自公告 {ann.get('date', '')}").strip("；")
+        if limit is None and em and em.get("limit") is not None:
+            limit = em["limit"]
+            note = (note + f"；额度取东方财富 {em['limit']} 元").strip("；")
+        if em and em.get("status") in ("SUSPENDED", "CLOSED"):
+            # 东财当日数据显示已暂停，优先于较旧的公告
+            return (em["status"], limit, "official", note, True)
+        return (official["status"], limit, "official", note, True)
     if em:
+        if ann and ann.get("resolved") is not None:
+            note = f"额度取自公告 {ann.get('date', '')}；东财显示{em['status_label'] if 'status_label' in em else em['status']}"
+            return (em["status"], ann["resolved"], "official", note, True)
         if em["status"] == "LIMITED" and em["limit"] is None:
             note = "第三方显示限大额，但没公布额度；以官方 App 为准"
         elif em["status"] == "OPEN":
@@ -185,13 +198,13 @@ def decide(em, official, manual):
 MANUAL_CHANNELS = {}
 
 
-def build_channels(em, official, manual, code):
+def build_channels(em, official, manual, code, ann=None):
     """每个渠道一条：官方（自动）+ 东财（自动）+ 手动录入的渠道。"""
     rows = []
     if official:
         rows.append({
             "id": "official",
-            "name": official.get("source", "基金公司官方"),
+            "name": "官方直销（公告）" if official.get("source") == "基金公告" else official.get("source", "基金公司官方"),
             "kind": "official",
             "status": official["status"],
             "status_label": STATUS_LABEL.get(official["status"], official["status"]),
@@ -218,6 +231,16 @@ def build_channels(em, official, manual, code):
             "limit": em["limit"],
             "note": "",
         })
+    if ann:
+        direct = ann.get("resolved") if ann.get("resolved") is not None else ann.get("direct")
+        if direct is not None and not official and not manual:
+            rows.append({"id": "ann-direct", "name": "官方直销（公告）", "kind": "official",
+                         "status": "LIMITED", "status_label": "限大额", "limit": direct,
+                         "note": ann.get("date", "")})
+        if ann.get("agency") is not None:
+            rows.append({"id": "ann-agency", "name": "代销（公告）", "kind": "thirdparty",
+                         "status": "LIMITED", "status_label": "限大额", "limit": ann["agency"],
+                         "note": ann.get("date", "")})
     for name, info in (MANUAL_CHANNELS.get(code) or {}).items():
         rows.append({
             "id": "manual:" + name,
@@ -245,6 +268,17 @@ def main():
     codes = {c["fund_code"] for c in candidates}
     company_map = {c["fund_code"]: company_of(c["fund_name"]) for c in candidates}
     official_map, official_errors, official_sources = get_official(codes, company_map)
+
+    # 官方公告解析：补额度金额、补渠道
+    share_letters = {c["fund_code"]: (share_of(c["fund_name"])[:1] or "") for c in candidates}
+    ann_mod.SHARE_MAP = dict(share_letters)
+    try:
+        ann_map = ann_mod.collect(codes)
+    except Exception as exc:
+        ann_map = {}
+        official_errors.append(f"公告解析: {exc}")
+    filled = sum(1 for a in ann_map.values() if a.get("resolved") is not None)
+    official_sources.append({"company": "基金公告", "requested": len(codes), "matched": filled, "status": "ok", "error": None})
     manual_map = load_json(DATA / "official_manual.json", {}).get("funds", {})
     global MANUAL_CHANNELS
     MANUAL_CHANNELS = load_json(DATA / "channels_manual.json", {}).get("funds", {})
@@ -263,7 +297,7 @@ def main():
         official = official_map.get(code)
         manual = manual_map.get(code)
 
-        status, limit, source, note, verified = decide(em, official, manual)
+        status, limit, source, note, verified = decide(em, official, manual, ann_map.get(code))
 
         buyable = None
         if status in BUYABLE:
@@ -290,7 +324,7 @@ def main():
                 "status_label": STATUS_LABEL.get(em["status"], em["status"]),
                 "limit": em["limit"],
             },
-            "channels": build_channels(em, official, manual, code),
+            "channels": build_channels(em, official, manual, code, ann_map.get(code)),
             "official": None if not official else {
                 "status": official["status"],
                 "status_label": STATUS_LABEL.get(official["status"], official["status"]),
@@ -332,7 +366,9 @@ def main():
         "suspended": sum(1 for f in funds if f["status"] == "SUSPENDED"),
         "unknown": sum(1 for f in funds if f["buyable"] is None),
         "thirdparty_covered": sum(1 for f in funds if f["thirdparty"]),
-        "official_covered": sum(1 for f in funds if f["official"] or f["limit_source"] == "manual"),
+        "official_covered": sum(
+            1 for f in funds if f["official"] or f["limit_source"] in ("manual", "official")
+        ),
         "official_companies": official_companies,
     }
 

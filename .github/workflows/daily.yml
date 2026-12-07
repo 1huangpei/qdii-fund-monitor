@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 安装依赖
+        run: python -m pip install --quiet pypdf
+
       - name: 抓取并合并额度
         run: python -m collector.build
 

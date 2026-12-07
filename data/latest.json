@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:47:00+00:00",
+  "generated_at": "2026-12-07T11:21:50+00:00",
   "trade_date": "2026-12-07",
   "summary": {
     "total": 70,
@@ -7,7 +7,7 @@
     "suspended": 37,
     "unknown": 5,
     "thirdparty_covered": 70,
-    "official_covered": 13,
+    "official_covered": 26,
     "official_companies": [
       "南方基金",
       "博时"
@@ -39,6 +39,13 @@
       "matched": 0,
       "status": "stale",
       "error": "官方页面更新日期为 2026-04-22，距今 229 天；超过 3 天，未用于当前状态判断"
+    },
+    {
+      "company": "基金公告",
+      "requested": 70,
+      "matched": 21,
+      "status": "ok",
+      "error": null
     }
   ],
   "funds": [
@@ -79,6 +86,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-11-27"
         }
       ],
       "official": null,
@@ -96,9 +112,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-12-04；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -113,6 +129,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-12-04"
         }
       ],
       "official": null,
@@ -156,6 +181,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-11-27"
         }
       ],
       "official": null,
@@ -342,10 +376,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
+      "limit": 100,
       "limit_source": "official",
       "verified": true,
-      "note": "博时官网详情页：暂停申购",
+      "note": "博时官网详情页：暂停申购；额度取自公告 2025-11-18",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -369,6 +403,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 100,
+          "note": "2025-11-18"
         }
       ],
       "official": {
@@ -391,10 +434,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
+      "limit": 100,
       "limit_source": "official",
       "verified": true,
-      "note": "博时官网详情页：暂停申购",
+      "note": "博时官网详情页：暂停申购；额度取自公告 2025-11-18",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -418,6 +461,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 100,
+          "note": "2025-11-18"
         }
       ],
       "official": {
@@ -742,10 +794,10 @@
       "status": "LIMITED",
       "status_label": "限大额",
       "buyable": true,
-      "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 10.001,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-07-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -760,6 +812,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10.001,
+          "note": "2026-07-27"
         }
       ],
       "official": null,
@@ -776,10 +837,10 @@
       "status": "LIMITED",
       "status_label": "限大额",
       "buyable": true,
-      "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 10.001,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-07-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -794,6 +855,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10.001,
+          "note": "2026-07-27"
         }
       ],
       "official": null,
@@ -878,10 +948,10 @@
       "status": "LIMITED",
       "status_label": "限大额",
       "buyable": true,
-      "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 10,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -896,6 +966,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-09-22"
         }
       ],
       "official": null,
@@ -913,9 +992,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -930,6 +1009,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-09-22"
         }
       ],
       "official": null,
@@ -946,10 +1034,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 10,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-01；东财显示SUSPENDED",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -964,6 +1052,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-09-01"
         }
       ],
       "official": null,
@@ -980,10 +1077,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit": 10,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-01；东财显示SUSPENDED",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -998,6 +1095,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-09-01"
         }
       ],
       "official": null,
@@ -1015,9 +1121,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-24；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1032,6 +1138,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-09-24"
         }
       ],
       "official": null,
@@ -1049,9 +1164,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-24；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1066,6 +1181,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-09-24"
         }
       ],
       "official": null,
@@ -1277,9 +1401,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1294,6 +1418,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-09-22"
         }
       ],
       "official": null,
@@ -1851,9 +1984,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-12-04；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1868,6 +2001,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 5,
+          "note": "2026-12-04"
         }
       ],
       "official": null,
@@ -2172,9 +2314,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-07-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -2189,6 +2331,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-07-27"
         }
       ],
       "official": null,
@@ -2323,9 +2474,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-07-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -2340,6 +2491,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-07-27"
         }
       ],
       "official": null,
@@ -2667,9 +2827,9 @@
       "change_pct": -1.57,
       "turnover": 263599064.419,
       "scale_yi": 82.47,
-      "nav": 1.534,
-      "nav_date": "2026-12-03",
-      "premium_pct": 10.56
+      "nav": 1.4944,
+      "nav_date": "2026-12-04",
+      "premium_pct": 13.49
     },
     {
       "code": "513110",
@@ -2681,37 +2841,9 @@
       "change_pct": -1.47,
       "turnover": 207215587.0,
       "scale_yi": 52.06,
-      "nav": 2.1171,
-      "nav_date": "2026-12-03",
-      "premium_pct": 10.76
-    },
-    {
-      "code": "159941",
-      "name": "纳指ETF广发",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 1.559,
-      "prev_close": 1.575,
-      "change_pct": -1.02,
-      "turnover": 658219753.3,
-      "scale_yi": 350.53,
-      "nav": 1.3776,
-      "nav_date": "2026-12-03",
-      "premium_pct": 13.17
-    },
-    {
-      "code": "159659",
-      "name": "纳斯达克100ETF招商",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.26,
-      "prev_close": 2.286,
-      "change_pct": -1.14,
-      "turnover": 88230154.782,
-      "scale_yi": 102.74,
-      "nav": 1.9937,
-      "nav_date": "2026-12-03",
-      "premium_pct": 13.36
+      "nav": 2.0627,
+      "nav_date": "2026-12-04",
+      "premium_pct": 13.69
     },
     {
       "code": "159632",
@@ -2796,6 +2928,34 @@
       "nav": 1.7109,
       "nav_date": "2026-12-04",
       "premium_pct": 15.67
+    },
+    {
+      "code": "159941",
+      "name": "纳指ETF广发",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 1.559,
+      "prev_close": 1.575,
+      "change_pct": -1.02,
+      "turnover": 658219753.3,
+      "scale_yi": 350.53,
+      "nav": 1.3419,
+      "nav_date": "2026-12-04",
+      "premium_pct": 16.18
+    },
+    {
+      "code": "159659",
+      "name": "纳斯达克100ETF招商",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.26,
+      "prev_close": 2.286,
+      "change_pct": -1.14,
+      "turnover": 88230154.782,
+      "scale_yi": 102.74,
+      "nav": 1.9424,
+      "nav_date": "2026-12-04",
+      "premium_pct": 16.35
     },
     {
       "code": "159501",
