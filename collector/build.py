@@ -124,19 +124,33 @@ def company_matches(fund_company, adapter_company):
 
 
 def get_official(codes, company_map=None):
-    """跑所有已接入的基金公司适配器，只请求属于该公司的基金。"""
+    """跑所有已接入的基金公司适配器，只请求属于该公司的基金，并返回每家的状态。"""
     rows = {}
     errors = []
+    sources = []
     company_map = company_map or {}
     for adapter in all_adapters():
         subset = {c for c in codes if company_matches(company_map.get(c, ""), adapter.company)}
         if not subset:
             continue
+        item = {"company": adapter.company, "requested": len(subset), "matched": 0, "status": "ok", "error": None}
         try:
-            rows.update(adapter.fetch(subset))
-        except Exception as exc:  # 一家挂了不影响其他家
+            if hasattr(adapter, "fetch_with_diagnostics"):
+                result, per_fund = adapter.fetch_with_diagnostics(subset)
+                stale = [d for d in per_fund.values() if d.get("status") == "stale_source"]
+                if stale and not result:
+                    item["status"] = "stale"
+                    item["error"] = stale[0].get("error")
+            else:
+                result = adapter.fetch(subset) or {}
+            rows.update(result)
+            item["matched"] = len(result)
+        except Exception as exc:
+            item["status"] = "error"
+            item["error"] = str(exc)[:200]
             errors.append(f"{adapter.company}: {exc}")
-    return rows, errors
+        sources.append(item)
+    return rows, errors, sources
 
 
 def decide(em, official, manual):
@@ -230,7 +244,7 @@ def main():
         candidates.append({"fund_code": code, "fund_name": name, "index_type": idx})
     codes = {c["fund_code"] for c in candidates}
     company_map = {c["fund_code"]: company_of(c["fund_name"]) for c in candidates}
-    official_map, official_errors = get_official(codes, company_map)
+    official_map, official_errors, official_sources = get_official(codes, company_map)
     manual_map = load_json(DATA / "official_manual.json", {}).get("funds", {})
     global MANUAL_CHANNELS
     MANUAL_CHANNELS = load_json(DATA / "channels_manual.json", {}).get("funds", {})
@@ -340,6 +354,7 @@ def main():
         "summary": summary,
         "changes": changes,
         "errors": official_errors,
+        "official_sources": official_sources,
         "funds": funds,
         "etfs": etfs,
         "etf_note": etf_payload.get("note", ""),

@@ -124,6 +124,8 @@
     <div class="sheet-h"><span>手动录入官方额度</span><span class="x" onclick="closeManual()">✕</span></div>
     <label>基金代码</label>
     <input id="mCode" inputmode="numeric" maxlength="6" placeholder="例如 021778">
+    <label>渠道 / 数据来源</label>
+    <input id="mChannel" placeholder="例如 基金公司官方APP、东方财富、天天基金">
     <label>单日额度（元）</label>
     <input id="mLimit" inputmode="decimal" placeholder="例如 200，留空表示未知">
     <label>申购状态</label>
@@ -185,6 +187,7 @@ function openManual(code, ev){
   if(ev) ev.stopPropagation();
   document.getElementById("modal").classList.remove("hidden");
   document.getElementById("mCode").value = code || "";
+  document.getElementById("mChannel").value = "基金公司官方APP";
   document.getElementById("mLimit").value = "";
   document.getElementById("mStatus").value = "LIMITED";
   const m = code ? localOfficial(code) : null;
@@ -194,10 +197,11 @@ function openManual(code, ev){
   }
 }
 function closeManual(){ document.getElementById("modal").classList.add("hidden"); }
-function putManual(code, limit, status){
+function putManual(code, limit, status, channel){
   const store=getManualChannels();
   store[code]=store[code]||{};
-  store[code]["官方（手动）"]={limit:limit,status:status,updated_at:new Date().toISOString()};
+  const name=(channel||"基金公司官方APP").trim()||"基金公司官方APP";
+  store[code][name]={limit:limit,status:status,updated_at:new Date().toISOString()};
   localStorage.setItem(CHKEY,JSON.stringify(store));
 }
 function saveManual(){
@@ -207,7 +211,7 @@ function saveManual(){
   const status=document.getElementById("mStatus").value;
   let limit=null;
   if(raw!==""){ const n=Number(raw.replace(/[^0-9.]/g,"")); limit=isFinite(n)?n:null; }
-  putManual(code, limit, status);
+  putManual(code, limit, status, (document.getElementById("mChannel").value||"").trim());
   closeManual(); render();
 }
 function saveBatch(){
@@ -228,8 +232,9 @@ function saveBatch(){
   if(n) alert("已保存 "+n+" 条");
 }
 function localOfficial(code){
-  const m=(getManualChannels()[code]||{})["官方（手动）"];
-  return m||null;
+  const m=getManualChannels()[code]||{};
+  for(const k of Object.keys(m)){ if(k.indexOf("官方")>=0) return m[k]; }
+  return null;
 }
 function exportChannels(){
   const blob=new Blob([JSON.stringify({funds:getManualChannels()},null,2)],{type:"application/json"});
@@ -383,10 +388,14 @@ function render(){
         : `<div class="empty">没有匹配的基金</div>`)
     : "";
 
+  const srcs=(DATA.official_sources||[]).map(x=>{
+    const tag=x.status==="ok"?("已取 "+x.matched+"/"+x.requested):x.status==="stale"?"页面过期":"失败";
+    return esc(x.company)+" "+tag;
+  }).join(" · ");
   const comps=(DATA.summary&&DATA.summary.official_companies)||[];
   document.getElementById("note").textContent = market==="etf"
     ? "场内按「现价 ÷ 最新净值」估算溢价，QDII 净值滞后，结果偏保守；ETF 列表为常见品种，新上市的可手工补。"
-    : `官方额度来源：${comps.join("、")||"暂无"}；其余为东方财富第三方额度。`;
+    : `官方额度来源：${comps.join("、")||"暂无"}；其余为东方财富第三方额度。${srcs?"｜数据源："+srcs:""}`;
 }
 
 document.getElementById("market").addEventListener("click", e=>{
