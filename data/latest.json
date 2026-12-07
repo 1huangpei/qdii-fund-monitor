@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:21:50+00:00",
+  "generated_at": "2026-12-07T11:31:00+00:00",
   "trade_date": "2026-12-07",
   "summary": {
     "total": 70,
@@ -60,24 +60,15 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 50,
-      "limit_source": "manual",
+      "limit_source": "official",
       "verified": true,
-      "note": "手动录入 2026-12-06T05:30",
+      "note": "额度取自公告 2026-11-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
         "limit": 5
       },
       "channels": [
-        {
-          "id": "official",
-          "name": "官方（手动）",
-          "kind": "manual",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 50,
-          "note": "2026-12-06T05:30"
-        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -86,6 +77,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-11-27"
         },
         {
           "id": "ann-agency",
@@ -155,24 +155,15 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 50,
-      "limit_source": "manual",
+      "limit_source": "official",
       "verified": true,
-      "note": "手动录入 2026-12-06T05:30",
+      "note": "额度取自公告 2026-11-27；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
         "limit": 5
       },
       "channels": [
-        {
-          "id": "official",
-          "name": "官方（手动）",
-          "kind": "manual",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 50,
-          "note": "2026-12-06T05:30"
-        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -181,6 +172,15 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-11-27"
         },
         {
           "id": "ann-agency",
@@ -1290,24 +1290,15 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 200,
-      "limit_source": "manual",
+      "limit_source": "official",
       "verified": true,
-      "note": "手动录入 2026-12-06T05:30",
+      "note": "额度取自公告 2026-12-04；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
         "limit": null
       },
       "channels": [
-        {
-          "id": "official",
-          "name": "官方（手动）",
-          "kind": "manual",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 200,
-          "note": "2026-12-06T05:30"
-        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -1316,6 +1307,15 @@
           "status_label": "限大额",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 200,
+          "note": "2026-12-04"
         }
       ],
       "official": null,
