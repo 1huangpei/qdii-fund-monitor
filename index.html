@@ -346,6 +346,16 @@ function render(){
   document.getElementById("metrics").innerHTML = market==="otc"
     ? metricsOtc(DATA.summary||{}) : metricsEtf(etfs);
 
+  const bjToday=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  const stale=(DATA.trade_date||"")!==bjToday;
+  const staleBox=document.getElementById("meta");
+  if(stale && DATA.generated_at){
+    const t=new Date(DATA.generated_at);
+    const hh=String((t.getUTCHours()+8)%24).padStart(2,"0")+":"+String(t.getUTCMinutes()).padStart(2,"0");
+    staleBox.textContent=`数据截至 ${DATA.trade_date} ${hh}（今天还没更新，GitHub 定时任务可能延迟）· 场外 ${funds.length} 只 · 场内 ${etfs.length} 只`;
+    staleBox.style.color="#ffb020";
+  }
+
   const ch=(DATA.changes||[]).slice(0,3);
   const banner=document.getElementById("banner");
   if(market==="otc" && ch.length){

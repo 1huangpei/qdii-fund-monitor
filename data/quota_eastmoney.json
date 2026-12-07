@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-05T21:12:12+00:00",
+  "generated_at": "2026-12-07T08:33:38+00:00",
   "source": "eastmoney",
   "funds": {
-    "000055": {
-      "code": "000055",
-      "name": "广发纳斯达克100ETF联接美元(QDII)A",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
     "000834": {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
@@ -20,26 +10,6 @@
       "limit": 5,
       "quota_type": "LIMITED",
       "min_purchase": "5.0",
-      "channel": "东方财富（第三方）"
-    },
-    "003718": {
-      "code": "003718",
-      "name": "易方达标普500指数美元汇A",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "003722": {
-      "code": "003722",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
     "006075": {
@@ -60,16 +30,6 @@
       "limit": 5,
       "quota_type": "LIMITED",
       "min_purchase": "2.0",
-      "channel": "东方财富（第三方）"
-    },
-    "006480": {
-      "code": "006480",
-      "name": "广发纳斯达克100ETF联接美元(QDII)C",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "007721": {
@@ -102,16 +62,6 @@
       "min_purchase": "5.0",
       "channel": "东方财富（第三方）"
     },
-    "012751": {
-      "code": "012751",
-      "name": "建信纳斯达克100指数(QDII)A美元现汇",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "100.0",
-      "channel": "东方财富（第三方）"
-    },
     "012752": {
       "code": "012752",
       "name": "建信纳斯达克100指数(QDII)C人民币",
@@ -122,29 +72,9 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "012753": {
-      "code": "012753",
-      "name": "建信纳斯达克100指数(QDII)C美元现汇",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "100.0",
-      "channel": "东方财富（第三方）"
-    },
     "012860": {
       "code": "012860",
       "name": "易方达标普500指数人民币C",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "012861": {
-      "code": "012861",
-      "name": "易方达标普500指数美元汇C",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
       "limit": null,
@@ -160,36 +90,6 @@
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "012871": {
-      "code": "012871",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(美元现汇)",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "013425": {
-      "code": "013425",
-      "name": "博时标普500ETF联接美元汇(QDII)A",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "013499": {
-      "code": "013499",
-      "name": "博时标普500ETF联接美元汇(QDII)C",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "014978": {
@@ -222,16 +122,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "015518": {
-      "code": "015518",
-      "name": "华夏纳斯达克100ETF发起式联接(QDII)A美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
     "016055": {
       "code": "016055",
       "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
@@ -242,16 +132,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "016056": {
-      "code": "016056",
-      "name": "博时纳斯达克100ETF发起式联接(QDII)A美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "100.0",
-      "channel": "东方财富（第三方）"
-    },
     "016057": {
       "code": "016057",
       "name": "博时纳斯达克100ETF发起式联接(QDII)C人民币",
@@ -260,16 +140,6 @@
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "016058": {
-      "code": "016058",
-      "name": "博时纳斯达克100ETF发起式联接(QDII)C美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "100.0",
       "channel": "东方财富（第三方）"
     },
     "016452": {
@@ -312,26 +182,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "016534": {
-      "code": "016534",
-      "name": "嘉实纳斯达克100ETF发起联接(QDII)A美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "016535": {
-      "code": "016535",
-      "name": "嘉实纳斯达克100ETF发起联接(QDII)C美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
     "017028": {
       "code": "017028",
       "name": "国泰标普500ETF发起联接(QDII)A人民币",
@@ -360,26 +210,6 @@
       "limit": 10,
       "quota_type": "LIMITED",
       "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017642": {
-      "code": "017642",
-      "name": "摩根标普500指数(QDII)美钞",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "017643": {
-      "code": "017643",
-      "name": "摩根标普500指数(QDII)美汇",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "018043": {
@@ -422,16 +252,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "018066": {
-      "code": "018066",
-      "name": "华夏标普500ETF发起式联接(QDII)A(美元)",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
     "018738": {
       "code": "018738",
       "name": "博时标普500ETF联接E(人民币)",
@@ -462,26 +282,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "018968": {
-      "code": "018968",
-      "name": "汇添富纳斯达克100ETF发起式联接(QDII)美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "018969": {
-      "code": "018969",
-      "name": "汇添富纳斯达克100ETF发起式联接(QDII)美元现钞",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
     "019172": {
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
@@ -500,26 +300,6 @@
       "limit": 10,
       "quota_type": "LIMITED",
       "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "019174": {
-      "code": "019174",
-      "name": "摩根纳斯达克100指数(QDII)美元现汇A",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "019175": {
-      "code": "019175",
-      "name": "摩根纳斯达克100指数(QDII)美元现汇C",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": null,
-      "quota_type": "ZERO",
-      "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "019305": {
@@ -610,26 +390,6 @@
       "limit": 10,
       "quota_type": "LIMITED",
       "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "019738": {
-      "code": "019738",
-      "name": "宝盈纳斯达克100指数发起(QDII)A美元现汇",
-      "status": "CLOSED",
-      "raw_status": "封闭期",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
-      "channel": "东方财富（第三方）"
-    },
-    "019739": {
-      "code": "019739",
-      "name": "宝盈纳斯达克100指数发起(QDII)C美元现汇",
-      "status": "CLOSED",
-      "raw_status": "封闭期",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "021000": {
@@ -850,26 +610,6 @@
       "limit": null,
       "quota_type": "NOT_APPLICABLE",
       "min_purchase": "5.0",
-      "channel": "东方财富（第三方）"
-    },
-    "040047": {
-      "code": "040047",
-      "name": "华安纳斯达克100ETF联接(QDII)A美元现钞",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "040048": {
-      "code": "040048",
-      "name": "华安纳斯达克100ETF联接(QDII)A美元现汇",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
     "050025": {

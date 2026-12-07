@@ -2,8 +2,10 @@ name: QDII 每日额度
 
 on:
   schedule:
-    # 北京时间 10:00（UTC 02:00）；GitHub 定时任务可能延迟几分钟
+    # 北京时间 9-11 点各试一次：GitHub 定时任务经常延迟甚至漏跑，多排几班
+    - cron: "0 1 * * *"
     - cron: "0 2 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:

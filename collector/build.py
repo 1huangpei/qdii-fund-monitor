@@ -39,6 +39,8 @@ NON_PURE = ("等权", "精选", "生物", "科技", "医药", "消费", "信息"
 def is_pure_index(name):
     if not ("纳斯达克100" in name or "纳指100" in name or "标普500" in name):
         return False
+    if "美元" in name or "美汇" in name or "美钞" in name:
+        return False          # 不要美元份额
     return not any(w in name for w in NON_PURE)
 
 STATUS_LABEL = {
