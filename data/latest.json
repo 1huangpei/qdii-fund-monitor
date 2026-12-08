@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:34:02+00:00",
+  "generated_at": "2026-12-08T13:07:25+00:00",
   "trade_date": "2026-12-08",
   "summary": {
     "total": 70,
@@ -14,17 +14,9 @@
     ],
     "etf_total": 16,
     "etf_with_premium": 16,
-    "etf_min_premium": 9.5
+    "etf_min_premium": 9.85
   },
-  "changes": [
-    {
-      "code": "032048",
-      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
-      "kind": "状态变为限大额",
-      "from": "未知",
-      "to": "限大额"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "official_sources": [
     {
@@ -2770,20 +2762,6 @@
   ],
   "etfs": [
     {
-      "code": "159612",
-      "name": "标普500ETF国泰",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 1.987,
-      "prev_close": 1.971,
-      "change_pct": 0.81,
-      "turnover": 25118898.8,
-      "scale_yi": 9.78,
-      "nav": 1.8146,
-      "nav_date": "2026-12-04",
-      "premium_pct": 9.5
-    },
-    {
       "code": "513650",
       "name": "标普500ETF南方",
       "index": "SP500",
@@ -2810,6 +2788,20 @@
       "nav": 1.754,
       "nav_date": "2026-12-07",
       "premium_pct": 9.86
+    },
+    {
+      "code": "159612",
+      "name": "标普500ETF国泰",
+      "index": "SP500",
+      "index_label": "标普500",
+      "price": 1.987,
+      "prev_close": 1.971,
+      "change_pct": 0.81,
+      "turnover": 25118898.8,
+      "scale_yi": 9.78,
+      "nav": 1.7968,
+      "nav_date": "2026-12-07",
+      "premium_pct": 10.59
     },
     {
       "code": "513500",
@@ -2910,20 +2902,6 @@
       "premium_pct": 18.1
     },
     {
-      "code": "513100",
-      "name": "纳指ETF国泰",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.129,
-      "prev_close": 2.116,
-      "change_pct": 0.61,
-      "turnover": 240359729.0,
-      "scale_yi": 197.66,
-      "nav": 1.7961,
-      "nav_date": "2026-12-04",
-      "premium_pct": 18.53
-    },
-    {
       "code": "513870",
       "name": "纳斯达克100ETF",
       "index": "NASDAQ100",
@@ -2964,6 +2942,20 @@
       "nav": 1.9114,
       "nav_date": "2026-12-07",
       "premium_pct": 19.28
+    },
+    {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.129,
+      "prev_close": 2.116,
+      "change_pct": 0.61,
+      "turnover": 240359729.0,
+      "scale_yi": 197.66,
+      "nav": 1.7673,
+      "nav_date": "2026-12-07",
+      "premium_pct": 20.47
     },
     {
       "code": "159501",
