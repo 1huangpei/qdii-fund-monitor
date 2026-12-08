@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:32:45+00:00",
+  "generated_at": "2026-12-08T11:30:27+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -574,7 +574,7 @@
     },
     "031837": {
       "code": "031837",
-      "name": "博时标普500ETF联接T",
+      "name": "博时标普500ETF联接T(人民币)",
       "status": "UNKNOWN",
       "raw_status": "",
       "limit": null,
@@ -595,8 +595,8 @@
     "032048": {
       "code": "032048",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
       "quota_type": "ZERO",
       "min_purchase": "0",
