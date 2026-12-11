@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:02:44+00:00",
+  "generated_at": "2026-12-11T17:54:13+00:00",
   "trade_date": "2026-12-12",
   "summary": {
     "total": 70,
@@ -16,15 +16,7 @@
     "etf_with_premium": 16,
     "etf_min_premium": 9.99
   },
-  "changes": [
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100指数",
-      "kind": "恢复申购",
-      "from": "暂停申购",
-      "to": "限大额"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "official_sources": [
     {
