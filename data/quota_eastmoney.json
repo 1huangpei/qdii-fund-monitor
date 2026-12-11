@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:32:36+00:00",
+  "generated_at": "2026-12-11T15:58:11+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -585,8 +585,8 @@
     "032025": {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
       "quota_type": "ZERO",
       "min_purchase": "0",
@@ -635,10 +635,10 @@
     "160213": {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "status": "LIMITED",
+      "raw_status": "限大额",
+      "limit": 10,
+      "quota_type": "LIMITED",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
