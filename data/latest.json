@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:56:56+00:00",
+  "generated_at": "2026-12-12T15:18:48+00:00",
   "trade_date": "2026-12-12",
   "summary": {
     "total": 70,
@@ -7,7 +7,7 @@
     "suspended": 36,
     "unknown": 4,
     "thirdparty_covered": 70,
-    "official_covered": 26,
+    "official_covered": 27,
     "official_companies": [
       "南方基金",
       "博时"
@@ -38,12 +38,12 @@
       "requested": 4,
       "matched": 0,
       "status": "stale",
-      "error": "官方页面更新日期为 2026-04-22，距今 233 天；超过 3 天，未用于当前状态判断"
+      "error": "官方页面更新日期为 2026-04-22，距今 234 天；超过 3 天，未用于当前状态判断"
     },
     {
       "company": "基金公告",
       "requested": 70,
-      "matched": 21,
+      "matched": 22,
       "status": "ok",
       "error": null
     }
@@ -1916,9 +1916,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 10,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-12-12；东财显示LIMITED",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1933,6 +1933,15 @@
           "status_label": "限大额",
           "limit": 10,
           "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 10,
+          "note": "2026-12-12"
         }
       ],
       "official": null,
