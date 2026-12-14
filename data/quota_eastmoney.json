@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:54:08+00:00",
+  "generated_at": "2026-12-14T15:04:28+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -535,10 +535,10 @@
     "031065": {
       "code": "031065",
       "name": "建信纳斯达克100指数(QDII)T人民币",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
       "limit": null,
-      "quota_type": "ZERO",
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
@@ -622,16 +622,6 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "159612": {
-      "code": "159612",
-      "name": "标普500ETF国泰",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
     "160213": {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
@@ -639,26 +629,6 @@
       "raw_status": "限大额",
       "limit": 10,
       "quota_type": "LIMITED",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "161125": {
-      "code": "161125",
-      "name": "易方达标普500指数人民币A",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "10.0",
-      "channel": "东方财富（第三方）"
-    },
-    "161130": {
-      "code": "161130",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
@@ -670,26 +640,6 @@
       "limit": 5,
       "quota_type": "LIMITED",
       "min_purchase": "2.0",
-      "channel": "东方财富（第三方）"
-    },
-    "513390": {
-      "code": "513390",
-      "name": "纳指100ETF博时",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "513500": {
-      "code": "513500",
-      "name": "标普500ETF博时",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
     "539001": {
