@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:58:50+00:00",
+  "generated_at": "2026-12-15T21:26:18+00:00",
   "trade_date": "2026-12-16",
   "summary": {
     "total": 65,
@@ -16,22 +16,7 @@
     "etf_with_premium": 16,
     "etf_min_premium": 12.62
   },
-  "changes": [
-    {
-      "code": "030171",
-      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
-      "kind": "暂停申购",
-      "from": "未知",
-      "to": "暂停申购"
-    },
-    {
-      "code": "031837",
-      "name": "博时标普500ETF联接T(人民币)",
-      "kind": "暂停申购",
-      "from": "未知",
-      "to": "暂停申购"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "official_sources": [
     {
