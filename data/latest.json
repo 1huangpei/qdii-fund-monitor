@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:16:34+00:00",
+  "generated_at": "2026-12-17T09:09:01+00:00",
   "trade_date": "2026-12-17",
   "summary": {
     "total": 65,
@@ -14,7 +14,7 @@
     ],
     "etf_total": 16,
     "etf_with_premium": 16,
-    "etf_min_premium": 12.58
+    "etf_min_premium": 11.22
   },
   "changes": [],
   "errors": [],
@@ -2631,6 +2631,20 @@
   ],
   "etfs": [
     {
+      "code": "159655",
+      "name": "标普500ETF华夏",
+      "index": "SP500",
+      "index_label": "标普500",
+      "price": 1.896,
+      "prev_close": 1.893,
+      "change_pct": 0.16,
+      "turnover": 81787416.8,
+      "scale_yi": 41.71,
+      "nav": 1.7048,
+      "nav_date": "2026-12-16",
+      "premium_pct": 11.22
+    },
+    {
       "code": "513650",
       "name": "标普500ETF南方",
       "index": "SP500",
@@ -2643,20 +2657,6 @@
       "nav": 1.6663,
       "nav_date": "2026-12-15",
       "premium_pct": 12.58
-    },
-    {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 1.896,
-      "prev_close": 1.893,
-      "change_pct": 0.16,
-      "turnover": 81787416.8,
-      "scale_yi": 41.71,
-      "nav": 1.6823,
-      "nav_date": "2026-12-15",
-      "premium_pct": 12.7
     },
     {
       "code": "513500",
