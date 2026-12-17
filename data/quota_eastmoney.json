@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:55:46+00:00",
+  "generated_at": "2026-12-17T06:47:39+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -24,7 +24,7 @@
     },
     "006479": {
       "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "name": "广发纳指100ETF联接人民币(QDII)C",
       "status": "LIMITED",
       "raw_status": "限大额",
       "limit": 5,
@@ -524,7 +524,7 @@
     },
     "030959": {
       "code": "030959",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+      "name": "广发纳指100ETF联接(QDII)人民币T",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
       "limit": null,
@@ -634,7 +634,7 @@
     },
     "270042": {
       "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "name": "广发纳指100ETF联接人民币(QDII)A",
       "status": "LIMITED",
       "raw_status": "限大额",
       "limit": 5,
