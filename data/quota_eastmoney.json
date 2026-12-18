@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:05:54+00:00",
+  "generated_at": "2026-12-18T06:04:07+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -205,10 +205,10 @@
     "017641": {
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
@@ -285,30 +285,30 @@
     "019172": {
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
     "019173": {
       "code": "019173",
       "name": "摩根纳斯达克100指数(QDII)人民币C",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
     "019305": {
       "code": "019305",
       "name": "摩根标普500指数(QDII)人民币C",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
@@ -485,10 +485,10 @@
     "030171": {
       "code": "030171",
       "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
       "limit": null,
-      "quota_type": "ZERO",
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
@@ -575,10 +575,10 @@
     "031837": {
       "code": "031837",
       "name": "博时标普500ETF联接T(人民币)",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
       "limit": null,
-      "quota_type": "ZERO",
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
