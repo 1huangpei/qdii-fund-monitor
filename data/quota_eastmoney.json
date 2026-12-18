@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:04:07+00:00",
+  "generated_at": "2026-12-18T07:54:35+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -495,8 +495,8 @@
     "030178": {
       "code": "030178",
       "name": "天弘纳斯达克100指数发起(QDII)T",
-      "status": "OPEN",
-      "raw_status": "开放申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
       "quota_type": "ZERO",
       "min_purchase": "0",
@@ -555,8 +555,8 @@
     "031530": {
       "code": "031530",
       "name": "天弘标普500发起(QDII-FOF)T",
-      "status": "OPEN",
-      "raw_status": "开放申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
       "quota_type": "ZERO",
       "min_purchase": "0",
@@ -629,6 +629,16 @@
       "raw_status": "限大额",
       "limit": 10,
       "quota_type": "LIMITED",
+      "min_purchase": "10.0",
+      "channel": "东方财富（第三方）"
+    },
+    "161130": {
+      "code": "161130",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
