@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:54:35+00:00",
+  "generated_at": "2026-12-18T09:00:37+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -650,6 +650,16 @@
       "limit": 5,
       "quota_type": "LIMITED",
       "min_purchase": "2.0",
+      "channel": "东方财富（第三方）"
+    },
+    "513390": {
+      "code": "513390",
+      "name": "纳指100ETF博时",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
+      "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
     "539001": {

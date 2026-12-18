@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T07:57:55+00:00",
+  "generated_at": "2026-12-18T09:03:32+00:00",
   "trade_date": "2026-12-18",
   "summary": {
-    "total": 66,
+    "total": 67,
     "buyable": 24,
-    "suspended": 39,
+    "suspended": 40,
     "unknown": 1,
-    "thirdparty_covered": 66,
+    "thirdparty_covered": 67,
     "official_covered": 29,
     "official_companies": [
       "南方基金",
@@ -14,24 +14,9 @@
     ],
     "etf_total": 16,
     "etf_with_premium": 16,
-    "etf_min_premium": 11.64
+    "etf_min_premium": 8.28
   },
-  "changes": [
-    {
-      "code": "030178",
-      "name": "天弘纳斯达克100指数发起(QDII)T",
-      "kind": "状态变为限大额",
-      "from": "开放申购",
-      "to": "限大额"
-    },
-    {
-      "code": "031530",
-      "name": "天弘标普500发起(QDII-FOF)T",
-      "kind": "状态变为限大额",
-      "from": "开放申购",
-      "to": "限大额"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "official_sources": [
     {
@@ -57,7 +42,7 @@
     },
     {
       "company": "基金公告",
-      "requested": 66,
+      "requested": 67,
       "matched": 22,
       "status": "ok",
       "error": null
@@ -2056,6 +2041,40 @@
       "nav_date": null
     },
     {
+      "code": "513390",
+      "name": "纳指100ETF博时",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "company": "",
+      "share": "",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
+      "thirdparty": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
+      },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
+      "official": null,
+      "nav": null,
+      "nav_date": null
+    },
+    {
       "code": "539001",
       "name": "建信纳斯达克100指数(QDII)A人民币",
       "index": "NASDAQ100",
@@ -2680,6 +2699,34 @@
   ],
   "etfs": [
     {
+      "code": "159655",
+      "name": "标普500ETF华夏",
+      "index": "SP500",
+      "index_label": "标普500",
+      "price": 1.906,
+      "prev_close": 1.896,
+      "change_pct": 0.53,
+      "turnover": 104463528.6,
+      "scale_yi": 41.71,
+      "nav": 1.7603,
+      "nav_date": "2026-12-17",
+      "premium_pct": 8.28
+    },
+    {
+      "code": "513500",
+      "name": "标普500ETF博时",
+      "index": "SP500",
+      "index_label": "标普500",
+      "price": 2.52,
+      "prev_close": 2.518,
+      "change_pct": 0.08,
+      "turnover": 175827648.0,
+      "scale_yi": 251.81,
+      "nav": 2.2838,
+      "nav_date": "2026-12-17",
+      "premium_pct": 10.34
+    },
+    {
       "code": "513650",
       "name": "标普500ETF南方",
       "index": "SP500",
@@ -2692,20 +2739,6 @@
       "nav": 1.6858,
       "nav_date": "2026-12-16",
       "premium_pct": 11.64
-    },
-    {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 1.906,
-      "prev_close": 1.896,
-      "change_pct": 0.53,
-      "turnover": 104463528.6,
-      "scale_yi": 41.71,
-      "nav": 1.7048,
-      "nav_date": "2026-12-16",
-      "premium_pct": 11.8
     },
     {
       "code": "159612",
@@ -2722,18 +2755,32 @@
       "premium_pct": 13.48
     },
     {
-      "code": "513500",
-      "name": "标普500ETF博时",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 2.52,
-      "prev_close": 2.518,
-      "change_pct": 0.08,
-      "turnover": 175827648.0,
-      "scale_yi": 251.81,
-      "nav": 2.2119,
-      "nav_date": "2026-12-16",
-      "premium_pct": 13.93
+      "code": "513390",
+      "name": "纳指基金博时",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.348,
+      "prev_close": 2.32,
+      "change_pct": 1.21,
+      "turnover": 93789147.0,
+      "scale_yi": 50.48,
+      "nav": 2.0553,
+      "nav_date": "2026-12-17",
+      "premium_pct": 14.24
+    },
+    {
+      "code": "513300",
+      "name": "纳斯达克ETF华夏",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.66,
+      "prev_close": 2.604,
+      "change_pct": 2.15,
+      "turnover": 474810074.0,
+      "scale_yi": 139.14,
+      "nav": 2.2885,
+      "nav_date": "2026-12-17",
+      "premium_pct": 16.23
     },
     {
       "code": "159696",
@@ -2806,20 +2853,6 @@
       "premium_pct": 19.11
     },
     {
-      "code": "513390",
-      "name": "纳指基金博时",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.348,
-      "prev_close": 2.32,
-      "change_pct": 1.21,
-      "turnover": 93789147.0,
-      "scale_yi": 50.48,
-      "nav": 1.9684,
-      "nav_date": "2026-12-16",
-      "premium_pct": 19.28
-    },
-    {
       "code": "513870",
       "name": "纳斯达克100ETF",
       "index": "NASDAQ100",
@@ -2860,20 +2893,6 @@
       "nav": 1.8965,
       "nav_date": "2026-12-16",
       "premium_pct": 20.8
-    },
-    {
-      "code": "513300",
-      "name": "纳斯达克ETF华夏",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.66,
-      "prev_close": 2.604,
-      "change_pct": 2.15,
-      "turnover": 474810074.0,
-      "scale_yi": 139.14,
-      "nav": 2.1913,
-      "nav_date": "2026-12-16",
-      "premium_pct": 21.39
     },
     {
       "code": "159501",
