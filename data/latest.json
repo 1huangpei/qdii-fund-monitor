@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T08:39:13+00:00",
+  "generated_at": "2026-12-21T09:58:59+00:00",
   "trade_date": "2026-12-21",
   "summary": {
-    "total": 67,
+    "total": 68,
     "buyable": 24,
-    "suspended": 41,
+    "suspended": 42,
     "unknown": 0,
-    "thirdparty_covered": 67,
-    "official_covered": 29,
+    "thirdparty_covered": 68,
+    "official_covered": 28,
     "official_companies": [
       "南方基金",
       "博时"
@@ -42,8 +42,8 @@
     },
     {
       "company": "基金公告",
-      "requested": 67,
-      "matched": 22,
+      "requested": 68,
+      "matched": 21,
       "status": "ok",
       "error": null
     }
@@ -2008,9 +2008,9 @@
       "status_label": "限大额",
       "buyable": true,
       "limit": 5,
-      "limit_source": "official",
-      "verified": true,
-      "note": "额度取自公告 2026-12-04；东财显示LIMITED",
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -2025,15 +2025,6 @@
           "status_label": "限大额",
           "limit": 5,
           "note": ""
-        },
-        {
-          "id": "ann-direct",
-          "name": "官方直销（公告）",
-          "kind": "official",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
-          "note": "2026-12-04"
         }
       ],
       "official": null,
@@ -2695,6 +2686,40 @@
       },
       "nav": null,
       "nav_date": null
+    },
+    {
+      "code": "161125",
+      "name": "易方达标普500指数人民币A",
+      "index": "SP500",
+      "index_label": "标普500",
+      "company": "易方达",
+      "share": "A",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
+      "thirdparty": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
+      },
+      "channels": [
+        {
+          "id": "eastmoney",
+          "name": "东方财富",
+          "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        }
+      ],
+      "official": null,
+      "nav": null,
+      "nav_date": null
     }
   ],
   "etfs": [
@@ -2825,6 +2850,20 @@
       "premium_pct": 18.13
     },
     {
+      "code": "159501",
+      "name": "纳指基金",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.063,
+      "prev_close": 2.005,
+      "change_pct": 2.89,
+      "turnover": 208975611.056,
+      "scale_yi": 133.68,
+      "nav": 1.7457,
+      "nav_date": "2026-12-18",
+      "premium_pct": 18.18
+    },
+    {
       "code": "513870",
       "name": "纳斯达克100ETF",
       "index": "NASDAQ100",
@@ -2893,20 +2932,6 @@
       "nav": 2.2885,
       "nav_date": "2026-12-17",
       "premium_pct": 19.82
-    },
-    {
-      "code": "159501",
-      "name": "纳指基金",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.063,
-      "prev_close": 2.005,
-      "change_pct": 2.89,
-      "turnover": 208975611.056,
-      "scale_yi": 133.68,
-      "nav": 1.7201,
-      "nav_date": "2026-12-17",
-      "premium_pct": 19.93
     },
     {
       "code": "513100",
