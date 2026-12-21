@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:55:40+00:00",
+  "generated_at": "2026-12-21T06:40:56+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -515,10 +515,10 @@
     "030911": {
       "code": "030911",
       "name": "华安纳斯达克100ETF联接(QDII)T",
-      "status": "UNKNOWN",
-      "raw_status": "",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
       "limit": null,
-      "quota_type": "ZERO",
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
