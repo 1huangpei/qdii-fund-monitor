@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:15:21+00:00",
+  "generated_at": "2026-12-22T08:41:54+00:00",
   "trade_date": "2026-12-22",
   "summary": {
     "total": 67,
@@ -17,9 +17,7 @@
     "etf_min_premium": 9.35
   },
   "changes": [],
-  "errors": [
-    "华夏: <urlopen error [Errno 101] Network is unreachable>"
-  ],
+  "errors": [],
   "official_sources": [
     {
       "company": "南方基金",
@@ -39,8 +37,8 @@
       "company": "华夏",
       "requested": 4,
       "matched": 0,
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "stale",
+      "error": "官方页面更新日期为 2026-04-22，距今 244 天；超过 3 天，未用于当前状态判断"
     },
     {
       "company": "基金公告",
@@ -2869,6 +2867,20 @@
       "premium_pct": 17.38
     },
     {
+      "code": "159696",
+      "name": "纳斯达克100ETF",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.039,
+      "prev_close": 2.053,
+      "change_pct": -0.68,
+      "turnover": 71161050.042,
+      "scale_yi": 57.05,
+      "nav": 1.7361,
+      "nav_date": "2026-12-21",
+      "premium_pct": 17.45
+    },
+    {
       "code": "159941",
       "name": "纳指ETF广发",
       "index": "NASDAQ100",
@@ -2895,20 +2907,6 @@
       "nav": 1.7457,
       "nav_date": "2026-12-18",
       "premium_pct": 17.72
-    },
-    {
-      "code": "159696",
-      "name": "纳斯达克100ETF",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.039,
-      "prev_close": 2.053,
-      "change_pct": -0.68,
-      "turnover": 71161050.042,
-      "scale_yi": 57.05,
-      "nav": 1.7311,
-      "nav_date": "2026-12-18",
-      "premium_pct": 17.79
     },
     {
       "code": "513100",
