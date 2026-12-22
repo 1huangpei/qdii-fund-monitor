@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:38:22+00:00",
+  "generated_at": "2026-12-22T09:44:33+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -632,6 +632,16 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
+    "161125": {
+      "code": "161125",
+      "name": "易方达标普500指数人民币A",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
+      "min_purchase": "10.0",
+      "channel": "东方财富（第三方）"
+    },
     "161130": {
       "code": "161130",
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
@@ -655,6 +665,16 @@
     "513390": {
       "code": "513390",
       "name": "纳指100ETF博时",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
+      "min_purchase": "0",
+      "channel": "东方财富（第三方）"
+    },
+    "513500": {
+      "code": "513500",
+      "name": "标普500ETF博时",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
       "limit": null,
