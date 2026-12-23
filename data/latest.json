@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:34:49+00:00",
+  "generated_at": "2026-12-23T09:28:14+00:00",
   "trade_date": "2026-12-23",
   "summary": {
     "total": 70,
@@ -17,9 +17,7 @@
     "etf_min_premium": 8.16
   },
   "changes": [],
-  "errors": [
-    "华夏: <urlopen error [Errno 101] Network is unreachable>"
-  ],
+  "errors": [],
   "official_sources": [
     {
       "company": "南方基金",
@@ -39,8 +37,8 @@
       "company": "华夏",
       "requested": 4,
       "matched": 0,
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "stale",
+      "error": "官方页面更新日期为 2026-04-22，距今 245 天；超过 3 天，未用于当前状态判断"
     },
     {
       "company": "基金公告",
@@ -2808,20 +2806,6 @@
       "premium_pct": 8.16
     },
     {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "index": "SP500",
-      "index_label": "标普500",
-      "price": 1.954,
-      "prev_close": 1.952,
-      "change_pct": 0.1,
-      "turnover": 159908861.742,
-      "scale_yi": 41.71,
-      "nav": 1.7959,
-      "nav_date": "2026-12-21",
-      "premium_pct": 8.8
-    },
-    {
       "code": "159612",
       "name": "标普500ETF国泰",
       "index": "SP500",
@@ -2834,6 +2818,20 @@
       "nav": 1.8287,
       "nav_date": "2026-12-21",
       "premium_pct": 9.26
+    },
+    {
+      "code": "159655",
+      "name": "标普500ETF华夏",
+      "index": "SP500",
+      "index_label": "标普500",
+      "price": 1.954,
+      "prev_close": 1.952,
+      "change_pct": 0.1,
+      "turnover": 159908861.742,
+      "scale_yi": 41.71,
+      "nav": 1.7883,
+      "nav_date": "2026-12-22",
+      "premium_pct": 9.27
     },
     {
       "code": "513500",
@@ -2962,20 +2960,6 @@
       "premium_pct": 16.79
     },
     {
-      "code": "159501",
-      "name": "纳指基金",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.045,
-      "prev_close": 2.055,
-      "change_pct": -0.49,
-      "turnover": 156350106.936,
-      "scale_yi": 133.68,
-      "nav": 1.7508,
-      "nav_date": "2026-12-21",
-      "premium_pct": 16.8
-    },
-    {
       "code": "513300",
       "name": "纳斯达克ETF华夏",
       "index": "NASDAQ100",
@@ -2988,6 +2972,20 @@
       "nav": 2.2967,
       "nav_date": "2026-12-22",
       "premium_pct": 18.26
+    },
+    {
+      "code": "159501",
+      "name": "纳指基金",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.045,
+      "prev_close": 2.055,
+      "change_pct": -0.49,
+      "turnover": 156350106.936,
+      "scale_yi": 133.68,
+      "nav": 1.727,
+      "nav_date": "2026-12-22",
+      "premium_pct": 18.41
     },
     {
       "code": "159696",
