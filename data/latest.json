@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T07:05:53+00:00",
+  "generated_at": "2026-12-24T08:33:54+00:00",
   "trade_date": "2026-12-24",
   "summary": {
     "total": 70,
-    "buyable": 24,
-    "suspended": 44,
+    "buyable": 6,
+    "suspended": 61,
     "unknown": 0,
     "thirdparty_covered": 70,
-    "official_covered": 26,
+    "official_covered": 28,
     "official_companies": [
       "南方基金",
       "博时"
@@ -20,30 +20,142 @@
     {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
-      "kind": "额度下调",
-      "from": 50,
-      "to": 5
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "006479",
+      "name": "广发纳指100ETF联接人民币(QDII)C",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
     },
     {
       "code": "008971",
       "name": "大成纳斯达克100ETF联接(QDII)C",
-      "kind": "额度下调",
-      "from": 50,
-      "to": 5
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "012752",
+      "name": "建信纳斯达克100指数(QDII)C人民币",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
     },
     {
       "code": "016055",
       "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
-      "kind": "额度下调",
-      "from": 100,
-      "to": null
+      "kind": "额度上调",
+      "from": null,
+      "to": 100
     },
     {
       "code": "016057",
       "name": "博时纳斯达克100ETF发起式联接(QDII)C人民币",
-      "kind": "额度下调",
-      "from": 100,
-      "to": null
+      "kind": "额度上调",
+      "from": null,
+      "to": 100
+    },
+    {
+      "code": "016452",
+      "name": "南方纳斯达克100指数发起(QDII)A",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "016453",
+      "name": "南方纳斯达克100指数发起(QDII)C",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019441",
+      "name": "万家纳斯达克100指数发起式(QDII)A",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019442",
+      "name": "万家纳斯达克100指数发起式(QDII)C",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019524",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019525",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)C",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019736",
+      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "019737",
+      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "021000",
+      "name": "南方纳斯达克100指数发起(QDII)I",
+      "kind": "状态变为封闭期",
+      "from": "限大额",
+      "to": "封闭期"
+    },
+    {
+      "code": "022664",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "023422",
+      "name": "建信纳斯达克100指数(QDII)D人民币",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "270042",
+      "name": "广发纳指100ETF联接人民币(QDII)A",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
+    },
+    {
+      "code": "539001",
+      "name": "建信纳斯达克100指数(QDII)A人民币",
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
     }
   ],
   "errors": [],
@@ -72,7 +184,7 @@
     {
       "company": "基金公告",
       "requested": 70,
-      "matched": 17,
+      "matched": 21,
       "status": "ok",
       "error": null
     }
@@ -85,27 +197,45 @@
       "index_label": "纳斯达克100",
       "company": "大成",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": 50,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-11-27；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-11-27"
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
           "status": "LIMITED",
           "status_label": "限大额",
           "limit": 5,
-          "note": ""
+          "note": "2026-11-27"
         }
       ],
       "official": null,
@@ -119,27 +249,36 @@
       "index_label": "纳斯达克100",
       "company": "广发",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-12-04；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
           "status": "LIMITED",
           "status_label": "限大额",
           "limit": 5,
-          "note": ""
+          "note": "2026-12-04"
         }
       ],
       "official": null,
@@ -153,27 +292,45 @@
       "index_label": "纳斯达克100",
       "company": "大成",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 5,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": 50,
+      "limit_source": "official",
+      "verified": true,
+      "note": "额度取自公告 2026-11-27；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": ""
+        },
+        {
+          "id": "ann-direct",
+          "name": "官方直销（公告）",
+          "kind": "official",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 50,
+          "note": "2026-11-27"
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
           "status": "LIMITED",
           "status_label": "限大额",
           "limit": 5,
-          "note": ""
+          "note": "2026-11-27"
         }
       ],
       "official": null,
@@ -187,26 +344,26 @@
       "index_label": "纳斯达克100",
       "company": "建信",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 10,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
       "limit_source": "thirdparty",
       "verified": false,
       "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -360,10 +517,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
+      "limit": 100,
       "limit_source": "official",
       "verified": true,
-      "note": "博时官网详情页：暂停申购",
+      "note": "博时官网详情页：暂停申购；额度取自公告 2025-11-18",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -387,6 +544,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 100,
+          "note": "2025-11-18"
         }
       ],
       "official": {
@@ -409,10 +575,10 @@
       "status": "SUSPENDED",
       "status_label": "暂停申购",
       "buyable": false,
-      "limit": null,
+      "limit": 100,
       "limit_source": "official",
       "verified": true,
-      "note": "博时官网详情页：暂停申购",
+      "note": "博时官网详情页：暂停申购；额度取自公告 2025-11-18",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
@@ -436,6 +602,15 @@
           "status_label": "暂停申购",
           "limit": null,
           "note": ""
+        },
+        {
+          "id": "ann-agency",
+          "name": "代销（公告）",
+          "kind": "thirdparty",
+          "status": "LIMITED",
+          "status_label": "限大额",
+          "limit": 100,
+          "note": "2025-11-18"
         }
       ],
       "official": {
@@ -455,42 +630,42 @@
       "index_label": "纳斯达克100",
       "company": "南方",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "1、自2026年7月9日起，本基金A类份额的大额申购（含定投和转换转入）限额调整为10元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。",
+      "note": "1、自2026年7月9日起，本基金A类份额的大额申购（含定投和转换转入）限额调整为10元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。3、因遇境外节假日，本基金于2026年12月25日暂停申赎、转换和定投业务，并于2026年12月28日起恢复相关业务。；额度取自公告 2026-07-08",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "official",
           "name": "南方基金",
           "kind": "official",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
           "note": "官方直销"
         },
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
       "official": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10,
+        "status": "CLOSED",
+        "status_label": "封闭期",
+        "limit": null,
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
@@ -504,42 +679,42 @@
       "index_label": "纳斯达克100",
       "company": "南方",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "1、自2026年7月9日起，本基金C类份额的大额申购（含定投和转换转入）限额调整为10元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。",
+      "note": "1、自2026年7月9日起，本基金C类份额的大额申购（含定投和转换转入）限额调整为10元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。3、因遇境外节假日，本基金于2026年12月25日暂停申赎、转换和定投业务，并于2026年12月28日起恢复相关业务。；额度取自公告 2026-07-08",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "official",
           "name": "南方基金",
           "kind": "official",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
           "note": "官方直销"
         },
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
       "official": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10,
+        "status": "CLOSED",
+        "status_label": "封闭期",
+        "limit": null,
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
@@ -843,26 +1018,26 @@
       "index_label": "纳斯达克100",
       "company": "万家",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 5,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
       "limit_source": "thirdparty",
       "verified": false,
       "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -877,26 +1052,26 @@
       "index_label": "纳斯达克100",
       "company": "万家",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 5,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
       "limit_source": "thirdparty",
       "verified": false,
       "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -911,26 +1086,26 @@
       "index_label": "纳斯达克100",
       "company": "华泰柏瑞",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
+      "note": "额度取自公告 2026-09-22；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -954,26 +1129,26 @@
       "index_label": "纳斯达克100",
       "company": "华泰柏瑞",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 5,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
+      "note": "额度取自公告 2026-09-22；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -1083,26 +1258,26 @@
       "index_label": "纳斯达克100",
       "company": "宝盈",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-09-24；东财显示LIMITED",
+      "note": "额度取自公告 2026-09-24；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -1126,26 +1301,26 @@
       "index_label": "纳斯达克100",
       "company": "宝盈",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-09-24；东财显示LIMITED",
+      "note": "额度取自公告 2026-09-24；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -1169,13 +1344,13 @@
       "index_label": "纳斯达克100",
       "company": "南方",
       "share": "I",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "CLOSED",
+      "status_label": "封闭期",
+      "buyable": false,
       "limit": 200,
       "limit_source": "official",
       "verified": true,
-      "note": "1、自2026年7月21日起，本基金I类份额的大额申购（含定投和转换转入）限额调整为200元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。",
+      "note": "1、自2026年7月21日起，本基金I类份额的大额申购（含定投和转换转入）限额调整为200元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。3、因遇境外节假日，本基金于2026年12月25日暂停申赎、转换和定投业务，并于2026年12月28日起恢复相关业务。；额度取自公告 2026-07-20",
       "thirdparty": {
         "status": "LIMITED",
         "status_label": "限大额",
@@ -1186,9 +1361,9 @@
           "id": "official",
           "name": "南方基金",
           "kind": "official",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 200,
+          "status": "CLOSED",
+          "status_label": "封闭期",
+          "limit": null,
           "note": "官方直销"
         },
         {
@@ -1202,9 +1377,9 @@
         }
       ],
       "official": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 200,
+        "status": "CLOSED",
+        "status_label": "封闭期",
+        "limit": null,
         "source": "南方基金",
         "url": "https://www.nffund.com/new/transaction-guide/product-status-and-limits.html"
       },
@@ -1363,26 +1538,26 @@
       "index_label": "纳斯达克100",
       "company": "华泰柏瑞",
       "share": "I",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 5,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-09-22；东财显示LIMITED",
+      "note": "额度取自公告 2026-09-22；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -1406,26 +1581,26 @@
       "index_label": "纳斯达克100",
       "company": "建信",
       "share": "D",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 10,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
       "limit_source": "thirdparty",
       "verified": false,
       "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -1893,26 +2068,26 @@
       "index_label": "纳斯达克100",
       "company": "国泰",
       "share": "",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 10,
       "limit_source": "official",
       "verified": true,
-      "note": "额度取自公告 2026-12-12；东财显示LIMITED",
+      "note": "额度取自公告 2026-12-12；东财显示SUSPENDED",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         },
         {
@@ -1970,36 +2145,27 @@
       "index_label": "纳斯达克100",
       "company": "广发",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 5,
-      "limit_source": "official",
-      "verified": true,
-      "note": "额度取自公告 2026-12-04；东财显示LIMITED",
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
+      "limit_source": "thirdparty",
+      "verified": false,
+      "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 5
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
-        },
-        {
-          "id": "ann-direct",
-          "name": "官方直销（公告）",
-          "kind": "official",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 5,
-          "note": "2026-12-04"
         }
       ],
       "official": null,
@@ -2047,26 +2213,26 @@
       "index_label": "纳斯达克100",
       "company": "建信",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
-      "limit": 10,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
+      "limit": null,
       "limit_source": "thirdparty",
       "verified": false,
       "note": "",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -2790,9 +2956,9 @@
       "change_pct": 1.69,
       "turnover": 124159370.798,
       "scale_yi": 41.71,
-      "nav": 1.7883,
-      "nav_date": "2026-12-22",
-      "premium_pct": 11.11
+      "nav": 1.8019,
+      "nav_date": "2026-12-23",
+      "premium_pct": 10.27
     },
     {
       "code": "159612",
