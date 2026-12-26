@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:43:16+00:00",
+  "generated_at": "2026-12-26T06:53:17+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -395,10 +395,10 @@
     "021000": {
       "code": "021000",
       "name": "南方纳斯达克100指数发起(QDII)I",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
@@ -415,10 +415,10 @@
     "021778": {
       "code": "021778",
       "name": "广发纳指100ETF联接(QDII)人民币F",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "500.0",
       "channel": "东方财富（第三方）"
     },
@@ -435,20 +435,20 @@
     "022523": {
       "code": "022523",
       "name": "天弘标普500发起(QDII-FOF)D",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "1.0",
       "channel": "东方财富（第三方）"
     },
     "022525": {
       "code": "022525",
       "name": "天弘纳斯达克100指数发起(QDII)D",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "0.1",
       "channel": "东方财富（第三方）"
     },
@@ -585,20 +585,20 @@
     "032025": {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
     "032048": {
       "code": "032048",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
+      "status": "LIMITED",
+      "raw_status": "限大额",
       "limit": null,
-      "quota_type": "NOT_APPLICABLE",
+      "quota_type": "ZERO",
       "min_purchase": "0",
       "channel": "东方财富（第三方）"
     },
@@ -622,39 +622,9 @@
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
-    "159513": {
-      "code": "159513",
-      "name": "纳斯达克100ETF大成",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
     "159612": {
       "code": "159612",
       "name": "标普500ETF国泰",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "159655": {
-      "code": "159655",
-      "name": "标普500ETF华夏",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "159659": {
-      "code": "159659",
-      "name": "纳斯达克100ETF招商",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
       "limit": null,
@@ -715,16 +685,6 @@
     "513500": {
       "code": "513500",
       "name": "标普500ETF博时",
-      "status": "SUSPENDED",
-      "raw_status": "暂停申购",
-      "limit": null,
-      "quota_type": "NOT_APPLICABLE",
-      "min_purchase": "0",
-      "channel": "东方财富（第三方）"
-    },
-    "513650": {
-      "code": "513650",
-      "name": "标普500ETF南方",
       "status": "SUSPENDED",
       "raw_status": "暂停申购",
       "limit": null,
