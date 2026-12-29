@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:19:16+00:00",
+  "generated_at": "2026-12-29T10:19:52+00:00",
   "trade_date": "2026-12-29",
   "summary": {
     "total": 70,
@@ -2881,20 +2881,6 @@
       "premium_pct": 15.93
     },
     {
-      "code": "513390",
-      "name": "纳指基金博时",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.434,
-      "prev_close": 2.417,
-      "change_pct": 0.7,
-      "turnover": 88824092.0,
-      "scale_yi": 50.48,
-      "nav": 2.0972,
-      "nav_date": "2026-12-25",
-      "premium_pct": 16.06
-    },
-    {
       "code": "159660",
       "name": "纳指100ETF汇添富",
       "index": "NASDAQ100",
@@ -2907,6 +2893,20 @@
       "nav": 2.0432,
       "nav_date": "2026-12-25",
       "premium_pct": 16.19
+    },
+    {
+      "code": "513390",
+      "name": "纳指基金博时",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.434,
+      "prev_close": 2.417,
+      "change_pct": 0.7,
+      "turnover": 88824092.0,
+      "scale_yi": 50.48,
+      "nav": 2.0916,
+      "nav_date": "2026-12-28",
+      "premium_pct": 16.37
     },
     {
       "code": "513870",
