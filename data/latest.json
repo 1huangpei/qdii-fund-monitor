@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T07:33:25+00:00",
+  "generated_at": "2026-12-30T09:09:24+00:00",
   "trade_date": "2026-12-30",
   "summary": {
     "total": 71,
-    "buyable": 22,
-    "suspended": 46,
+    "buyable": 20,
+    "suspended": 48,
     "unknown": 1,
     "thirdparty_covered": 71,
     "official_covered": 25,
@@ -20,44 +20,16 @@
     {
       "code": "016452",
       "name": "南方纳斯达克100指数发起(QDII)A",
-      "kind": "额度下调",
-      "from": 10,
-      "to": 2
+      "kind": "暂停申购",
+      "from": "限大额",
+      "to": "暂停申购"
     },
     {
       "code": "016453",
       "name": "南方纳斯达克100指数发起(QDII)C",
-      "kind": "额度下调",
-      "from": 10,
-      "to": 2
-    },
-    {
-      "code": "019736",
-      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
       "kind": "暂停申购",
       "from": "限大额",
       "to": "暂停申购"
-    },
-    {
-      "code": "019737",
-      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "kind": "暂停申购",
-      "from": "限大额",
-      "to": "暂停申购"
-    },
-    {
-      "code": "021000",
-      "name": "南方纳斯达克100指数发起(QDII)I",
-      "kind": "额度下调",
-      "from": 200,
-      "to": 40
-    },
-    {
-      "code": "032025",
-      "name": "南方纳斯达克100指数发起(QDII)T",
-      "kind": "额度上调",
-      "from": null,
-      "to": 2
     }
   ],
   "errors": [],
@@ -532,17 +504,17 @@
       "index_label": "纳斯达克100",
       "company": "南方",
       "share": "A",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 2,
       "limit_source": "official",
       "verified": true,
       "note": "1、自2026年12月31日起，本基金A类份额的大额申购（含定投和转换转入）限额调整为2元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
@@ -558,9 +530,9 @@
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -581,17 +553,17 @@
       "index_label": "纳斯达克100",
       "company": "南方",
       "share": "C",
-      "status": "LIMITED",
-      "status_label": "限大额",
-      "buyable": true,
+      "status": "SUSPENDED",
+      "status_label": "暂停申购",
+      "buyable": false,
       "limit": 2,
       "limit_source": "official",
       "verified": true,
       "note": "1、自2026年12月31日起，本基金C类份额的大额申购（含定投和转换转入）限额调整为2元。2、本基金仅开放与部分基金之间的转换业务，具体名单：南方亚洲美元收益债券型证券投资基金（人民币份额）、南方天天利货币市场基金、南方收益宝货币市场基金。",
       "thirdparty": {
-        "status": "LIMITED",
-        "status_label": "限大额",
-        "limit": 10
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null
       },
       "channels": [
         {
@@ -607,9 +579,9 @@
           "id": "eastmoney",
           "name": "东方财富",
           "kind": "thirdparty",
-          "status": "LIMITED",
-          "status_label": "限大额",
-          "limit": 10,
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
           "note": ""
         }
       ],
@@ -2865,9 +2837,9 @@
       "change_pct": -0.96,
       "turnover": 98807630.862,
       "scale_yi": 41.71,
-      "nav": 1.8064,
-      "nav_date": "2026-12-28",
-      "premium_pct": 8.0
+      "nav": 1.7974,
+      "nav_date": "2026-12-29",
+      "premium_pct": 8.55
     },
     {
       "code": "159612",
@@ -2893,9 +2865,9 @@
       "change_pct": -0.73,
       "turnover": 129648831.0,
       "scale_yi": 251.81,
-      "nav": 2.351,
-      "nav_date": "2026-12-28",
-      "premium_pct": 9.78
+      "nav": 2.3423,
+      "nav_date": "2026-12-29",
+      "premium_pct": 10.19
     },
     {
       "code": "513110",
@@ -2940,20 +2912,6 @@
       "premium_pct": 15.25
     },
     {
-      "code": "513390",
-      "name": "纳指基金博时",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.413,
-      "prev_close": 2.434,
-      "change_pct": -0.86,
-      "turnover": 95660065.0,
-      "scale_yi": 50.48,
-      "nav": 2.0916,
-      "nav_date": "2026-12-28",
-      "premium_pct": 15.37
-    },
-    {
       "code": "159660",
       "name": "纳指100ETF汇添富",
       "index": "NASDAQ100",
@@ -2982,6 +2940,20 @@
       "premium_pct": 16.05
     },
     {
+      "code": "513390",
+      "name": "纳指基金博时",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.413,
+      "prev_close": 2.434,
+      "change_pct": -0.86,
+      "turnover": 95660065.0,
+      "scale_yi": 50.48,
+      "nav": 2.0785,
+      "nav_date": "2026-12-29",
+      "premium_pct": 16.09
+    },
+    {
       "code": "159659",
       "name": "纳斯达克100ETF招商",
       "index": "NASDAQ100",
@@ -3005,37 +2977,9 @@
       "change_pct": -1.06,
       "turnover": 319510434.0,
       "scale_yi": 139.14,
-      "nav": 2.3209,
-      "nav_date": "2026-12-28",
-      "premium_pct": 16.77
-    },
-    {
-      "code": "159501",
-      "name": "纳指基金",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.051,
-      "prev_close": 2.066,
-      "change_pct": -0.73,
-      "turnover": 131169699.22,
-      "scale_yi": 133.68,
-      "nav": 1.7505,
-      "nav_date": "2026-12-28",
-      "premium_pct": 17.17
-    },
-    {
-      "code": "159696",
-      "name": "纳斯达克100ETF",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.039,
-      "prev_close": 2.051,
-      "change_pct": -0.59,
-      "turnover": 38404207.028,
-      "scale_yi": 57.05,
-      "nav": 1.736,
-      "nav_date": "2026-12-28",
-      "premium_pct": 17.45
+      "nav": 2.3034,
+      "nav_date": "2026-12-29",
+      "premium_pct": 17.65
     },
     {
       "code": "159941",
@@ -3050,6 +2994,34 @@
       "nav": 1.392,
       "nav_date": "2026-12-28",
       "premium_pct": 17.89
+    },
+    {
+      "code": "159501",
+      "name": "纳指基金",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.051,
+      "prev_close": 2.066,
+      "change_pct": -0.73,
+      "turnover": 131169699.22,
+      "scale_yi": 133.68,
+      "nav": 1.7395,
+      "nav_date": "2026-12-29",
+      "premium_pct": 17.91
+    },
+    {
+      "code": "159696",
+      "name": "纳斯达克100ETF",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.039,
+      "prev_close": 2.051,
+      "change_pct": -0.59,
+      "turnover": 38404207.028,
+      "scale_yi": 57.05,
+      "nav": 1.7251,
+      "nav_date": "2026-12-29",
+      "premium_pct": 18.2
     },
     {
       "code": "513100",
