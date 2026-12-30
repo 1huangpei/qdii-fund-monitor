@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:17:33+00:00",
+  "generated_at": "2026-12-30T07:30:18+00:00",
   "source": "eastmoney",
   "funds": {
     "000834": {
@@ -375,20 +375,20 @@
     "019736": {
       "code": "019736",
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
     "019737": {
       "code": "019737",
       "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "status": "LIMITED",
-      "raw_status": "限大额",
-      "limit": 10,
-      "quota_type": "LIMITED",
+      "status": "SUSPENDED",
+      "raw_status": "暂停申购",
+      "limit": null,
+      "quota_type": "NOT_APPLICABLE",
       "min_purchase": "10.0",
       "channel": "东方财富（第三方）"
     },
@@ -597,6 +597,16 @@
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
       "status": "LIMITED",
       "raw_status": "限大额",
+      "limit": null,
+      "quota_type": "ZERO",
+      "min_purchase": "0",
+      "channel": "东方财富（第三方）"
+    },
+    "033391": {
+      "code": "033391",
+      "name": "大成纳斯达克100ETF联接(QDII)T",
+      "status": "UNKNOWN",
+      "raw_status": "",
       "limit": null,
       "quota_type": "ZERO",
       "min_purchase": "0",
