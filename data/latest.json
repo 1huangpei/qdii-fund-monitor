@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T07:38:19+00:00",
+  "generated_at": "2026-12-31T09:08:03+00:00",
   "trade_date": "2026-12-31",
   "summary": {
-    "total": 68,
+    "total": 67,
     "buyable": 22,
-    "suspended": 44,
+    "suspended": 43,
     "unknown": 1,
-    "thirdparty_covered": 68,
+    "thirdparty_covered": 67,
     "official_covered": 26,
     "official_companies": [
       "南方基金",
@@ -16,43 +16,7 @@
     "etf_with_premium": 16,
     "etf_min_premium": 6.08
   },
-  "changes": [
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "kind": "额度下调",
-      "from": 50,
-      "to": 20
-    },
-    {
-      "code": "008971",
-      "name": "大成纳斯达克100ETF联接(QDII)C",
-      "kind": "额度下调",
-      "from": 50,
-      "to": 20
-    },
-    {
-      "code": "022664",
-      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
-      "kind": "暂停申购",
-      "from": "限大额",
-      "to": "暂停申购"
-    },
-    {
-      "code": "031256",
-      "name": "万家纳斯达克100指数发起式(QDII)T",
-      "kind": "恢复申购",
-      "from": "封闭期",
-      "to": "限大额"
-    },
-    {
-      "code": "033391",
-      "name": "大成纳斯达克100ETF联接(QDII)T",
-      "kind": "额度上调",
-      "from": null,
-      "to": 20
-    }
-  ],
+  "changes": [],
   "errors": [],
   "official_sources": [
     {
@@ -78,7 +42,7 @@
     },
     {
       "company": "基金公告",
-      "requested": 68,
+      "requested": 67,
       "matched": 20,
       "status": "ok",
       "error": null
@@ -2025,40 +1989,6 @@
       "nav_date": null
     },
     {
-      "code": "161130",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "company": "易方达",
-      "share": "",
-      "status": "SUSPENDED",
-      "status_label": "暂停申购",
-      "buyable": false,
-      "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
-      "thirdparty": {
-        "status": "SUSPENDED",
-        "status_label": "暂停申购",
-        "limit": null
-      },
-      "channels": [
-        {
-          "id": "eastmoney",
-          "name": "东方财富",
-          "kind": "thirdparty",
-          "status": "SUSPENDED",
-          "status_label": "暂停申购",
-          "limit": null,
-          "note": ""
-        }
-      ],
-      "official": null,
-      "nav": null,
-      "nav_date": null
-    },
-    {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
       "index": "NASDAQ100",
@@ -2774,9 +2704,9 @@
       "change_pct": -1.38,
       "turnover": 92762206.334,
       "scale_yi": 41.71,
-      "nav": 1.7974,
-      "nav_date": "2026-12-29",
-      "premium_pct": 7.04
+      "nav": 1.7796,
+      "nav_date": "2026-12-30",
+      "premium_pct": 8.11
     },
     {
       "code": "159612",
@@ -2802,9 +2732,9 @@
       "change_pct": -1.05,
       "turnover": 235975902.0,
       "scale_yi": 251.81,
-      "nav": 2.3423,
-      "nav_date": "2026-12-29",
-      "premium_pct": 9.04
+      "nav": 2.3223,
+      "nav_date": "2026-12-30",
+      "premium_pct": 9.98
     },
     {
       "code": "513110",
@@ -2919,20 +2849,6 @@
       "premium_pct": 16.41
     },
     {
-      "code": "159696",
-      "name": "纳斯达克100ETF",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.02,
-      "prev_close": 2.039,
-      "change_pct": -0.93,
-      "turnover": 38309067.969,
-      "scale_yi": 57.05,
-      "nav": 1.7251,
-      "nav_date": "2026-12-29",
-      "premium_pct": 17.09
-    },
-    {
       "code": "159941",
       "name": "纳指ETF广发",
       "index": "NASDAQ100",
@@ -2973,6 +2889,20 @@
       "nav": 1.8514,
       "nav_date": "2026-12-29",
       "premium_pct": 17.8
+    },
+    {
+      "code": "159696",
+      "name": "纳斯达克100ETF",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.02,
+      "prev_close": 2.039,
+      "change_pct": -0.93,
+      "turnover": 38309067.969,
+      "scale_yi": 57.05,
+      "nav": 1.7125,
+      "nav_date": "2026-12-30",
+      "premium_pct": 17.96
     }
   ],
   "etf_note": "溢价率 = 场内价格 / 最新公布净值 - 1，净值通常滞后一个交易日"
