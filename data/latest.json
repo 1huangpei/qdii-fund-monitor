@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:02:26+00:00",
-  "trade_date": "2026-12-31",
+  "generated_at": "2027-01-01T07:50:41+00:00",
+  "trade_date": "2027-01-01",
   "summary": {
     "total": 66,
     "buyable": 22,
@@ -14,7 +14,7 @@
     ],
     "etf_total": 16,
     "etf_with_premium": 16,
-    "etf_min_premium": 6.08
+    "etf_min_premium": 6.99
   },
   "changes": [],
   "errors": [],
@@ -38,7 +38,7 @@
       "requested": 4,
       "matched": 0,
       "status": "stale",
-      "error": "官方页面更新日期为 2026-04-22，距今 253 天；超过 3 天，未用于当前状态判断"
+      "error": "官方页面更新日期为 2026-04-22，距今 254 天；超过 3 天，未用于当前状态判断"
     },
     {
       "company": "基金公告",
@@ -2656,9 +2656,9 @@
       "change_pct": -1.46,
       "turnover": 664516699.0,
       "scale_yi": 87.11,
-      "nav": 1.7855,
-      "nav_date": "2026-12-29",
-      "premium_pct": 6.08
+      "nav": 1.7703,
+      "nav_date": "2026-12-30",
+      "premium_pct": 6.99
     },
     {
       "code": "159655",
@@ -2684,9 +2684,9 @@
       "change_pct": -1.39,
       "turnover": 28878165.944,
       "scale_yi": 9.78,
-      "nav": 1.8372,
-      "nav_date": "2026-12-29",
-      "premium_pct": 8.32
+      "nav": 1.8216,
+      "nav_date": "2026-12-30",
+      "premium_pct": 9.24
     },
     {
       "code": "513500",
@@ -2712,9 +2712,9 @@
       "change_pct": -1.43,
       "turnover": 197842604.0,
       "scale_yi": 52.06,
-      "nav": 2.1279,
-      "nav_date": "2026-12-29",
-      "premium_pct": 13.3
+      "nav": 2.1124,
+      "nav_date": "2026-12-30",
+      "premium_pct": 14.14
     },
     {
       "code": "159513",
@@ -2726,9 +2726,9 @@
       "change_pct": -1.41,
       "turnover": 350843546.32,
       "scale_yi": 82.47,
-      "nav": 1.5419,
-      "nav_date": "2026-12-29",
-      "premium_pct": 13.37
+      "nav": 1.5306,
+      "nav_date": "2026-12-30",
+      "premium_pct": 14.2
     },
     {
       "code": "159632",
@@ -2740,37 +2740,9 @@
       "change_pct": -1.35,
       "turnover": 194663690.108,
       "scale_yi": 118.08,
-      "nav": 2.1055,
-      "nav_date": "2026-12-29",
-      "premium_pct": 14.41
-    },
-    {
-      "code": "159660",
-      "name": "纳指100ETF汇添富",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.324,
-      "prev_close": 2.356,
-      "change_pct": -1.36,
-      "turnover": 114184012.5,
-      "scale_yi": 57.74,
-      "nav": 2.0249,
-      "nav_date": "2026-12-29",
-      "premium_pct": 14.77
-    },
-    {
-      "code": "513870",
-      "name": "纳斯达克100ETF",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.037,
-      "prev_close": 2.06,
-      "change_pct": -1.12,
-      "turnover": 44717200.0,
-      "scale_yi": 28.9,
-      "nav": 1.764,
-      "nav_date": "2026-12-29",
-      "premium_pct": 15.48
+      "nav": 2.0902,
+      "nav_date": "2026-12-30",
+      "premium_pct": 15.25
     },
     {
       "code": "513390",
@@ -2787,6 +2759,34 @@
       "premium_pct": 15.49
     },
     {
+      "code": "159660",
+      "name": "纳指100ETF汇添富",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.324,
+      "prev_close": 2.356,
+      "change_pct": -1.36,
+      "turnover": 114184012.5,
+      "scale_yi": 57.74,
+      "nav": 2.0102,
+      "nav_date": "2026-12-30",
+      "premium_pct": 15.61
+    },
+    {
+      "code": "513870",
+      "name": "纳斯达克100ETF",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.037,
+      "prev_close": 2.06,
+      "change_pct": -1.12,
+      "turnover": 44717200.0,
+      "scale_yi": 28.9,
+      "nav": 1.7511,
+      "nav_date": "2026-12-30",
+      "premium_pct": 16.33
+    },
+    {
       "code": "159659",
       "name": "纳斯达克100ETF招商",
       "index": "NASDAQ100",
@@ -2796,23 +2796,9 @@
       "change_pct": -1.19,
       "turnover": 93856635.7,
       "scale_yi": 102.74,
-      "nav": 2.0042,
-      "nav_date": "2026-12-29",
-      "premium_pct": 15.86
-    },
-    {
-      "code": "159941",
-      "name": "纳指ETF广发",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 1.62,
-      "prev_close": 1.641,
-      "change_pct": -1.28,
-      "turnover": 640025824.803,
-      "scale_yi": 350.53,
-      "nav": 1.3832,
-      "nav_date": "2026-12-29",
-      "premium_pct": 17.12
+      "nav": 1.9896,
+      "nav_date": "2026-12-30",
+      "premium_pct": 16.71
     },
     {
       "code": "159501",
@@ -2843,20 +2829,6 @@
       "premium_pct": 17.33
     },
     {
-      "code": "513100",
-      "name": "纳指ETF国泰",
-      "index": "NASDAQ100",
-      "index_label": "纳斯达克100",
-      "price": 2.181,
-      "prev_close": 2.207,
-      "change_pct": -1.18,
-      "turnover": 255568095.0,
-      "scale_yi": 197.66,
-      "nav": 1.8514,
-      "nav_date": "2026-12-29",
-      "premium_pct": 17.8
-    },
-    {
       "code": "159696",
       "name": "纳斯达克100ETF",
       "index": "NASDAQ100",
@@ -2869,6 +2841,34 @@
       "nav": 1.7125,
       "nav_date": "2026-12-30",
       "premium_pct": 17.96
+    },
+    {
+      "code": "159941",
+      "name": "纳指ETF广发",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 1.62,
+      "prev_close": 1.641,
+      "change_pct": -1.28,
+      "turnover": 640025824.803,
+      "scale_yi": 350.53,
+      "nav": 1.373,
+      "nav_date": "2026-12-30",
+      "premium_pct": 17.99
+    },
+    {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "index": "NASDAQ100",
+      "index_label": "纳斯达克100",
+      "price": 2.181,
+      "prev_close": 2.207,
+      "change_pct": -1.18,
+      "turnover": 255568095.0,
+      "scale_yi": 197.66,
+      "nav": 1.8379,
+      "nav_date": "2026-12-30",
+      "premium_pct": 18.67
     }
   ],
   "etf_note": "溢价率 = 场内价格 / 最新公布净值 - 1，净值通常滞后一个交易日"
