@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:57:31+00:00",
+  "generated_at": "2027-01-02T09:50:25+00:00",
   "trade_date": "2027-01-02",
   "summary": {
     "total": 66,
@@ -7,7 +7,7 @@
     "suspended": 42,
     "unknown": 1,
     "thirdparty_covered": 66,
-    "official_covered": 25,
+    "official_covered": 26,
     "official_companies": [
       "南方基金",
       "博时"
@@ -29,7 +29,7 @@
     {
       "company": "博时",
       "requested": 8,
-      "matched": 7,
+      "matched": 8,
       "status": "ok",
       "error": null
     },
@@ -1500,15 +1500,24 @@
       "status_label": "暂停申购",
       "buyable": false,
       "limit": null,
-      "limit_source": "thirdparty",
-      "verified": false,
-      "note": "",
+      "limit_source": "official",
+      "verified": true,
+      "note": "博时官网详情页：暂停申购",
       "thirdparty": {
         "status": "SUSPENDED",
         "status_label": "暂停申购",
         "limit": null
       },
       "channels": [
+        {
+          "id": "official",
+          "name": "博时",
+          "kind": "official",
+          "status": "SUSPENDED",
+          "status_label": "暂停申购",
+          "limit": null,
+          "note": "官方直销"
+        },
         {
           "id": "eastmoney",
           "name": "东方财富",
@@ -1519,7 +1528,13 @@
           "note": ""
         }
       ],
-      "official": null,
+      "official": {
+        "status": "SUSPENDED",
+        "status_label": "暂停申购",
+        "limit": null,
+        "source": "博时",
+        "url": "https://www.bosera.com/fund/030171.html"
+      },
       "nav": null,
       "nav_date": null
     },
